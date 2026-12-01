@@ -11,6 +11,7 @@ using Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item;
 using Soenneker.Bunny.OpenApiClient.Core.Pullzone.LoadFreeCertificate;
 using Soenneker.Bunny.OpenApiClient.Core.Pullzone.RequestExternalDnsCertificate;
 using Soenneker.Bunny.OpenApiClient.Core.Pullzone.RequestExternalHttpCertificate;
+using Soenneker.Bunny.OpenApiClient.Core.Pullzone.Tags;
 using Soenneker.Bunny.OpenApiClient.Models;
 using System.Collections.Generic;
 using System.IO;
@@ -59,6 +60,11 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone
         public global::Soenneker.Bunny.OpenApiClient.Core.Pullzone.RequestExternalHttpCertificate.RequestExternalHttpCertificateRequestBuilder RequestExternalHttpCertificate
         {
             get => new global::Soenneker.Bunny.OpenApiClient.Core.Pullzone.RequestExternalHttpCertificate.RequestExternalHttpCertificateRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The tags property</summary>
+        public global::Soenneker.Bunny.OpenApiClient.Core.Pullzone.Tags.TagsRequestBuilder Tags
+        {
+            get => new global::Soenneker.Bunny.OpenApiClient.Core.Pullzone.Tags.TagsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>Gets an item from the Soenneker.Bunny.OpenApiClient.core.pullzone.item collection</summary>
         /// <param name="position">The ID of the Pull Zone that should be returned</param>

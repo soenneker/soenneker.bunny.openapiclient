@@ -20,6 +20,7 @@ using Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.RemoveHostname;
 using Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.ResetSecurityKey;
 using Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.Safehop;
 using Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.SetForceSSL;
+using Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.Tags;
 using Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.UpdatePrivateKeyType;
 using Soenneker.Bunny.OpenApiClient.Models;
 using System.Collections.Generic;
@@ -119,6 +120,11 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item
         public global::Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.SetForceSSL.SetForceSSLRequestBuilder SetForceSSL
         {
             get => new global::Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.SetForceSSL.SetForceSSLRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The tags property</summary>
+        public global::Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.Tags.TagsRequestBuilder Tags
+        {
+            get => new global::Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.Tags.TagsRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The updatePrivateKeyType property</summary>
         public global::Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.UpdatePrivateKeyType.UpdatePrivateKeyTypeRequestBuilder UpdatePrivateKeyType

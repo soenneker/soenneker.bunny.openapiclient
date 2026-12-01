@@ -4007,6 +4007,16 @@
           "204": {
             "description": "The requested video library has been successfully deleted"
           },
+          "400": {
+            "description": "A live stream in the library has an active ingest; stop the ingest first",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          },
           "404": {
             "description": "The Video Library with the requested ID does not exist"
           },
@@ -6123,7 +6133,7 @@
           {
             "name": "loadUserBalanceHistory",
             "in": "query",
-            "description": "Load User Balance History",
+            "description": "Load User Balance History. For scoped API keys without the Billing.Read permission, the balance history is returned as zeros.",
             "schema": {
               "type": "boolean",
               "default": false
@@ -6133,7 +6143,7 @@
           {
             "name": "pullZone",
             "in": "query",
-            "description": "(Optional) If set, the statistics will be only returned for the given Pull Zone",
+            "description": "(Optional) If set, the statistics will be only returned for the given Pull Zone. Scoped API keys need access to all Pull Zones when this is not set.",
             "schema": {
               "type": "integer",
               "format": "int64",
@@ -6277,6 +6287,401 @@
               "UserApi",
               "SubuserManage",
               "SubuserAPIManage"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.bunny.net",
+            "description": "bunny.net API Server"
+          }
+        ]
+      }
+    },
+    "/core/pullzone/{id}/tags": {
+      "post": {
+        "tags": [
+          "Pull Zone"
+        ],
+        "summary": "Add Pull Zone Tags",
+        "operationId": "CoreAddPullZoneTagsEndpointAddTags",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "The ID of the Pull Zone",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "x-position": 1
+          }
+        ],
+        "requestBody": {
+          "description": "The tags to add or overwrite",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AddPullZoneTagsModel"
+              }
+            }
+          },
+          "required": true,
+          "x-name": "model",
+          "x-position": 2
+        },
+        "responses": {
+          "200": {
+            "description": "The tags were added. Returns all tags on the Pull Zone.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CoreAddPullZoneTagsEndpointAddTags200Response"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The tags are invalid",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The Pull Zone with the requested ID was not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "A tag key conflicts with an existing key, or the tags were changed concurrently",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The request authorization failed"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        },
+        "security": [
+          {
+            "AccessKey": [
+              "User",
+              "UserApi",
+              "SubuserAPIPullZones",
+              "SubuserPullZones",
+              "SubuserManage",
+              "SubuserAPIManage",
+              "ScopedApiKey"
+            ]
+          },
+          {
+            "bearer": [
+              "User",
+              "UserApi",
+              "SubuserAPIPullZones",
+              "SubuserPullZones",
+              "SubuserManage",
+              "SubuserAPIManage",
+              "ScopedApiKey"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.bunny.net",
+            "description": "bunny.net API Server"
+          }
+        ]
+      },
+      "get": {
+        "tags": [
+          "Pull Zone"
+        ],
+        "summary": "List Pull Zone Tags",
+        "operationId": "CoreGetPullZoneTagsEndpointGetTags",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "The ID of the Pull Zone",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The tags on the Pull Zone",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CoreGetPullZoneTagsEndpointGetTags200Response"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The Pull Zone with the requested ID was not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The request authorization failed"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        },
+        "security": [
+          {
+            "AccessKey": [
+              "User",
+              "UserApi",
+              "SubuserAPIPullZones",
+              "SubuserPullZones",
+              "SubuserManage",
+              "SubuserAPIManage",
+              "ScopedApiKey"
+            ]
+          },
+          {
+            "bearer": [
+              "User",
+              "UserApi",
+              "SubuserAPIPullZones",
+              "SubuserPullZones",
+              "SubuserManage",
+              "SubuserAPIManage",
+              "ScopedApiKey"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.bunny.net",
+            "description": "bunny.net API Server"
+          }
+        ]
+      },
+      "delete": {
+        "tags": [
+          "Pull Zone"
+        ],
+        "summary": "Remove Pull Zone Tags",
+        "operationId": "CoreRemovePullZoneTagsEndpointRemoveTags",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "The ID of the Pull Zone",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "x-position": 1
+          },
+          {
+            "name": "keys",
+            "in": "query",
+            "description": "The keys of the tags to remove. Keys that don\u0027t exist are ignored.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "nullable": true
+            },
+            "x-position": 2
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The tags were removed. Returns the remaining tags on the Pull Zone.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CoreRemovePullZoneTagsEndpointRemoveTags200Response"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "No keys were given",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The Pull Zone with the requested ID was not found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The request authorization failed"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        },
+        "security": [
+          {
+            "AccessKey": [
+              "User",
+              "UserApi",
+              "SubuserAPIPullZones",
+              "SubuserPullZones",
+              "SubuserManage",
+              "SubuserAPIManage",
+              "ScopedApiKey"
+            ]
+          },
+          {
+            "bearer": [
+              "User",
+              "UserApi",
+              "SubuserAPIPullZones",
+              "SubuserPullZones",
+              "SubuserManage",
+              "SubuserAPIManage",
+              "ScopedApiKey"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.bunny.net",
+            "description": "bunny.net API Server"
+          }
+        ]
+      }
+    },
+    "/core/pullzone/tags": {
+      "get": {
+        "tags": [
+          "Pull Zone"
+        ],
+        "summary": "List Tags Across Pull Zones",
+        "operationId": "CoreListPullZoneTagsEndpointListTags",
+        "parameters": [
+          {
+            "name": "key",
+            "in": "query",
+            "description": "Only return Pull Zones that have a tag with this key",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "maximum": 2147483647.0,
+              "minimum": 1.0,
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            },
+            "x-position": 3
+          },
+          {
+            "name": "perPage",
+            "in": "query",
+            "schema": {
+              "maximum": 1000.0,
+              "minimum": 5.0,
+              "type": "integer",
+              "format": "int32",
+              "default": 1000
+            },
+            "x-position": 4
+          },
+          {
+            "name": "value",
+            "in": "query",
+            "description": "Only return Pull Zones whose tag with the given key has this value. Requires key.",
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 2
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The tagged Pull Zones on the account with all their tags, ordered by Pull Zone ID",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaginationListModelOfPullZoneTagsModel"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The request authorization failed"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        },
+        "security": [
+          {
+            "AccessKey": [
+              "User",
+              "UserApi",
+              "SubuserAPIPullZones",
+              "SubuserPullZones",
+              "SubuserManage",
+              "SubuserAPIManage",
+              "ScopedApiKey"
+            ]
+          },
+          {
+            "bearer": [
+              "User",
+              "UserApi",
+              "SubuserAPIPullZones",
+              "SubuserPullZones",
+              "SubuserManage",
+              "SubuserAPIManage",
+              "ScopedApiKey"
             ]
           }
         ],
@@ -31568,6 +31973,87 @@
           "not": {}
         }
       },
+      "PullZoneTagModel": {
+        "type": "object",
+        "properties": {
+          "Key": {
+            "type": "string",
+            "description": "The tag key. Keys are unique per Pull Zone, compared case-insensitively.",
+            "nullable": true
+          },
+          "Value": {
+            "type": "string",
+            "description": "The tag value. May be empty.",
+            "nullable": true
+          }
+        },
+        "additionalProperties": {
+          "not": {}
+        }
+      },
+      "AddPullZoneTagsModel": {
+        "type": "object",
+        "properties": {
+          "Tags": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PullZoneTagModel"
+            },
+            "description": "The tags to add. A tag whose key already exists on the Pull Zone overwrites the existing value; other tags are left unchanged.",
+            "nullable": true
+          }
+        },
+        "additionalProperties": {
+          "not": {}
+        }
+      },
+      "PaginationListModelOfPullZoneTagsModel": {
+        "type": "object",
+        "properties": {
+          "Items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PullZoneTagsModel"
+            },
+            "nullable": true
+          },
+          "CurrentPage": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "TotalItems": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "HasMoreItems": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": {
+          "not": {}
+        }
+      },
+      "PullZoneTagsModel": {
+        "type": "object",
+        "properties": {
+          "PullZoneId": {
+            "type": "integer",
+            "description": "The ID of the Pull Zone",
+            "format": "int64"
+          },
+          "Tags": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PullZoneTagModel"
+            },
+            "description": "All tags on the Pull Zone",
+            "nullable": true
+          }
+        },
+        "additionalProperties": {
+          "not": {}
+        }
+      },
       "PriceEstimationModel": {
         "type": "object",
         "properties": {
@@ -47201,6 +47687,24 @@
           "$ref": "#/components/schemas/VideoLibraryLanguage"
         }
       },
+      "CoreAddPullZoneTagsEndpointAddTags200Response": {
+        "type": "array",
+        "items": {
+          "$ref": "#/components/schemas/PullZoneTagModel"
+        }
+      },
+      "CoreGetPullZoneTagsEndpointGetTags200Response": {
+        "type": "array",
+        "items": {
+          "$ref": "#/components/schemas/PullZoneTagModel"
+        }
+      },
+      "CoreRemovePullZoneTagsEndpointRemoveTags200Response": {
+        "type": "array",
+        "items": {
+          "$ref": "#/components/schemas/PullZoneTagModel"
+        }
+      },
       "CoreLoadBalancerProfileEndpointGetLoadBalancers200Response": {
         "type": "array",
         "items": {
@@ -49671,6 +50175,24 @@
               "$ref": "#/components/schemas/VideoLibraryLanguage"
             }
           },
+          "AddPullZoneTagsEndpointAddTags200Response": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PullZoneTagModel"
+            }
+          },
+          "GetPullZoneTagsEndpointGetTags200Response": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PullZoneTagModel"
+            }
+          },
+          "RemovePullZoneTagsEndpointRemoveTags200Response": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PullZoneTagModel"
+            }
+          },
           "LoadBalancerProfileEndpointGetLoadBalancers200Response": {
             "type": "array",
             "items": {
@@ -51681,6 +52203,24 @@
       "type": "array",
       "items": {
         "$ref": "#/components/schemas/VideoLibraryLanguage"
+      }
+    },
+    "AddPullZoneTagsEndpointAddTags200ResponseSchema": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/PullZoneTagModel"
+      }
+    },
+    "GetPullZoneTagsEndpointGetTags200ResponseSchema": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/PullZoneTagModel"
+      }
+    },
+    "RemovePullZoneTagsEndpointRemoveTags200ResponseSchema": {
+      "type": "array",
+      "items": {
+        "$ref": "#/components/schemas/PullZoneTagModel"
       }
     },
     "LoadBalancerProfileEndpointGetLoadBalancers200ResponseSchema": {

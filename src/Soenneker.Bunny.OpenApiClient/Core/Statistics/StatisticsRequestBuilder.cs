@@ -118,10 +118,10 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Statistics
             /// <summary>Load Requests Served</summary>
             [QueryParameter("loadRequestsServed")]
             public bool? LoadRequestsServed { get; set; }
-            /// <summary>Load User Balance History</summary>
+            /// <summary>Load User Balance History. For scoped API keys without the Billing.Read permission, the balance history is returned as zeros.</summary>
             [QueryParameter("loadUserBalanceHistory")]
             public bool? LoadUserBalanceHistory { get; set; }
-            /// <summary>(Optional) If set, the statistics will be only returned for the given Pull Zone</summary>
+            /// <summary>(Optional) If set, the statistics will be only returned for the given Pull Zone. Scoped API keys need access to all Pull Zones when this is not set.</summary>
             [QueryParameter("pullZone")]
             public long? PullZone { get; set; }
             /// <summary>(Optional) If set, the statistics will be only returned for the given region ID</summary>
