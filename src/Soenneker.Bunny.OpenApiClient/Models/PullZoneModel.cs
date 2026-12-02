@@ -981,7 +981,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         public string OriginShieldZoneCode { get => _explicitNullValueOriginShieldZoneCode; set { _explicitNullValueOriginShieldZoneCode = value; AdditionalData?.Remove("OriginShieldZoneCode"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("OriginShieldZoneCode"); else _explicitNullProperties?.Remove("OriginShieldZoneCode"); } }
         private string _explicitNullValueOriginShieldZoneCode = default!;
 #endif
-        /// <summary>The type of the origin for this Pull Zone0 = Origin URL1 = DNS Accelerate2 = Storage Zone3 = Load Balancer4 = Edge Script5 = Magic Containers6 = Push Zone</summary>
+        /// <summary>The type of the origin for this Pull Zone0 = Origin URL1 = DNS Accelerate2 = Storage Zone3 = Load Balancer4 = Edge Script5 = Magic Containers6 = Push Zone8 = Stream Library</summary>
         public int? OriginType { get => _explicitNullValueOriginType; set { _explicitNullValueOriginType = value; AdditionalData?.Remove("OriginType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("OriginType"); else _explicitNullProperties?.Remove("OriginType"); } }
         private int? _explicitNullValueOriginType = default!;
         /// <summary>The origin URL of the pull zone where the files are fetched from.</summary>
