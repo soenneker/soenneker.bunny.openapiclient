@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.StreamNamespace.Library.Item.Videos.Item
         {
         }
         /// <summary>
-        /// Repackages the video from its existing .ts/.m4s segments without re-transcoding, primarily used to apply Enterprise DRM.
+        /// Repackages the video from its existing .ts/.m4s segments without re-transcoding, primarily used to apply Enterprise DRM.Scoped API key permission:- `VideoLibrary.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.VideoModel"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -61,7 +61,7 @@ namespace Soenneker.Bunny.OpenApiClient.StreamNamespace.Library.Item.Videos.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.VideoModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.VideoModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Repackages the video from its existing .ts/.m4s segments without re-transcoding, primarily used to apply Enterprise DRM.
+        /// Repackages the video from its existing .ts/.m4s segments without re-transcoding, primarily used to apply Enterprise DRM.Scoped API key permission:- `VideoLibrary.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -89,7 +89,7 @@ namespace Soenneker.Bunny.OpenApiClient.StreamNamespace.Library.Item.Videos.Item
             return new global::Soenneker.Bunny.OpenApiClient.StreamNamespace.Library.Item.Videos.Item.Repackage.RepackageRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Repackages the video from its existing .ts/.m4s segments without re-transcoding, primarily used to apply Enterprise DRM.
+        /// Repackages the video from its existing .ts/.m4s segments without re-transcoding, primarily used to apply Enterprise DRM.Scoped API key permission:- `VideoLibrary.Update`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class RepackageRequestBuilderPostQueryParameters 

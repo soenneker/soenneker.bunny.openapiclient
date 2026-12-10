@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Records.Scan
         {
         }
         /// <summary>
-        /// Trigger a background scan for pre-existing DNS records. Can use ZoneId for existing zones or Domain for pre-zone creation scenarios.
+        /// Scoped API key permissions (any one of):- `DnsZone.Update`- `DnsZone.Create`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.DnsZoneRecordScanTriggerResponse"/></returns>
         /// <param name="body">The request body</param>
@@ -54,7 +54,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Records.Scan
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.DnsZoneRecordScanTriggerResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.DnsZoneRecordScanTriggerResponse.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Trigger a background scan for pre-existing DNS records. Can use ZoneId for existing zones or Domain for pre-zone creation scenarios.
+        /// Scoped API key permissions (any one of):- `DnsZone.Update`- `DnsZone.Create`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

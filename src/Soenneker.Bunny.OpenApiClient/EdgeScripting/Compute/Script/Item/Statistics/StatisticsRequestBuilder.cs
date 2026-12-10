@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item.Statis
         {
         }
         /// <summary>
-        /// Get Edge Script Statistics
+        /// Scoped API key permission:- `EdgeScript.Statistics`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptStatisticsModel"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -52,7 +52,7 @@ namespace Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item.Statis
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptStatisticsModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptStatisticsModel.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get Edge Script Statistics
+        /// Scoped API key permission:- `EdgeScript.Statistics`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -80,7 +80,7 @@ namespace Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item.Statis
             return new global::Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item.Statistics.StatisticsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get Edge Script Statistics
+        /// Scoped API key permission:- `EdgeScript.Statistics`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class StatisticsRequestBuilderGetQueryParameters 

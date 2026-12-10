@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.AddBlockedReferrer
         {
         }
         /// <summary>
-        /// Add Blocked Referer
+        /// Scoped API key permission:- `PullZone.Update`
         /// </summary>
         /// <param name="body">The request body</param>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -60,7 +60,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.AddBlockedReferrer
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Add Blocked Referer
+        /// Scoped API key permission:- `PullZone.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

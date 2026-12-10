@@ -58,7 +58,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item
         {
         }
         /// <summary>
-        /// Delete a Load Balancer profile
+        /// Scoped API key permission:- `LoadBalancer.Delete`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -84,7 +84,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get a Load Balancer profile
+        /// Scoped API key permissions (any one of):- `LoadBalancer.Read`- `LoadBalancer.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerProfileModel"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -109,7 +109,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerProfileModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerProfileModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update a Load Balancer profile
+        /// Scoped API key permission:- `LoadBalancer.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerProfileModel"/></returns>
         /// <param name="body">The request body</param>
@@ -138,7 +138,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerProfileModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerProfileModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete a Load Balancer profile
+        /// Scoped API key permission:- `LoadBalancer.Delete`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -157,7 +157,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get a Load Balancer profile
+        /// Scoped API key permissions (any one of):- `LoadBalancer.Read`- `LoadBalancer.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -176,7 +176,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update a Load Balancer profile
+        /// Scoped API key permission:- `LoadBalancer.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

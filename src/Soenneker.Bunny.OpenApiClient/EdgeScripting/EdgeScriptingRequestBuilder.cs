@@ -3,6 +3,7 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute;
+using Soenneker.Bunny.OpenApiClient.EdgeScripting.Item;
 using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
@@ -19,6 +20,18 @@ namespace Soenneker.Bunny.OpenApiClient.EdgeScripting
         public global::Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.ComputeRequestBuilder Compute
         {
             get => new global::Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.ComputeRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>Gets an item from the Soenneker.Bunny.OpenApiClient.edgeScripting.item collection</summary>
+        /// <param name="position">The ID of the Edge Script.</param>
+        /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.EdgeScripting.Item.WithScriptItemRequestBuilder"/></returns>
+        public global::Soenneker.Bunny.OpenApiClient.EdgeScripting.Item.WithScriptItemRequestBuilder this[long position]
+        {
+            get
+            {
+                var urlTplParams = new Dictionary<string, object>(PathParameters);
+                urlTplParams.Add("scriptId", position);
+                return new global::Soenneker.Bunny.OpenApiClient.EdgeScripting.Item.WithScriptItemRequestBuilder(urlTplParams, RequestAdapter);
+            }
         }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Bunny.OpenApiClient.EdgeScripting.EdgeScriptingRequestBuilder"/> and sets the default values.

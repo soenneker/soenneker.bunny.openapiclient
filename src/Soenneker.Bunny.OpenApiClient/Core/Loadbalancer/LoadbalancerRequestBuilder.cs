@@ -53,7 +53,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer
         {
         }
         /// <summary>
-        /// Get the list of Load Balancer profiles
+        /// Scoped API key permissions (any one of):- `LoadBalancer.Read`- `LoadBalancer.Update`
         /// </summary>
         /// <returns>A List&lt;global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerProfileModel&gt;</returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -72,7 +72,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Create a new Load Balancer profile
+        /// Scoped API key permission:- `LoadBalancer.Create`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerProfileModel"/></returns>
         /// <param name="body">The request body</param>
@@ -101,7 +101,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerProfileModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerProfileModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get the list of Load Balancer profiles
+        /// Scoped API key permissions (any one of):- `LoadBalancer.Read`- `LoadBalancer.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -120,7 +120,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer
             return requestInfo;
         }
         /// <summary>
-        /// Create a new Load Balancer profile
+        /// Scoped API key permission:- `LoadBalancer.Create`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -151,7 +151,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer
             return new global::Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.LoadbalancerRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get the list of Load Balancer profiles
+        /// Scoped API key permissions (any one of):- `LoadBalancer.Read`- `LoadBalancer.Update`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class LoadbalancerRequestBuilderGetQueryParameters 

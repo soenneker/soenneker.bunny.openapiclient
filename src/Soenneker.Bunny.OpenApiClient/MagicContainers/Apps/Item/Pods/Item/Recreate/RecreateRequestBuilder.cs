@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Pods.Item.Recr
         {
         }
         /// <summary>
-        /// Recreate a pod, deleting previous one.
+        /// Recreate a pod, deleting previous one.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="Stream"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -67,7 +67,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Pods.Item.Recr
             return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Recreate a pod, deleting previous one.
+        /// Recreate a pod, deleting previous one.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

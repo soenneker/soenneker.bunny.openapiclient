@@ -7,6 +7,7 @@ using Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Autoscaling;
 using Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Containers;
 using Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Deploy;
 using Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Endpoints;
+using Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Exec;
 using Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Logs;
 using Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Overview;
 using Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Pods;
@@ -49,6 +50,11 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item
         public global::Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Endpoints.EndpointsRequestBuilder Endpoints
         {
             get => new global::Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Endpoints.EndpointsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The exec property</summary>
+        public global::Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Exec.ExecRequestBuilder Exec
+        {
+            get => new global::Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Exec.ExecRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The logs property</summary>
         public global::Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Logs.LogsRequestBuilder Logs
@@ -113,7 +119,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item
         {
         }
         /// <summary>
-        /// Marks the application for deletion and enqueues cleanup of all associated resources. Returns immediately; deletion is processed asynchronously.
+        /// Marks the application for deletion and enqueues cleanup of all associated resources. Returns immediately; deletion is processed asynchronously.Scoped API key permission:- `MagicContainers.Delete`
         /// </summary>
         /// <returns>A <see cref="Stream"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -144,7 +150,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item
             return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get application
+        /// Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.Application"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -173,7 +179,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.Application>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.Application.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Partially updates an existing application using JSON Merge Patch semantics. Only provided fields will be updated; existing fields not included in the request will remain unchanged. For arrays (containers, volumes, endpoints), items with matching IDs will be updated, items without IDs will be added as new, and items not included will be deleted.
+        /// Partially updates an existing application using JSON Merge Patch semantics. Only provided fields will be updated; existing fields not included in the request will remain unchanged. For arrays (containers, volumes, endpoints), items with matching IDs will be updated, items without IDs will be added as new, and items not included will be deleted.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.AddApplicationResponse"/></returns>
         /// <param name="body">The request body</param>
@@ -210,7 +216,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.AddApplicationResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.AddApplicationResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Updates an existing application with full replacement of all configuration fields.
+        /// Updates an existing application with full replacement of all configuration fields.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.AddApplicationResponse"/></returns>
         /// <param name="body">The request body</param>
@@ -247,7 +253,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.AddApplicationResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.AddApplicationResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Marks the application for deletion and enqueues cleanup of all associated resources. Returns immediately; deletion is processed asynchronously.
+        /// Marks the application for deletion and enqueues cleanup of all associated resources. Returns immediately; deletion is processed asynchronously.Scoped API key permission:- `MagicContainers.Delete`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -266,7 +272,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get application
+        /// Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -285,7 +291,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item
             return requestInfo;
         }
         /// <summary>
-        /// Partially updates an existing application using JSON Merge Patch semantics. Only provided fields will be updated; existing fields not included in the request will remain unchanged. For arrays (containers, volumes, endpoints), items with matching IDs will be updated, items without IDs will be added as new, and items not included will be deleted.
+        /// Partially updates an existing application using JSON Merge Patch semantics. Only provided fields will be updated; existing fields not included in the request will remain unchanged. For arrays (containers, volumes, endpoints), items with matching IDs will be updated, items without IDs will be added as new, and items not included will be deleted.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -307,7 +313,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item
             return requestInfo;
         }
         /// <summary>
-        /// Updates an existing application with full replacement of all configuration fields.
+        /// Updates an existing application with full replacement of all configuration fields.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

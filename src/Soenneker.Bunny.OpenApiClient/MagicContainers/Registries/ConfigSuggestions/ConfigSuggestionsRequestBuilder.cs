@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.ConfigSuggest
         {
         }
         /// <summary>
-        /// Gets recommended configuration for a container image including endpoint configurations and environment variables.
+        /// Gets recommended configuration for a container image including endpoint configurations and environment variables.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.ContainerConfigSuggestions"/></returns>
         /// <param name="body">The request body</param>
@@ -65,7 +65,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.ConfigSuggest
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.ContainerConfigSuggestions>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.ContainerConfigSuggestions.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Gets recommended configuration for a container image including endpoint configurations and environment variables.
+        /// Gets recommended configuration for a container image including endpoint configurations and environment variables.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

@@ -40,7 +40,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Regions
         {
         }
         /// <summary>
-        /// Lists all available regions where applications can be deployed, including their anycast support and capacity status. Optionally filter by GPU type and required GPU count.
+        /// Lists all available regions where applications can be deployed, including their anycast support and capacity status. Optionally filter by GPU type and required GPU count.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.ListRegionsResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -69,7 +69,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Regions
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.ListRegionsResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.ListRegionsResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Lists all available regions where applications can be deployed, including their anycast support and capacity status. Optionally filter by GPU type and required GPU count.
+        /// Lists all available regions where applications can be deployed, including their anycast support and capacity status. Optionally filter by GPU type and required GPU count.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -97,7 +97,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Regions
             return new global::Soenneker.Bunny.OpenApiClient.MagicContainers.Regions.RegionsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Lists all available regions where applications can be deployed, including their anycast support and capacity status. Optionally filter by GPU type and required GPU count.
+        /// Lists all available regions where applications can be deployed, including their anycast support and capacity status. Optionally filter by GPU type and required GPU count.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class RegionsRequestBuilderGetQueryParameters 

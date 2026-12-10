@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Logs.Labels.It
         {
         }
         /// <summary>
-        /// Get application log label values
+        /// Scoped API key permission:- `MagicContainers.Logs`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.GetApplicationLogLabelValuesResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -67,7 +67,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Logs.Labels.It
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.GetApplicationLogLabelValuesResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.GetApplicationLogLabelValuesResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get application log label values
+        /// Scoped API key permission:- `MagicContainers.Logs`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -95,7 +95,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Logs.Labels.It
             return new global::Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Logs.Labels.Item.WithLabelItemRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get application log label values
+        /// Scoped API key permission:- `MagicContainers.Logs`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class WithLabelItemRequestBuilderGetQueryParameters 

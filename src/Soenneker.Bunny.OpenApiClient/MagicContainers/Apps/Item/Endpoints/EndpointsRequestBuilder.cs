@@ -47,7 +47,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Endpoints
         {
         }
         /// <summary>
-        /// List endpoints from all containers for given application
+        /// List endpoints from all containers for given applicationScoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.ListEndpointsResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -76,7 +76,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Endpoints
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.ListEndpointsResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.ListEndpointsResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List endpoints from all containers for given application
+        /// List endpoints from all containers for given applicationScoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

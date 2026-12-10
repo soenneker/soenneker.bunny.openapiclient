@@ -83,7 +83,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries
         {
         }
         /// <summary>
-        /// Lists all container registries configured for the authenticated user.
+        /// Lists all container registries configured for the authenticated user.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.ListContainerRegistriesResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -110,7 +110,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.ListContainerRegistriesResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.ListContainerRegistriesResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Add a container registry for user.
+        /// Add a container registry for user.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.SaveContainerRegistryResult"/></returns>
         /// <param name="body">The request body</param>
@@ -141,7 +141,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.SaveContainerRegistryResult>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.SaveContainerRegistryResult.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Lists all container registries configured for the authenticated user.
+        /// Lists all container registries configured for the authenticated user.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -160,7 +160,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries
             return requestInfo;
         }
         /// <summary>
-        /// Add a container registry for user.
+        /// Add a container registry for user.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

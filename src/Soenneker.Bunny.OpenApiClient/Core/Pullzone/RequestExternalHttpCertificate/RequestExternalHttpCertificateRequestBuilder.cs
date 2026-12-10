@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.RequestExternalHttpCertifi
         {
         }
         /// <summary>
-        /// Request External HTTP Certificate
+        /// Scoped API key permission:- `PullZone.Update`
         /// </summary>
         /// <returns>A <see cref="UntypedNode"/></returns>
         /// <param name="body">The request body</param>
@@ -63,7 +63,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.RequestExternalHttpCertifi
             return await RequestAdapter.SendAsync<UntypedNode>(requestInfo, UntypedNode.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Request External HTTP Certificate
+        /// Scoped API key permission:- `PullZone.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

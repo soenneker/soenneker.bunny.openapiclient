@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item.Certificate.Issue
         {
         }
         /// <summary>
-        /// Issue new wildcard certificate
+        /// Scoped API key permission:- `DnsZone.Update`
         /// </summary>
         /// <returns>A <see cref="Stream"/></returns>
         /// <param name="body">The request body</param>
@@ -61,7 +61,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item.Certificate.Issue
             return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Issue new wildcard certificate
+        /// Scoped API key permission:- `DnsZone.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

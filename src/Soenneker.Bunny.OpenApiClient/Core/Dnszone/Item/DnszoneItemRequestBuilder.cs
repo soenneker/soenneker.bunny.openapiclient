@@ -70,7 +70,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item
         {
         }
         /// <summary>
-        /// Delete DNS Zone
+        /// Scoped API key permission:- `DnsZone.Delete`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -96,7 +96,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get DNS Zone
+        /// Scoped API key permissions (any one of):- `DnsZone.Read`- `DnsZone.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.DnsZoneModel"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -114,7 +114,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.DnsZoneModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.DnsZoneModel.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update DNS Zones
+        /// Scoped API key permission:- `DnsZone.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.DnsZoneModel"/></returns>
         /// <param name="body">The request body</param>
@@ -134,7 +134,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.DnsZoneModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.DnsZoneModel.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete DNS Zone
+        /// Scoped API key permission:- `DnsZone.Delete`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -153,7 +153,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get DNS Zone
+        /// Scoped API key permissions (any one of):- `DnsZone.Read`- `DnsZone.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -172,7 +172,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update DNS Zones
+        /// Scoped API key permission:- `DnsZone.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -203,7 +203,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item
             return new global::Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item.DnszoneItemRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get DNS Zone
+        /// Scoped API key permissions (any one of):- `DnsZone.Read`- `DnsZone.Update`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class DnszoneItemRequestBuilderGetQueryParameters 

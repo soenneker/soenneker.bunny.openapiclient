@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Log.Forwarding.Item
         {
         }
         /// <summary>
-        /// Delete a log-forwarding configuration.
+        /// Delete a log-forwarding configuration.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -51,7 +51,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Log.Forwarding.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get a specific log-forwarding configuration by ID.
+        /// Get a specific log-forwarding configuration by ID.Scoped API key permissions (any one of):- `MagicContainers.Read`- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.LogForwardingConfiguration"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -69,7 +69,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Log.Forwarding.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.LogForwardingConfiguration>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.LogForwardingConfiguration.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update an existing log-forwarding configuration.
+        /// Update an existing log-forwarding configuration.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.LogForwardingConfiguration"/></returns>
         /// <param name="body">The request body</param>
@@ -89,7 +89,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Log.Forwarding.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.LogForwardingConfiguration>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.LogForwardingConfiguration.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete a log-forwarding configuration.
+        /// Delete a log-forwarding configuration.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -107,7 +107,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Log.Forwarding.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get a specific log-forwarding configuration by ID.
+        /// Get a specific log-forwarding configuration by ID.Scoped API key permissions (any one of):- `MagicContainers.Read`- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -126,7 +126,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Log.Forwarding.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update an existing log-forwarding configuration.
+        /// Update an existing log-forwarding configuration.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

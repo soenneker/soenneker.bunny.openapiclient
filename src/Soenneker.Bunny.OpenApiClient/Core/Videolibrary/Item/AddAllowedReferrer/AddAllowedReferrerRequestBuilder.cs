@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Videolibrary.Item.AddAllowedReferre
         {
         }
         /// <summary>
-        /// Add Allowed Referer
+        /// Scoped API key permission:- `VideoLibrary.Update`
         /// </summary>
         /// <returns>A <see cref="Stream"/></returns>
         /// <param name="body">The request body</param>
@@ -61,7 +61,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Videolibrary.Item.AddAllowedReferre
             return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Add Allowed Referer
+        /// Scoped API key permission:- `VideoLibrary.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

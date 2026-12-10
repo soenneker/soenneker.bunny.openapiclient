@@ -35,6 +35,8 @@ namespace Soenneker.Bunny.OpenApiClient.Models
             else if (parseNode.GetChildNode("rollingUpdateFailurePolicy") is { } nullNodeRollingUpdateFailurePolicy && nullNodeRollingUpdateFailurePolicy.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RollingUpdateFailurePolicy = null;
             if (parseNode.GetChildNode("runtimeType") is null) { _explicitNullValueRuntimeType = default!; _explicitNullProperties?.Remove("runtimeType"); }
             else if (parseNode.GetChildNode("runtimeType") is { } nullNodeRuntimeType && nullNodeRuntimeType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) RuntimeType = null;
+            if (parseNode.GetChildNode("slug") is null) { _explicitNullValueSlug = default!; _explicitNullProperties?.Remove("slug"); }
+            else if (parseNode.GetChildNode("slug") is { } nullNodeSlug && nullNodeSlug.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Slug = null;
             if (parseNode.GetChildNode("terminationGracePeriodSeconds") is null) { _explicitNullValueTerminationGracePeriodSeconds = default!; _explicitNullProperties?.Remove("terminationGracePeriodSeconds"); }
             else if (parseNode.GetChildNode("terminationGracePeriodSeconds") is { } nullNodeTerminationGracePeriodSeconds && nullNodeTerminationGracePeriodSeconds.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TerminationGracePeriodSeconds = null;
             if (parseNode.GetChildNode("volumes") is null) { _explicitNullValueVolumes = default!; _explicitNullProperties?.Remove("volumes"); }
@@ -112,6 +114,16 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         /// <summary>The runtimeType property</summary>
         public global::Soenneker.Bunny.OpenApiClient.Models.ApplicationRuntimeType? RuntimeType { get => _explicitNullValueRuntimeType; set { _explicitNullValueRuntimeType = value; AdditionalData?.Remove("runtimeType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("runtimeType"); else _explicitNullProperties?.Remove("runtimeType"); } }
         private global::Soenneker.Bunny.OpenApiClient.Models.ApplicationRuntimeType? _explicitNullValueRuntimeType = default!;
+        /// <summary>Optional URL-safe slug for this application, used as a per-account alias for the by-slug endpoint.If omitted, a slug is auto-generated from the name. Must be lowercase alphanumeric withhyphens, 1-64 characters, unique per account. Only applied on create; ignored on update.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Slug { get => _explicitNullValueSlug; set { _explicitNullValueSlug = value; AdditionalData?.Remove("slug"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("slug"); else _explicitNullProperties?.Remove("slug"); } }
+        private string? _explicitNullValueSlug = default!;
+#nullable restore
+#else
+        public string Slug { get => _explicitNullValueSlug; set { _explicitNullValueSlug = value; AdditionalData?.Remove("slug"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("slug"); else _explicitNullProperties?.Remove("slug"); } }
+        private string _explicitNullValueSlug = default!;
+#endif
         /// <summary>The terminationGracePeriodSeconds property</summary>
         public long? TerminationGracePeriodSeconds { get => _explicitNullValueTerminationGracePeriodSeconds; set { _explicitNullValueTerminationGracePeriodSeconds = value; AdditionalData?.Remove("terminationGracePeriodSeconds"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("terminationGracePeriodSeconds"); else _explicitNullProperties?.Remove("terminationGracePeriodSeconds"); } }
         private long? _explicitNullValueTerminationGracePeriodSeconds = default!;
@@ -148,7 +160,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(11)
+            return new Dictionary<string, Action<IParseNode>>(12)
             {
                 { "autoScaling", n => { AutoScaling = n.GetObjectValue<global::Soenneker.Bunny.OpenApiClient.Models.AutoscalingSettings>(global::Soenneker.Bunny.OpenApiClient.Models.AutoscalingSettings.CreateFromDiscriminatorValue); } },
                 { "containerTemplates", n => { ContainerTemplates = n.GetCollectionOfObjectValues<global::Soenneker.Bunny.OpenApiClient.Models.ContainerRequest>(global::Soenneker.Bunny.OpenApiClient.Models.ContainerRequest.CreateFromDiscriminatorValue)?.AsList(); } },
@@ -159,6 +171,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
                 { "repositorySettings", n => { RepositorySettings = n.GetObjectValue<global::Soenneker.Bunny.OpenApiClient.Models.RepositorySettings>(global::Soenneker.Bunny.OpenApiClient.Models.RepositorySettings.CreateFromDiscriminatorValue); } },
                 { "rollingUpdateFailurePolicy", n => { var parsed = n.GetEnumValue<global::Soenneker.Bunny.OpenApiClient.Models.RollingUpdateFailurePolicy>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueRollingUpdateFailurePolicy = default; _explicitNullProperties?.Remove("rollingUpdateFailurePolicy"); AdditionalData["rollingUpdateFailurePolicy"] = unknown; } else { RollingUpdateFailurePolicy = parsed; AdditionalData.Remove("rollingUpdateFailurePolicy"); } } },
                 { "runtimeType", n => { var parsed = n.GetEnumValue<global::Soenneker.Bunny.OpenApiClient.Models.ApplicationRuntimeType>(); if (parsed == null && n.GetStringValue() is string unknown) { _explicitNullValueRuntimeType = default; _explicitNullProperties?.Remove("runtimeType"); AdditionalData["runtimeType"] = unknown; } else { RuntimeType = parsed; AdditionalData.Remove("runtimeType"); } } },
+                { "slug", n => { Slug = n.GetStringValue(); } },
                 { "terminationGracePeriodSeconds", n => { TerminationGracePeriodSeconds = n.GetLongValue(); } },
                 { "volumes", n => { Volumes = n.GetCollectionOfObjectValues<global::Soenneker.Bunny.OpenApiClient.Models.VolumeRequest>(global::Soenneker.Bunny.OpenApiClient.Models.VolumeRequest.CreateFromDiscriminatorValue)?.AsList(); } },
             };
@@ -179,6 +192,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.Bunny.OpenApiClient.Models.RepositorySettings>("repositorySettings", RepositorySettings);
             writer.WriteEnumValue<global::Soenneker.Bunny.OpenApiClient.Models.RollingUpdateFailurePolicy>("rollingUpdateFailurePolicy", RollingUpdateFailurePolicy);
             writer.WriteEnumValue<global::Soenneker.Bunny.OpenApiClient.Models.ApplicationRuntimeType>("runtimeType", RuntimeType);
+            writer.WriteStringValue("slug", Slug);
             writer.WriteLongValue("terminationGracePeriodSeconds", TerminationGracePeriodSeconds);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Bunny.OpenApiClient.Models.VolumeRequest>("volumes", Volumes);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

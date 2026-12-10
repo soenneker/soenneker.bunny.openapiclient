@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.RegionSettings
         {
         }
         /// <summary>
-        /// Retrieves the current region settings for an application, including allowed regions, required regions, and maximum allowed regions.
+        /// Retrieves the current region settings for an application, including allowed regions, required regions, and maximum allowed regions.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.RegionSettings"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -63,7 +63,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.RegionSettings
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.RegionSettings>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.RegionSettings.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Updates the region settings for an application, including allowed regions, required regions, and maximum allowed regions.
+        /// Updates the region settings for an application, including allowed regions, required regions, and maximum allowed regions.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="Stream"/></returns>
         /// <param name="body">The request body</param>
@@ -100,7 +100,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.RegionSettings
             return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Retrieves the current region settings for an application, including allowed regions, required regions, and maximum allowed regions.
+        /// Retrieves the current region settings for an application, including allowed regions, required regions, and maximum allowed regions.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -119,7 +119,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.RegionSettings
             return requestInfo;
         }
         /// <summary>
-        /// Updates the region settings for an application, including allowed regions, required regions, and maximum allowed regions.
+        /// Updates the region settings for an application, including allowed regions, required regions, and maximum allowed regions.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

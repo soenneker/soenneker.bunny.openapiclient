@@ -47,7 +47,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item.Origingroup.Item.
         {
         }
         /// <summary>
-        /// Add a new origin to an origin group
+        /// Scoped API key permission:- `LoadBalancer.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerOriginModel"/></returns>
         /// <param name="body">The request body</param>
@@ -76,7 +76,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item.Origingroup.Item.
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerOriginModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerOriginModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Add a new origin to an origin group
+        /// Scoped API key permission:- `LoadBalancer.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

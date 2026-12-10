@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Checkavailability
         {
         }
         /// <summary>
-        /// Check the DNS zone availability
+        /// Scoped API key permissions (any one of):- `DnsZone.Read`- `DnsZone.Update`- `DnsZone.Create`
         /// </summary>
         /// <returns>A <see cref="Stream"/></returns>
         /// <param name="body">The request body</param>
@@ -61,7 +61,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Checkavailability
             return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Check the DNS zone availability
+        /// Scoped API key permissions (any one of):- `DnsZone.Read`- `DnsZone.Update`- `DnsZone.Create`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

@@ -27,6 +27,8 @@ namespace Soenneker.Bunny.OpenApiClient.Models
             else if (parseNode.GetChildNode("Discount") is { } nullNodeDiscount && nullNodeDiscount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Discount = null;
             if (parseNode.GetChildNode("FilesStored") is null) { _explicitNullValueFilesStored = default!; _explicitNullProperties?.Remove("FilesStored"); }
             else if (parseNode.GetChildNode("FilesStored") is { } nullNodeFilesStored && nullNodeFilesStored.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FilesStored = null;
+            if (parseNode.GetChildNode("FtpEnabled") is null) { _explicitNullValueFtpEnabled = default!; _explicitNullProperties?.Remove("FtpEnabled"); }
+            else if (parseNode.GetChildNode("FtpEnabled") is { } nullNodeFtpEnabled && nullNodeFtpEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FtpEnabled = null;
             if (parseNode.GetChildNode("Id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("Id"); }
             else if (parseNode.GetChildNode("Id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("Name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("Name"); }
@@ -49,6 +51,8 @@ namespace Soenneker.Bunny.OpenApiClient.Models
             else if (parseNode.GetChildNode("Rewrite404To200") is { } nullNodeRewrite404To200 && nullNodeRewrite404To200.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Rewrite404To200 = null;
             if (parseNode.GetChildNode("S3Hostname") is null) { _explicitNullValueS3Hostname = default!; _explicitNullProperties?.Remove("S3Hostname"); }
             else if (parseNode.GetChildNode("S3Hostname") is { } nullNodeS3Hostname && nullNodeS3Hostname.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) S3Hostname = null;
+            if (parseNode.GetChildNode("SftpEnabled") is null) { _explicitNullValueSftpEnabled = default!; _explicitNullProperties?.Remove("SftpEnabled"); }
+            else if (parseNode.GetChildNode("SftpEnabled") is { } nullNodeSftpEnabled && nullNodeSftpEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SftpEnabled = null;
             if (parseNode.GetChildNode("StorageHostname") is null) { _explicitNullValueStorageHostname = default!; _explicitNullProperties?.Remove("StorageHostname"); }
             else if (parseNode.GetChildNode("StorageHostname") is { } nullNodeStorageHostname && nullNodeStorageHostname.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) StorageHostname = null;
             if (parseNode.GetChildNode("StorageUsed") is null) { _explicitNullValueStorageUsed = default!; _explicitNullProperties?.Remove("StorageUsed"); }
@@ -85,6 +89,9 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         /// <summary>The total number of files stored by this zone</summary>
         public long? FilesStored { get => _explicitNullValueFilesStored; set { _explicitNullValueFilesStored = value; AdditionalData?.Remove("FilesStored"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("FilesStored"); else _explicitNullProperties?.Remove("FilesStored"); } }
         private long? _explicitNullValueFilesStored = default!;
+        /// <summary>Whether FTP access is enabled.</summary>
+        public bool? FtpEnabled { get => _explicitNullValueFtpEnabled; set { _explicitNullValueFtpEnabled = value; AdditionalData?.Remove("FtpEnabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("FtpEnabled"); else _explicitNullProperties?.Remove("FtpEnabled"); } }
+        private bool? _explicitNullValueFtpEnabled = default!;
         /// <summary>The ID of the storage zone</summary>
         public long? Id { get => _explicitNullValueId; set { _explicitNullValueId = value; AdditionalData?.Remove("Id"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("Id"); else _explicitNullProperties?.Remove("Id"); } }
         private long? _explicitNullValueId = default!;
@@ -167,6 +174,9 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         public string S3Hostname { get => _explicitNullValueS3Hostname; set { _explicitNullValueS3Hostname = value; AdditionalData?.Remove("S3Hostname"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("S3Hostname"); else _explicitNullProperties?.Remove("S3Hostname"); } }
         private string _explicitNullValueS3Hostname = default!;
 #endif
+        /// <summary>Whether SFTP access is enabled.</summary>
+        public bool? SftpEnabled { get => _explicitNullValueSftpEnabled; set { _explicitNullValueSftpEnabled = value; AdditionalData?.Remove("SftpEnabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("SftpEnabled"); else _explicitNullProperties?.Remove("SftpEnabled"); } }
+        private bool? _explicitNullValueSftpEnabled = default!;
         /// <summary>Determines the storage hostname for this zone</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -219,13 +229,14 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(21)
+            return new Dictionary<string, Action<IParseNode>>(23)
             {
                 { "Custom404FilePath", n => { Custom404FilePath = n.GetStringValue(); } },
                 { "DateModified", n => { DateModified = n.GetDateTimeOffsetValue(); } },
                 { "Deleted", n => { Deleted = n.GetBoolValue(); } },
                 { "Discount", n => { Discount = n.GetIntValue(); } },
                 { "FilesStored", n => { FilesStored = n.GetLongValue(); } },
+                { "FtpEnabled", n => { FtpEnabled = n.GetBoolValue(); } },
                 { "Id", n => { Id = n.GetLongValue(); } },
                 { "Name", n => { Name = n.GetStringValue(); } },
                 { "Password", n => { Password = n.GetStringValue(); } },
@@ -237,6 +248,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
                 { "ReplicationRegions", n => { ReplicationRegions = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "Rewrite404To200", n => { Rewrite404To200 = n.GetBoolValue(); } },
                 { "S3Hostname", n => { S3Hostname = n.GetStringValue(); } },
+                { "SftpEnabled", n => { SftpEnabled = n.GetBoolValue(); } },
                 { "StorageHostname", n => { StorageHostname = n.GetStringValue(); } },
                 { "StorageUsed", n => { StorageUsed = n.GetLongValue(); } },
                 { "StorageZoneType", n => { StorageZoneType = n.GetIntValue(); } },
@@ -256,6 +268,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
             writer.WriteBoolValue("Deleted", Deleted);
             writer.WriteIntValue("Discount", Discount);
             writer.WriteLongValue("FilesStored", FilesStored);
+            writer.WriteBoolValue("FtpEnabled", FtpEnabled);
             writer.WriteLongValue("Id", Id);
             writer.WriteStringValue("Name", Name);
             writer.WriteStringValue("Password", Password);
@@ -267,6 +280,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
             writer.WriteCollectionOfPrimitiveValues<string>("ReplicationRegions", ReplicationRegions);
             writer.WriteBoolValue("Rewrite404To200", Rewrite404To200);
             writer.WriteStringValue("S3Hostname", S3Hostname);
+            writer.WriteBoolValue("SftpEnabled", SftpEnabled);
             writer.WriteStringValue("StorageHostname", StorageHostname);
             writer.WriteLongValue("StorageUsed", StorageUsed);
             writer.WriteIntValue("StorageZoneType", StorageZoneType);

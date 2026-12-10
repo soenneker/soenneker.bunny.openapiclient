@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.UpdatePrivateKeyType
         {
         }
         /// <summary>
-        /// Change hostname private key type
+        /// Scoped API key permission:- `PullZone.Update`
         /// </summary>
         /// <returns>A <see cref="Stream"/></returns>
         /// <param name="body">The request body</param>
@@ -61,7 +61,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.UpdatePrivateKeyType
             return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Change hostname private key type
+        /// Scoped API key permission:- `PullZone.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

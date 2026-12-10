@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Endpoints.Item
         {
         }
         /// <summary>
-        /// Delete endpoint of a container for given application.
+        /// Delete endpoint of a container for given application.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="Stream"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -65,7 +65,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Endpoints.Item
             return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update an existing endpoint for given application
+        /// Update an existing endpoint for given applicationScoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="Stream"/></returns>
         /// <param name="body">The request body</param>
@@ -102,7 +102,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Endpoints.Item
             return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete endpoint of a container for given application.
+        /// Delete endpoint of a container for given application.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -121,7 +121,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Endpoints.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update an existing endpoint for given application
+        /// Update an existing endpoint for given applicationScoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

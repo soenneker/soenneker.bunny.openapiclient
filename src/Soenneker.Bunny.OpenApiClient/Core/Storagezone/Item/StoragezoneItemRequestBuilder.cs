@@ -46,7 +46,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone.Item
         {
         }
         /// <summary>
-        /// Delete Storage Zone
+        /// Scoped API key permission:- `StorageZone.Delete`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -63,7 +63,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get Storage Zone
+        /// Scoped API key permissions (any one of):- `StorageZone.Read`- `StorageZone.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.StorageZoneModel"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -81,7 +81,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.StorageZoneModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.StorageZoneModel.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update Storage Zone
+        /// Scoped API key permission:- `StorageZone.Update`
         /// </summary>
         /// <param name="body">The request body</param>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -107,7 +107,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete Storage Zone
+        /// Scoped API key permission:- `StorageZone.Delete`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -125,7 +125,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get Storage Zone
+        /// Scoped API key permissions (any one of):- `StorageZone.Read`- `StorageZone.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -144,7 +144,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update Storage Zone
+        /// Scoped API key permission:- `StorageZone.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -175,7 +175,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone.Item
             return new global::Soenneker.Bunny.OpenApiClient.Core.Storagezone.Item.StoragezoneItemRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Delete Storage Zone
+        /// Scoped API key permission:- `StorageZone.Delete`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class StoragezoneItemRequestBuilderDeleteQueryParameters 

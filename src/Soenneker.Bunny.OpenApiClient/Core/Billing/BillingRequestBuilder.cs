@@ -58,7 +58,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Billing
         {
         }
         /// <summary>
-        /// Get the billing status details
+        /// Get the billing status detailsScoped API key permission:- `Billing.Read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.BillingModel"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -76,7 +76,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Billing
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.BillingModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.BillingModel.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get the billing status details
+        /// Get the billing status detailsScoped API key permission:- `Billing.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

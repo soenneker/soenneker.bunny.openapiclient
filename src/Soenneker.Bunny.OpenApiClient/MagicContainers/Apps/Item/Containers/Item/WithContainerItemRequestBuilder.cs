@@ -46,7 +46,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Containers.Ite
         {
         }
         /// <summary>
-        /// Deletes a container template from an application.
+        /// Deletes a container template from an application.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="Stream"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -79,7 +79,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Containers.Ite
             return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Gets a container template within an application.
+        /// Gets a container template within an application.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.ContainerTemplate"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -108,7 +108,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Containers.Ite
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.ContainerTemplate>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.ContainerTemplate.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Partially updates a container template within an application. Only provided fields will be updated; existing fields not included in the request will remain unchanged.
+        /// Partially updates a container template within an application. Only provided fields will be updated; existing fields not included in the request will remain unchanged.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.ContainerTemplate"/></returns>
         /// <param name="body">The request body</param>
@@ -143,7 +143,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Containers.Ite
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.ContainerTemplate>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.ContainerTemplate.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Deletes a container template from an application.
+        /// Deletes a container template from an application.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -162,7 +162,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Containers.Ite
             return requestInfo;
         }
         /// <summary>
-        /// Gets a container template within an application.
+        /// Gets a container template within an application.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -181,7 +181,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Containers.Ite
             return requestInfo;
         }
         /// <summary>
-        /// Partially updates a container template within an application. Only provided fields will be updated; existing fields not included in the request will remain unchanged.
+        /// Partially updates a container template within an application. Only provided fields will be updated; existing fields not included in the request will remain unchanged.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

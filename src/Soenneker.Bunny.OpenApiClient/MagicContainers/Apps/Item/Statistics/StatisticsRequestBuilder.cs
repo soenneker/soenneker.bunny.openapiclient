@@ -40,7 +40,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Statistics
         {
         }
         /// <summary>
-        /// Retrieves historical statistics for an application including CPU, RAM, traffic, latency, and volume usage over a specified time period.
+        /// Retrieves historical statistics for an application including CPU, RAM, traffic, latency, and volume usage over a specified time period.Scoped API key permission:- `MagicContainers.Statistics`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.Statistics"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -72,7 +72,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Statistics
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.Statistics>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.Statistics.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Retrieves historical statistics for an application including CPU, RAM, traffic, latency, and volume usage over a specified time period.
+        /// Retrieves historical statistics for an application including CPU, RAM, traffic, latency, and volume usage over a specified time period.Scoped API key permission:- `MagicContainers.Statistics`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -102,7 +102,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Statistics
             return new global::Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Statistics.StatisticsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Retrieves historical statistics for an application including CPU, RAM, traffic, latency, and volume usage over a specified time period.
+        /// Retrieves historical statistics for an application including CPU, RAM, traffic, latency, and volume usage over a specified time period.Scoped API key permission:- `MagicContainers.Statistics`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class StatisticsRequestBuilderGetQueryParameters 

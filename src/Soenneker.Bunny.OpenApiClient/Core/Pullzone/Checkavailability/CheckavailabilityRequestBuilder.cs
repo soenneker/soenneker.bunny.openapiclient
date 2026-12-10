@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Checkavailability
         {
         }
         /// <summary>
-        /// Check the pull zone availability
+        /// Scoped API key permissions (any one of):- `PullZone.Read`- `PullZone.Update`- `PullZone.Create`
         /// </summary>
         /// <returns>A <see cref="Stream"/></returns>
         /// <param name="body">The request body</param>
@@ -61,7 +61,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Checkavailability
             return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Check the pull zone availability
+        /// Scoped API key permissions (any one of):- `PullZone.Read`- `PullZone.Update`- `PullZone.Create`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

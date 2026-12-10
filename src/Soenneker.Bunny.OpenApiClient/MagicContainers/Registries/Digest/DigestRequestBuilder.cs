@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.Digest
         {
         }
         /// <summary>
-        /// Retrieves the digest information for a specific container image tag.
+        /// Retrieves the digest information for a specific container image tag.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.ImageTagInfo"/></returns>
         /// <param name="body">The request body</param>
@@ -65,7 +65,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.Digest
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.ImageTagInfo>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.ImageTagInfo.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Retrieves the digest information for a specific container image tag.
+        /// Retrieves the digest information for a specific container image tag.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

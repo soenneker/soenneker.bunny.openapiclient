@@ -17,6 +17,8 @@ namespace Soenneker.Bunny.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("containerUsesHttps") is null) { _explicitNullValueContainerUsesHttps = default!; _explicitNullProperties?.Remove("containerUsesHttps"); }
+            else if (parseNode.GetChildNode("containerUsesHttps") is { } nullNodeContainerUsesHttps && nullNodeContainerUsesHttps.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ContainerUsesHttps = null;
             if (parseNode.GetChildNode("isSslEnabled") is null) { _explicitNullValueIsSslEnabled = default!; _explicitNullProperties?.Remove("isSslEnabled"); }
             else if (parseNode.GetChildNode("isSslEnabled") is { } nullNodeIsSslEnabled && nullNodeIsSslEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) IsSslEnabled = null;
             if (parseNode.GetChildNode("portMappings") is null) { _explicitNullValuePortMappings = default!; _explicitNullProperties?.Remove("portMappings"); }
@@ -29,7 +31,10 @@ namespace Soenneker.Bunny.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>The isSslEnabled property</summary>
+        /// <summary>The container serves HTTPS on its port, so the edge connects to it over TLS; omit on update to keep the current value.</summary>
+        public bool? ContainerUsesHttps { get => _explicitNullValueContainerUsesHttps; set { _explicitNullValueContainerUsesHttps = value; AdditionalData?.Remove("containerUsesHttps"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("containerUsesHttps"); else _explicitNullProperties?.Remove("containerUsesHttps"); } }
+        private bool? _explicitNullValueContainerUsesHttps = default!;
+        /// <summary>Forces HTTPS for visitors on the endpoint&apos;s CDN hostname; it does not change how the edge reaches the container.</summary>
         public bool? IsSslEnabled { get => _explicitNullValueIsSslEnabled; set { _explicitNullValueIsSslEnabled = value; AdditionalData?.Remove("isSslEnabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("isSslEnabled"); else _explicitNullProperties?.Remove("isSslEnabled"); } }
         private bool? _explicitNullValueIsSslEnabled = default!;
         /// <summary>The portMappings property</summary>
@@ -78,8 +83,9 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(4)
+            return new Dictionary<string, Action<IParseNode>>(5)
             {
+                { "containerUsesHttps", n => { ContainerUsesHttps = n.GetBoolValue(); } },
                 { "isSslEnabled", n => { IsSslEnabled = n.GetBoolValue(); } },
                 { "portMappings", n => { PortMappings = n.GetCollectionOfObjectValues<global::Soenneker.Bunny.OpenApiClient.Models.ContainerPortMappingRequest>(global::Soenneker.Bunny.OpenApiClient.Models.ContainerPortMappingRequest.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "pullZoneId", n => { PullZoneId = n.GetIntValue(); } },
@@ -93,6 +99,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteBoolValue("containerUsesHttps", ContainerUsesHttps);
             writer.WriteBoolValue("isSslEnabled", IsSslEnabled);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Bunny.OpenApiClient.Models.ContainerPortMappingRequest>("portMappings", PortMappings);
             writer.WriteIntValue("pullZoneId", PullZoneId);

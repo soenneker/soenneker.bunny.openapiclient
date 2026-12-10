@@ -100,7 +100,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Videolibrary.Item
         {
         }
         /// <summary>
-        /// Delete Video Library
+        /// Scoped API key permission:- `VideoLibrary.Delete`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -124,7 +124,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Videolibrary.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get Video Library
+        /// Scoped API key permissions (any one of):- `VideoLibrary.Read`- `VideoLibrary.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.VideoLibraryModel"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -153,7 +153,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Videolibrary.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.VideoLibraryModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.VideoLibraryModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update Video Library
+        /// Scoped API key permission:- `VideoLibrary.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.VideoLibraryModel"/></returns>
         /// <param name="body">The request body</param>
@@ -180,7 +180,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Videolibrary.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.VideoLibraryModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.VideoLibraryModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete Video Library
+        /// Scoped API key permission:- `VideoLibrary.Delete`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -199,7 +199,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Videolibrary.Item
             return requestInfo;
         }
         /// <summary>
-        /// Get Video Library
+        /// Scoped API key permissions (any one of):- `VideoLibrary.Read`- `VideoLibrary.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -218,7 +218,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Videolibrary.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update Video Library
+        /// Scoped API key permission:- `VideoLibrary.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

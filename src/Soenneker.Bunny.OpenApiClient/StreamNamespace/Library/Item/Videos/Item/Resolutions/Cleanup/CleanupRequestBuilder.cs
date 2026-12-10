@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.StreamNamespace.Library.Item.Videos.Item
         {
         }
         /// <summary>
-        /// Deletes stored resolution files that are no longer configured for the library, or the specific resolutions passed in resolutionsToDelete/allResolutions. This cannot be undone. If the library has &apos;keep original files&apos; turned off, the original source file is also deleted as part of this cleanup even when deleteOriginal is not set.
+        /// Deletes stored resolution files that are no longer configured for the library, or the specific resolutions passed in resolutionsToDelete/allResolutions. This cannot be undone. If the library has &apos;keep original files&apos; turned off, the original source file is also deleted as part of this cleanup even when deleteOriginal is not set.Scoped API key permission:- `VideoLibrary.Delete`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.StatusModelOfResolutionsCleanupModel"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -63,7 +63,7 @@ namespace Soenneker.Bunny.OpenApiClient.StreamNamespace.Library.Item.Videos.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.StatusModelOfResolutionsCleanupModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.StatusModelOfResolutionsCleanupModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Deletes stored resolution files that are no longer configured for the library, or the specific resolutions passed in resolutionsToDelete/allResolutions. This cannot be undone. If the library has &apos;keep original files&apos; turned off, the original source file is also deleted as part of this cleanup even when deleteOriginal is not set.
+        /// Deletes stored resolution files that are no longer configured for the library, or the specific resolutions passed in resolutionsToDelete/allResolutions. This cannot be undone. If the library has &apos;keep original files&apos; turned off, the original source file is also deleted as part of this cleanup even when deleteOriginal is not set.Scoped API key permission:- `VideoLibrary.Delete`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -91,7 +91,7 @@ namespace Soenneker.Bunny.OpenApiClient.StreamNamespace.Library.Item.Videos.Item
             return new global::Soenneker.Bunny.OpenApiClient.StreamNamespace.Library.Item.Videos.Item.Resolutions.Cleanup.CleanupRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Deletes stored resolution files that are no longer configured for the library, or the specific resolutions passed in resolutionsToDelete/allResolutions. This cannot be undone. If the library has &apos;keep original files&apos; turned off, the original source file is also deleted as part of this cleanup even when deleteOriginal is not set.
+        /// Deletes stored resolution files that are no longer configured for the library, or the specific resolutions passed in resolutionsToDelete/allResolutions. This cannot be undone. If the library has &apos;keep original files&apos; turned off, the original source file is also deleted as part of this cleanup even when deleteOriginal is not set.Scoped API key permission:- `VideoLibrary.Delete`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class CleanupRequestBuilderPostQueryParameters 

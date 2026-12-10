@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Undeploy
         {
         }
         /// <summary>
-        /// Undeploys an application, stopping all running instances.
+        /// Undeploys an application, stopping all running instances.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="Stream"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -65,7 +65,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Undeploy
             return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Undeploys an application, stopping all running instances.
+        /// Undeploys an application, stopping all running instances.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

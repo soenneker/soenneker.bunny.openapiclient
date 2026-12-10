@@ -47,7 +47,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Logs.Labels
         {
         }
         /// <summary>
-        /// List application log labels
+        /// Scoped API key permission:- `MagicContainers.Logs`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.ListApplicationLogLabelsResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -78,7 +78,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Logs.Labels
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.ListApplicationLogLabelsResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.ListApplicationLogLabelsResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List application log labels
+        /// Scoped API key permission:- `MagicContainers.Logs`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

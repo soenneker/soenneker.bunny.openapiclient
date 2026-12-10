@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.Item
         {
         }
         /// <summary>
-        /// Deletes a container registry. Returns an error if the registry is currently in use by any applications.
+        /// Deletes a container registry. Returns an error if the registry is currently in use by any applications.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.RemoveContainerRegistryResult"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -63,7 +63,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.RemoveContainerRegistryResult>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.RemoveContainerRegistryResult.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Retrieves a specific container registry by its ID.
+        /// Retrieves a specific container registry by its ID.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.ContainerRegistry"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -92,7 +92,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.ContainerRegistry>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.ContainerRegistry.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Updates an existing container registry configuration including credentials.
+        /// Updates an existing container registry configuration including credentials.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.SaveContainerRegistryResult"/></returns>
         /// <param name="body">The request body</param>
@@ -125,7 +125,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.SaveContainerRegistryResult>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.SaveContainerRegistryResult.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Deletes a container registry. Returns an error if the registry is currently in use by any applications.
+        /// Deletes a container registry. Returns an error if the registry is currently in use by any applications.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -144,7 +144,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.Item
             return requestInfo;
         }
         /// <summary>
-        /// Retrieves a specific container registry by its ID.
+        /// Retrieves a specific container registry by its ID.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -163,7 +163,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.Item
             return requestInfo;
         }
         /// <summary>
-        /// Updates an existing container registry configuration including credentials.
+        /// Updates an existing container registry configuration including credentials.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

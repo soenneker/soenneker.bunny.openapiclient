@@ -17,12 +17,16 @@ namespace Soenneker.Bunny.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("FtpEnabled") is null) { _explicitNullValueFtpEnabled = default!; _explicitNullProperties?.Remove("FtpEnabled"); }
+            else if (parseNode.GetChildNode("FtpEnabled") is { } nullNodeFtpEnabled && nullNodeFtpEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FtpEnabled = null;
             if (parseNode.GetChildNode("Name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("Name"); }
             else if (parseNode.GetChildNode("Name") is { } nullNodeName && nullNodeName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Name = null;
             if (parseNode.GetChildNode("Region") is null) { _explicitNullValueRegion = default!; _explicitNullProperties?.Remove("Region"); }
             else if (parseNode.GetChildNode("Region") is { } nullNodeRegion && nullNodeRegion.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Region = null;
             if (parseNode.GetChildNode("ReplicationRegions") is null) { _explicitNullValueReplicationRegions = default!; _explicitNullProperties?.Remove("ReplicationRegions"); }
             else if (parseNode.GetChildNode("ReplicationRegions") is { } nullNodeReplicationRegions && nullNodeReplicationRegions.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ReplicationRegions = null;
+            if (parseNode.GetChildNode("SftpEnabled") is null) { _explicitNullValueSftpEnabled = default!; _explicitNullProperties?.Remove("SftpEnabled"); }
+            else if (parseNode.GetChildNode("SftpEnabled") is { } nullNodeSftpEnabled && nullNodeSftpEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SftpEnabled = null;
             if (parseNode.GetChildNode("StorageZoneType") is null) { _explicitNullValueStorageZoneType = default!; _explicitNullProperties?.Remove("StorageZoneType"); }
             else if (parseNode.GetChildNode("StorageZoneType") is { } nullNodeStorageZoneType && nullNodeStorageZoneType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) StorageZoneType = null;
             if (parseNode.GetChildNode("ZoneTier") is null) { _explicitNullValueZoneTier = default!; _explicitNullProperties?.Remove("ZoneTier"); }
@@ -31,6 +35,9 @@ namespace Soenneker.Bunny.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>Whether FTP access is enabled. Omitted or null defaults to false.</summary>
+        public bool? FtpEnabled { get => _explicitNullValueFtpEnabled; set { _explicitNullValueFtpEnabled = value; AdditionalData?.Remove("FtpEnabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("FtpEnabled"); else _explicitNullProperties?.Remove("FtpEnabled"); } }
+        private bool? _explicitNullValueFtpEnabled = default!;
         /// <summary>The name of the storage zone</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -61,6 +68,9 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         public List<string> ReplicationRegions { get => _explicitNullValueReplicationRegions; set { _explicitNullValueReplicationRegions = value; AdditionalData?.Remove("ReplicationRegions"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ReplicationRegions"); else _explicitNullProperties?.Remove("ReplicationRegions"); } }
         private List<string> _explicitNullValueReplicationRegions = default!;
 #endif
+        /// <summary>Whether SFTP access is enabled. Omitted or null defaults to false.</summary>
+        public bool? SftpEnabled { get => _explicitNullValueSftpEnabled; set { _explicitNullValueSftpEnabled = value; AdditionalData?.Remove("SftpEnabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("SftpEnabled"); else _explicitNullProperties?.Remove("SftpEnabled"); } }
+        private bool? _explicitNullValueSftpEnabled = default!;
         /// <summary>The Storage Zone S3 support type0 = Not Supported1 = Supported</summary>
         public int? StorageZoneType { get => _explicitNullValueStorageZoneType; set { _explicitNullValueStorageZoneType = value; AdditionalData?.Remove("StorageZoneType"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("StorageZoneType"); else _explicitNullProperties?.Remove("StorageZoneType"); } }
         private int? _explicitNullValueStorageZoneType = default!;
@@ -90,11 +100,13 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(5)
+            return new Dictionary<string, Action<IParseNode>>(7)
             {
+                { "FtpEnabled", n => { FtpEnabled = n.GetBoolValue(); } },
                 { "Name", n => { Name = n.GetStringValue(); } },
                 { "Region", n => { Region = n.GetStringValue(); } },
                 { "ReplicationRegions", n => { ReplicationRegions = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
+                { "SftpEnabled", n => { SftpEnabled = n.GetBoolValue(); } },
                 { "StorageZoneType", n => { StorageZoneType = n.GetIntValue(); } },
                 { "ZoneTier", n => { ZoneTier = n.GetIntValue(); } },
             };
@@ -106,9 +118,11 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteBoolValue("FtpEnabled", FtpEnabled);
             writer.WriteStringValue("Name", Name);
             writer.WriteStringValue("Region", Region);
             writer.WriteCollectionOfPrimitiveValues<string>("ReplicationRegions", ReplicationRegions);
+            writer.WriteBoolValue("SftpEnabled", SftpEnabled);
             writer.WriteIntValue("StorageZoneType", StorageZoneType);
             writer.WriteIntValue("ZoneTier", ZoneTier);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

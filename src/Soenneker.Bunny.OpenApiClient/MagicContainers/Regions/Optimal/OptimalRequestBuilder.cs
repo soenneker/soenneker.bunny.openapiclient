@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Regions.Optimal
         {
         }
         /// <summary>
-        /// Returns the optimal base region for deployment based on the user&apos;s CDN server token location. Optionally filter by GPU type and required GPU count.
+        /// Returns the optimal base region for deployment based on the user&apos;s CDN server token location. Optionally filter by GPU type and required GPU count.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.OptimalBaseRegionResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -61,7 +61,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Regions.Optimal
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.OptimalBaseRegionResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.OptimalBaseRegionResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Returns the optimal base region for deployment based on the user&apos;s CDN server token location. Optionally filter by GPU type and required GPU count.
+        /// Returns the optimal base region for deployment based on the user&apos;s CDN server token location. Optionally filter by GPU type and required GPU count.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -89,7 +89,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Regions.Optimal
             return new global::Soenneker.Bunny.OpenApiClient.MagicContainers.Regions.Optimal.OptimalRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Returns the optimal base region for deployment based on the user&apos;s CDN server token location. Optionally filter by GPU type and required GPU count.
+        /// Returns the optimal base region for deployment based on the user&apos;s CDN server token location. Optionally filter by GPU type and required GPU count.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class OptimalRequestBuilderGetQueryParameters 

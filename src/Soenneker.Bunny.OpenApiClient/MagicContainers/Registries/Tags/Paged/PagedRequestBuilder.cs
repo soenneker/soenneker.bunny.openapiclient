@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.Tags.Paged
         {
         }
         /// <summary>
-        /// Lists one page of the tags of a container image, in the order the registry returns them (newest first for Docker Hub images whose tags the registry can&apos;t list in time). The response cursor is the cursor of the next page; it is empty on the last page.
+        /// Lists one page of the tags of a container image, in the order the registry returns them (newest first for Docker Hub images whose tags the registry can&apos;t list in time). The response cursor is the cursor of the next page; it is empty on the last page.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.ListContainerImageTagsPageResponse"/></returns>
         /// <param name="body">The request body</param>
@@ -67,7 +67,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.Tags.Paged
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.ListContainerImageTagsPageResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.ListContainerImageTagsPageResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Lists one page of the tags of a container image, in the order the registry returns them (newest first for Docker Hub images whose tags the registry can&apos;t list in time). The response cursor is the cursor of the next page; it is empty on the last page.
+        /// Lists one page of the tags of a container image, in the order the registry returns them (newest first for Docker Hub images whose tags the registry can&apos;t list in time). The response cursor is the cursor of the next page; it is empty on the last page.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

@@ -47,7 +47,7 @@ namespace Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script
         {
         }
         /// <summary>
-        /// List Edge Scripts
+        /// Scoped API key permissions (any one of):- `EdgeScript.Read`- `EdgeScript.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.PaginationListModelOfEdgeScriptModel"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -65,7 +65,7 @@ namespace Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.PaginationListModelOfEdgeScriptModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.PaginationListModelOfEdgeScriptModel.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Add Edge Script
+        /// Scoped API key permission:- `EdgeScript.Create`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptModel"/></returns>
         /// <param name="body">The request body</param>
@@ -92,7 +92,7 @@ namespace Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List Edge Scripts
+        /// Scoped API key permissions (any one of):- `EdgeScript.Read`- `EdgeScript.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -111,7 +111,7 @@ namespace Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script
             return requestInfo;
         }
         /// <summary>
-        /// Add Edge Script
+        /// Scoped API key permission:- `EdgeScript.Create`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -142,7 +142,7 @@ namespace Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script
             return new global::Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.ScriptRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List Edge Scripts
+        /// Scoped API key permissions (any one of):- `EdgeScript.Read`- `EdgeScript.Update`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class ScriptRequestBuilderGetQueryParameters 

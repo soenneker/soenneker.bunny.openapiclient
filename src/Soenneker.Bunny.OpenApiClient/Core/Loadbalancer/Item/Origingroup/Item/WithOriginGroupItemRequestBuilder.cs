@@ -40,7 +40,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item.Origingroup.Item
         {
         }
         /// <summary>
-        /// Delete an origin group from a Load Balancer profile
+        /// Scoped API key permission:- `LoadBalancer.Update`
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -64,7 +64,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item.Origingroup.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Update an origin group in a Load Balancer profile
+        /// Scoped API key permission:- `LoadBalancer.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerOriginGroupModel"/></returns>
         /// <param name="body">The request body</param>
@@ -93,7 +93,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item.Origingroup.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerOriginGroupModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerOriginGroupModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Delete an origin group from a Load Balancer profile
+        /// Scoped API key permission:- `LoadBalancer.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -112,7 +112,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item.Origingroup.Item
             return requestInfo;
         }
         /// <summary>
-        /// Update an origin group in a Load Balancer profile
+        /// Scoped API key permission:- `LoadBalancer.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

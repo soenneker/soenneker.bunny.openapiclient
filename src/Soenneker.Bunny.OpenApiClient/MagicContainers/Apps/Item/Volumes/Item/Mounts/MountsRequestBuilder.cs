@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Volumes.Item.M
         {
         }
         /// <summary>
-        /// Sets every application container that mounts the volume and the path it is mounted at, in a single application update. Containers left out of the list stop mounting the volume; an empty list detaches it from the application.
+        /// Sets every application container that mounts the volume and the path it is mounted at, in a single application update. Containers left out of the list stop mounting the volume; an empty list detaches it from the application.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.SetVolumeMountsResponse"/></returns>
         /// <param name="body">Set volume mounts request</param>
@@ -67,7 +67,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Volumes.Item.M
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.SetVolumeMountsResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.SetVolumeMountsResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Sets every application container that mounts the volume and the path it is mounted at, in a single application update. Containers left out of the list stop mounting the volume; an empty list detaches it from the application.
+        /// Sets every application container that mounts the volume and the path it is mounted at, in a single application update. Containers left out of the list stop mounting the volume; an empty list detaches it from the application.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">Set volume mounts request</param>

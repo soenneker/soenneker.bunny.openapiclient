@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item.Dnssec
         {
         }
         /// <summary>
-        /// Disable DNSSEC on a DNS Zone
+        /// Scoped API key permission:- `DnsZone.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.DnsSecDsRecordModel"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -52,7 +52,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item.Dnssec
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.DnsSecDsRecordModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.DnsSecDsRecordModel.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Enable DNSSEC on a DNS Zone
+        /// Scoped API key permission:- `DnsZone.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.DnsSecDsRecordModel"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -70,7 +70,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item.Dnssec
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.DnsSecDsRecordModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.DnsSecDsRecordModel.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Disable DNSSEC on a DNS Zone
+        /// Scoped API key permission:- `DnsZone.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -89,7 +89,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item.Dnssec
             return requestInfo;
         }
         /// <summary>
-        /// Enable DNSSEC on a DNS Zone
+        /// Scoped API key permission:- `DnsZone.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

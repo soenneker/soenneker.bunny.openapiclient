@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.Optimizer.Statistics
         {
         }
         /// <summary>
-        /// Get optimizer statistics
+        /// Scoped API key permission:- `PullZone.Statistics`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.OptimizerStatisticsModel"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -59,7 +59,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.Optimizer.Statistics
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.OptimizerStatisticsModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.OptimizerStatisticsModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get optimizer statistics
+        /// Scoped API key permission:- `PullZone.Statistics`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -87,7 +87,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.Optimizer.Statistics
             return new global::Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.Optimizer.Statistics.StatisticsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get optimizer statistics
+        /// Scoped API key permission:- `PullZone.Statistics`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class StatisticsRequestBuilderGetQueryParameters 

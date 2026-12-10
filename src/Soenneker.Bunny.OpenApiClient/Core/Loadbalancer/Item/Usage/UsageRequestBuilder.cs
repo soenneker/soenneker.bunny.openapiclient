@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item.Usage
         {
         }
         /// <summary>
-        /// Get current-period request usage and pricing for a Load Balancer
+        /// Scoped API key permission:- `LoadBalancer.Statistics`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerUsageModel"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -61,7 +61,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item.Usage
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerUsageModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerUsageModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get current-period request usage and pricing for a Load Balancer
+        /// Scoped API key permission:- `LoadBalancer.Statistics`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -89,7 +89,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item.Usage
             return new global::Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item.Usage.UsageRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get current-period request usage and pricing for a Load Balancer
+        /// Scoped API key permission:- `LoadBalancer.Statistics`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class UsageRequestBuilderGetQueryParameters 

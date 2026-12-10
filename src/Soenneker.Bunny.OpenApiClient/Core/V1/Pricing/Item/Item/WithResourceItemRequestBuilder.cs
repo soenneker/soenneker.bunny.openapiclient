@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.V1.Pricing.Item.Item
         {
         }
         /// <summary>
-        /// Get active price for a resource and optionally cost estimate if usage amount provided
+        /// Scoped API key permission:- `Billing.Read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.PriceEstimationModel"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -63,7 +63,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.V1.Pricing.Item.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.PriceEstimationModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.PriceEstimationModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get active price for a resource and optionally cost estimate if usage amount provided
+        /// Scoped API key permission:- `Billing.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -91,7 +91,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.V1.Pricing.Item.Item
             return new global::Soenneker.Bunny.OpenApiClient.Core.V1.Pricing.Item.Item.WithResourceItemRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get active price for a resource and optionally cost estimate if usage amount provided
+        /// Scoped API key permission:- `Billing.Read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class WithResourceItemRequestBuilderGetQueryParameters 

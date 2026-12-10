@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Billing.PaymentRequests
         {
         }
         /// <summary>
-        /// Get Pending Payment Requests
+        /// Scoped API key permission:- `Billing.Read`
         /// </summary>
         /// <returns>A List&lt;global::Soenneker.Bunny.OpenApiClient.Models.PaymentRequestModel&gt;</returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -53,7 +53,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Billing.PaymentRequests
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Get Pending Payment Requests
+        /// Scoped API key permission:- `Billing.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

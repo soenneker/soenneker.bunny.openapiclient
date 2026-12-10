@@ -33,6 +33,9 @@ namespace Soenneker.Bunny.OpenApiClient.Core.User.Audit.Item
         public WithDateItemRequestBuilder(string rawUrl, IRequestAdapter requestAdapter) : base(requestAdapter, "{+baseurl}/core/user/audit/{date}{?ActorId*,ContinuationToken*,Limit*,Order*,Product*,ResourceId*,ResourceType*}", rawUrl)
         {
         }
+        /// <summary>
+        /// Scoped API key permission:- `AuditLog.Read`
+        /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.GetUserAuditLogResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -55,6 +58,9 @@ namespace Soenneker.Bunny.OpenApiClient.Core.User.Audit.Item
             };
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.GetUserAuditLogResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.GetUserAuditLogResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
+        /// <summary>
+        /// Scoped API key permission:- `AuditLog.Read`
+        /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -80,10 +86,11 @@ namespace Soenneker.Bunny.OpenApiClient.Core.User.Audit.Item
         {
             return new global::Soenneker.Bunny.OpenApiClient.Core.User.Audit.Item.WithDateItemRequestBuilder(rawUrl, RequestAdapter);
         }
+        /// <summary>
+        /// Scoped API key permission:- `AuditLog.Read`
+        /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
-        #pragma warning disable CS1591
         public partial class WithDateItemRequestBuilderGetQueryParameters 
-        #pragma warning restore CS1591
         {
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable

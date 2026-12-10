@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone.Item.Statistics.Egress
         {
         }
         /// <summary>
-        /// Get Storage Zone Egress Statistics
+        /// Scoped API key permission:- `StorageZone.Statistics`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.StorageZoneEgressStatisticsModel"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -59,7 +59,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone.Item.Statistics.Egress
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.StorageZoneEgressStatisticsModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.StorageZoneEgressStatisticsModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Get Storage Zone Egress Statistics
+        /// Scoped API key permission:- `StorageZone.Statistics`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -87,7 +87,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone.Item.Statistics.Egress
             return new global::Soenneker.Bunny.OpenApiClient.Core.Storagezone.Item.Statistics.Egress.EgressRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get Storage Zone Egress Statistics
+        /// Scoped API key permission:- `StorageZone.Statistics`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class EgressRequestBuilderGetQueryParameters 

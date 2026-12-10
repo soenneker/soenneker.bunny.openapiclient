@@ -49,6 +49,7 @@
           "DNS Zone"
         ],
         "summary": "List DNS Zones",
+        "description": "Scoped API key permissions (any one of):\n\n- `DnsZone.Read`\n- `DnsZone.Update`",
         "operationId": "core_DnsZonePublicIndex",
         "parameters": [
           {
@@ -125,6 +126,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -140,6 +144,7 @@
           "DNS Zone"
         ],
         "summary": "Add DNS Zone",
+        "description": "Scoped API key permission:\n\n- `DnsZone.Create`",
         "operationId": "core_DnsZonePublicAdd",
         "requestBody": {
           "content": {
@@ -176,6 +181,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -193,6 +201,7 @@
           "DNS Zone"
         ],
         "summary": "Get DNS Zone",
+        "description": "Scoped API key permissions (any one of):\n\n- `DnsZone.Read`\n- `DnsZone.Update`",
         "operationId": "core_DnsZonePublicIndex2",
         "parameters": [
           {
@@ -249,6 +258,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -264,6 +276,7 @@
           "DNS Zone"
         ],
         "summary": "Update DNS Zones",
+        "description": "Scoped API key permission:\n\n- `DnsZone.Update`",
         "operationId": "core_DnsZonePublicUpdate",
         "parameters": [
           {
@@ -314,6 +327,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -329,6 +345,7 @@
           "DNS Zone"
         ],
         "summary": "Delete DNS Zone",
+        "description": "Scoped API key permission:\n\n- `DnsZone.Delete`",
         "operationId": "core_DnsZonePublicDelete",
         "parameters": [
           {
@@ -379,6 +396,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -395,6 +415,7 @@
         "tags": [
           "DNS Zone"
         ],
+        "description": "Scoped API key permissions (any one of):\n\n- `DnsZone.Read`\n- `DnsZone.Update`",
         "operationId": "core_DnsZonePublicExport",
         "parameters": [
           {
@@ -422,6 +443,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -439,6 +463,7 @@
           "DNS Zone"
         ],
         "summary": "Check the DNS zone availability",
+        "description": "Scoped API key permissions (any one of):\n\n- `DnsZone.Read`\n- `DnsZone.Update`\n- `DnsZone.Create`",
         "operationId": "core_DnsZonePublicCheckAvailability",
         "requestBody": {
           "description": "The zone that will be checked",
@@ -476,6 +501,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -493,6 +521,7 @@
           "DNS Zone"
         ],
         "summary": "Add DNS Record",
+        "description": "Scoped API key permission:\n\n- `DnsZone.Update`",
         "operationId": "core_DnsZonePublicAddRecord",
         "parameters": [
           {
@@ -563,6 +592,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -578,6 +610,7 @@
           "DNS Zone"
         ],
         "summary": "List DNS Zone Records",
+        "description": "Scoped API key permissions (any one of):\n\n- `DnsZone.Read`\n- `DnsZone.Update`",
         "operationId": "core_DnsZonePublicListDnsZoneRecords",
         "parameters": [
           {
@@ -686,6 +719,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -703,6 +739,7 @@
           "DNS Zone"
         ],
         "summary": "Update DNS Record",
+        "description": "Scoped API key permission:\n\n- `DnsZone.Update`",
         "operationId": "core_DnsZonePublicUpdateRecord",
         "parameters": [
           {
@@ -766,6 +803,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -781,6 +821,7 @@
           "DNS Zone"
         ],
         "summary": "Delete DNS Record",
+        "description": "Scoped API key permission:\n\n- `DnsZone.Update`",
         "operationId": "core_DnsZonePublicDeleteRecord",
         "parameters": [
           {
@@ -842,6 +883,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -859,6 +903,7 @@
           "DNS Zone"
         ],
         "summary": "Import DNS Records",
+        "description": "Scoped API key permission:\n\n- `DnsZone.Update`",
         "operationId": "core_DnsZonePublicImport",
         "parameters": [
           {
@@ -906,6 +951,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -923,6 +971,7 @@
           "DNS Zone"
         ],
         "summary": "Issue new wildcard certificate",
+        "description": "Scoped API key permission:\n\n- `DnsZone.Update`",
         "operationId": "core_DnsZonePublicIssueWildcardCertificate",
         "parameters": [
           {
@@ -974,6 +1023,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -991,6 +1043,7 @@
           "Pull Zone"
         ],
         "summary": "List Pull Zones",
+        "description": "Scoped API key permissions (any one of):\n\n- `PullZone.Read`\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicIndexAll",
         "parameters": [
           {
@@ -1055,9 +1108,22 @@
           },
           "500": {
             "description": "Internal Server Error"
+          },
+          "429": {
+            "description": "Too many search requests; retry after the Retry-After interval",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
           }
         },
         "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
           {
             "AccessKey": [ ]
           }
@@ -1074,6 +1140,7 @@
           "Pull Zone"
         ],
         "summary": "Add Pull Zone",
+        "description": "Scoped API key permission:\n\n- `PullZone.Create`",
         "operationId": "core_PullZonePublicAdd",
         "requestBody": {
           "description": "The Pull Zone that will be added",
@@ -1111,6 +1178,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -1128,6 +1198,7 @@
           "Pull Zone"
         ],
         "summary": "Count Pull Zones",
+        "description": "Scoped API key permissions (any one of):\n\n- `PullZone.Read`\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicCount",
         "responses": {
           "200": {
@@ -1149,6 +1220,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -1166,6 +1240,7 @@
           "Pull Zone"
         ],
         "summary": "Get Pull Zone",
+        "description": "Scoped API key permissions (any one of):\n\n- `PullZone.Read`\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicIndex",
         "parameters": [
           {
@@ -1213,6 +1288,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -1228,6 +1306,7 @@
           "Pull Zone"
         ],
         "summary": "Update Pull Zone",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicUpdatePullZone",
         "parameters": [
           {
@@ -1288,6 +1367,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -1303,6 +1385,7 @@
           "Pull Zone"
         ],
         "summary": "Delete Pull Zone",
+        "description": "Scoped API key permission:\n\n- `PullZone.Delete`",
         "operationId": "core_PullZonePublicDelete",
         "parameters": [
           {
@@ -1333,6 +1416,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -1350,6 +1436,7 @@
           "Pull Zone"
         ],
         "summary": "Delete Edge Rule",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicDeleteEdgeRule",
         "parameters": [
           {
@@ -1391,6 +1478,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -1408,6 +1498,7 @@
           "Pull Zone"
         ],
         "summary": "Add/Update Edge Rule",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicAddEdgeRule",
         "parameters": [
           {
@@ -1451,6 +1542,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -1468,6 +1562,7 @@
           "Pull Zone"
         ],
         "summary": "Set Edge Rule Enabled",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicSetEdgeRuleEnabled",
         "parameters": [
           {
@@ -1532,6 +1627,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -1549,6 +1647,7 @@
           "Pull Zone"
         ],
         "summary": "Change hostname private key type",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicUpdatePrivateKeyType",
         "parameters": [
           {
@@ -1601,6 +1700,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -1618,6 +1720,7 @@
           "Pull Zone"
         ],
         "summary": "Load Free Certificate",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicLoadFreeCertificate",
         "parameters": [
           {
@@ -1668,6 +1771,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -1685,6 +1791,7 @@
           "Pull Zone"
         ],
         "summary": "Request External DNS Certificate",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicRequestExternalDnsCertificate",
         "requestBody": {
           "content": {
@@ -1741,6 +1848,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -1758,6 +1868,7 @@
           "Pull Zone"
         ],
         "summary": "Complete External DNS Certificate",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicCompleteExternalDnsCertificate",
         "requestBody": {
           "content": {
@@ -1807,6 +1918,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -1824,6 +1938,7 @@
           "Pull Zone"
         ],
         "summary": "Request External HTTP Certificate",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicRequestExternalHttpCertificate",
         "requestBody": {
           "content": {
@@ -1880,6 +1995,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -1897,6 +2015,7 @@
           "Pull Zone"
         ],
         "summary": "Complete External HTTP Certificate",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicCompleteExternalHttpCertificate",
         "requestBody": {
           "content": {
@@ -1946,6 +2065,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -1963,6 +2085,7 @@
           "Pull Zone"
         ],
         "summary": "Purge Cache",
+        "description": "Scoped API key permissions (any one of):\n\n- `PullZone.Update`\n- `PullZone.Purge`",
         "operationId": "core_PullZonePublicPurgeCachePostByTag",
         "parameters": [
           {
@@ -2004,6 +2127,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -2021,6 +2147,7 @@
           "Pull Zone"
         ],
         "summary": "Check the pull zone availability",
+        "description": "Scoped API key permissions (any one of):\n\n- `PullZone.Read`\n- `PullZone.Update`\n- `PullZone.Create`",
         "operationId": "core_PullZonePublicCheckAvailability",
         "requestBody": {
           "description": "The zone that will be checked",
@@ -2058,6 +2185,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -2075,6 +2205,7 @@
           "Pull Zone"
         ],
         "summary": "Add Custom Certificate",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicAddCertificate",
         "parameters": [
           {
@@ -2128,6 +2259,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -2145,6 +2279,7 @@
           "Pull Zone"
         ],
         "summary": "Remove Certificate",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicRemoveCertificate",
         "parameters": [
           {
@@ -2198,6 +2333,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -2215,6 +2353,7 @@
           "Pull Zone"
         ],
         "summary": "Add Custom Hostname",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicAddHostname",
         "parameters": [
           {
@@ -2258,6 +2397,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -2275,6 +2417,7 @@
           "Pull Zone"
         ],
         "summary": "Remove Custom Hostname",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicRemoveHostname",
         "parameters": [
           {
@@ -2328,6 +2471,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -2345,6 +2491,7 @@
           "Pull Zone"
         ],
         "summary": "Set Force SSL",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicSetForceSsl",
         "parameters": [
           {
@@ -2398,6 +2545,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -2415,6 +2565,7 @@
           "Pull Zone"
         ],
         "summary": "Reset Token Key",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_ResetSecurityKeyEndpointResetSecurityKey",
         "parameters": [
           {
@@ -2467,6 +2618,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -2503,6 +2657,7 @@
           "Pull Zone"
         ],
         "summary": "Add Allowed Referer",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicAddAllowedReferrer",
         "parameters": [
           {
@@ -2556,6 +2711,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -2573,6 +2731,7 @@
           "Pull Zone"
         ],
         "summary": "Remove Allowed Referer",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicRemoveAllowedReferrer",
         "parameters": [
           {
@@ -2626,6 +2785,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -2643,6 +2805,7 @@
           "Pull Zone"
         ],
         "summary": "Add Blocked Referer",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicAddBlockedReferrer",
         "parameters": [
           {
@@ -2696,6 +2859,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -2713,6 +2879,7 @@
           "Pull Zone"
         ],
         "summary": "Remove Blocked Referer",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicRemoveBlockedReferrer",
         "parameters": [
           {
@@ -2766,6 +2933,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -2783,6 +2953,7 @@
           "Pull Zone"
         ],
         "summary": "Add Blocked IP",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicAddBlockedIp",
         "parameters": [
           {
@@ -2836,6 +3007,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -2853,6 +3027,7 @@
           "Pull Zone"
         ],
         "summary": "Remove Blocked IP",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_PullZonePublicRemoveBlockedIp",
         "parameters": [
           {
@@ -2906,6 +3081,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -2923,6 +3101,7 @@
           "Purge"
         ],
         "summary": "Purge URL",
+        "description": "Scoped API key permissions (any one of):\n\n- `PullZone.Update`\n- `PullZone.Purge`",
         "operationId": "core_PurgePublicIndexPost",
         "parameters": [
           {
@@ -2969,6 +3148,9 @@
           }
         },
         "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
           {
             "AccessKey": [ ]
           }
@@ -3057,6 +3239,7 @@
           "Storage Zone"
         ],
         "summary": "List Storage Zones",
+        "description": "Scoped API key permissions (any one of):\n\n- `StorageZone.Read`\n- `StorageZone.Update`",
         "operationId": "core_StorageZonePublicIndexAll",
         "parameters": [
           {
@@ -3124,6 +3307,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -3139,6 +3325,7 @@
           "Storage Zone"
         ],
         "summary": "Add Storage Zone",
+        "description": "Scoped API key permission:\n\n- `StorageZone.Create`",
         "operationId": "core_StorageZonePublicAdd",
         "requestBody": {
           "description": "The storage zone that will be added",
@@ -3194,6 +3381,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -3211,6 +3401,7 @@
           "Storage Zone"
         ],
         "summary": "Check the storage zone availability",
+        "description": "Scoped API key permissions (any one of):\n\n- `StorageZone.Read`\n- `StorageZone.Update`\n- `StorageZone.Create`",
         "operationId": "core_StorageZonePublicCheckAvailability",
         "requestBody": {
           "description": "The zone that will be checked",
@@ -3248,6 +3439,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -3265,6 +3459,7 @@
           "Storage Zone"
         ],
         "summary": "Get Storage Zone",
+        "description": "Scoped API key permissions (any one of):\n\n- `StorageZone.Read`\n- `StorageZone.Update`",
         "operationId": "core_StorageZonePublicIndex",
         "parameters": [
           {
@@ -3302,6 +3497,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -3317,6 +3515,7 @@
           "Storage Zone"
         ],
         "summary": "Update Storage Zone",
+        "description": "Scoped API key permission:\n\n- `StorageZone.Update`",
         "operationId": "core_StorageZonePublicUpdate",
         "parameters": [
           {
@@ -3370,6 +3569,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -3385,6 +3587,7 @@
           "Storage Zone"
         ],
         "summary": "Delete Storage Zone",
+        "description": "Scoped API key permission:\n\n- `StorageZone.Delete`",
         "operationId": "core_StorageZonePublicDelete",
         "parameters": [
           {
@@ -3425,6 +3628,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -3442,6 +3648,7 @@
           "Storage Zone"
         ],
         "summary": "Reset Password",
+        "description": "Scoped API key permission:\n\n- `StorageZone.Update`",
         "operationId": "core_StorageZonePublicResetPassword",
         "parameters": [
           {
@@ -3472,6 +3679,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -3489,6 +3699,7 @@
           "Storage Zone"
         ],
         "summary": "Reset Read-Only Password",
+        "description": "Scoped API key permission:\n\n- `StorageZone.Update`",
         "operationId": "core_StorageZonePublicResetReadOnlyPassword",
         "parameters": [
           {
@@ -3519,6 +3730,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           }
         ],
@@ -3536,6 +3750,7 @@
           "Stream Video Library"
         ],
         "summary": "Add Allowed Referer",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "core_AddAllowedReferrerEndpointAddAllowedReferrer",
         "parameters": [
           {
@@ -3589,6 +3804,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -3625,6 +3843,7 @@
           "Stream Video Library"
         ],
         "summary": "Add Blocked Referer",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "core_AddBlockedReferrerEndpointAddBlockedReferrer",
         "parameters": [
           {
@@ -3678,6 +3897,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -3714,6 +3936,7 @@
           "Stream Video Library"
         ],
         "summary": "Add Video Library",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Create`",
         "operationId": "core_AddVideoLibraryEndpointAddVideoLibrary",
         "requestBody": {
           "content": {
@@ -3768,6 +3991,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -3802,6 +4028,7 @@
           "Stream Video Library"
         ],
         "summary": "List Video Libraries",
+        "description": "Scoped API key permissions (any one of):\n\n- `VideoLibrary.Read`\n- `VideoLibrary.Update`",
         "operationId": "core_ListVideoLibrariesEndpointListVideoLibraries",
         "parameters": [
           {
@@ -3859,6 +4086,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -3895,6 +4125,7 @@
           "Stream Video Library"
         ],
         "summary": "Add Watermark",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "core_AddWatermarkEndpointAddWatermark",
         "parameters": [
           {
@@ -3927,6 +4158,9 @@
           }
         },
         "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
           {
             "AccessKey": [
               "User",
@@ -3962,6 +4196,7 @@
           "Stream Video Library"
         ],
         "summary": "Delete Watermark",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "core_DeleteWatermarkEndpointDeleteWatermark",
         "parameters": [
           {
@@ -3991,6 +4226,9 @@
           }
         },
         "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
           {
             "AccessKey": [
               "User",
@@ -4028,6 +4266,7 @@
           "Stream Video Library"
         ],
         "summary": "Delete Video Library",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Delete`",
         "operationId": "core_DeleteVideoLibraryEndpointDeleteVideoLibrary",
         "parameters": [
           {
@@ -4068,6 +4307,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -4102,6 +4344,7 @@
           "Stream Video Library"
         ],
         "summary": "Get Video Library",
+        "description": "Scoped API key permissions (any one of):\n\n- `VideoLibrary.Read`\n- `VideoLibrary.Update`",
         "operationId": "core_GetVideoLibraryEndpointGetVideoLibrary",
         "parameters": [
           {
@@ -4163,6 +4406,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -4197,6 +4443,7 @@
           "Stream Video Library"
         ],
         "summary": "Update Video Library",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "core_UpdateVideoLibraryEndpointUpdateVideoLibrary",
         "parameters": [
           {
@@ -4255,6 +4502,9 @@
           }
         },
         "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
           {
             "AccessKey": [
               "User",
@@ -4347,6 +4597,7 @@
           "Stream Video Library"
         ],
         "summary": "Remove Allowed Referer",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "core_RemoveAllowedReferrerEndpointRemoveAllowedReferrer",
         "parameters": [
           {
@@ -4400,6 +4651,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -4436,6 +4690,7 @@
           "Stream Video Library"
         ],
         "summary": "Remove Blocked Referer",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "core_RemoveBlockedReferrerEndpointRemoveBlockedReferrer",
         "parameters": [
           {
@@ -4489,6 +4744,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -4525,6 +4783,7 @@
           "Stream Video Library"
         ],
         "summary": "Reset API Key",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "core_ResetVideoLibraryApiKeyEndpointResetVideoLibraryApiKey",
         "parameters": [
           {
@@ -4554,6 +4813,9 @@
           }
         },
         "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
           {
             "AccessKey": [
               "User",
@@ -4591,6 +4853,7 @@
           "Stream Video Library"
         ],
         "summary": "Reset Read Only API Key",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "core_ResetVideoLibraryReadOnlyApiKeyEndpointResetVideoLibraryReadOnlyApiKey",
         "parameters": [
           {
@@ -4620,6 +4883,9 @@
           }
         },
         "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
           {
             "AccessKey": [
               "User",
@@ -4657,6 +4923,7 @@
           "Stream Video Library"
         ],
         "summary": "Reset Webhook Signing Secret",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "core_ResetVideoLibraryWebhookSigningSecretEndpointResetVideoLibraryWebhookSigningSecret",
         "parameters": [
           {
@@ -4711,6 +4978,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -4748,6 +5018,7 @@
           "Stream Video Library"
         ],
         "summary": "Get Video Library Transcribing Statistics",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Statistics`",
         "operationId": "core_GetTranscribingStatisticsEndpointStatistics",
         "parameters": [
           {
@@ -4807,6 +5078,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -4843,6 +5117,7 @@
           "Stream Video Library"
         ],
         "summary": "Add Live Thumbnail",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "core_AddLiveThumbnailEndpointAddThumbnail",
         "parameters": [
           {
@@ -4879,6 +5154,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -4914,6 +5192,7 @@
           "Stream Video Library"
         ],
         "summary": "Delete Live Thumbnail",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "core_DeleteLiveThumbnailEndpointDeleteThumbnail",
         "parameters": [
           {
@@ -4943,6 +5222,9 @@
           }
         },
         "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
           {
             "AccessKey": [
               "User",
@@ -4981,6 +5263,7 @@
           "Stream Video Library"
         ],
         "summary": "Add Live Watermark",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "core_AddLiveWatermarkEndpointAddWatermark",
         "parameters": [
           {
@@ -5017,6 +5300,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -5052,6 +5338,7 @@
           "Stream Video Library"
         ],
         "summary": "Delete Live Watermark",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "core_DeleteLiveWatermarkEndpointDeleteWatermark",
         "parameters": [
           {
@@ -5081,6 +5368,9 @@
           }
         },
         "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
           {
             "AccessKey": [
               "User",
@@ -5119,6 +5409,7 @@
           "Stream Video Library"
         ],
         "summary": "Reset Live Auto Create Stream Key",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "core_ResetLiveAutoCreateStreamKeyEndpointResetLiveAutoCreateStreamKey",
         "parameters": [
           {
@@ -5173,6 +5464,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -5210,6 +5504,7 @@
           "Stream Video Library"
         ],
         "summary": "Get Video Library DRM Statistics",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Statistics`",
         "operationId": "core_GetDrmStatisticsEndpointStatistics",
         "parameters": [
           {
@@ -5268,6 +5563,9 @@
           }
         },
         "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
           {
             "AccessKey": [
               "User",
@@ -5374,6 +5672,7 @@
         "tags": [
           "AuditLog"
         ],
+        "description": "Scoped API key permission:\n\n- `AuditLog.Read`",
         "operationId": "core_GetUserAuditLogEndpointGetUserAuditLog",
         "parameters": [
           {
@@ -5493,6 +5792,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -5523,6 +5825,7 @@
           "Storage Zone"
         ],
         "summary": "Get Storage Zone Egress Statistics",
+        "description": "Scoped API key permission:\n\n- `StorageZone.Statistics`",
         "operationId": "core_GetStoragezoneEgressStatisticsEndpointStorageZoneEgressStatistics",
         "parameters": [
           {
@@ -5605,6 +5908,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -5641,6 +5947,7 @@
           "Storage Zone"
         ],
         "summary": "Get Storage Zone Statistics",
+        "description": "Scoped API key permission:\n\n- `StorageZone.Statistics`",
         "operationId": "core_GetStoragezoneStatisticsEndpointStorageZoneStatistics",
         "parameters": [
           {
@@ -5703,6 +6010,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -5739,6 +6049,7 @@
           "Statistics"
         ],
         "summary": "Get optimizer statistics",
+        "description": "Scoped API key permission:\n\n- `PullZone.Statistics`",
         "operationId": "core_GetOptimizerStatisticsEndpointGetOptimizerStatistics",
         "parameters": [
           {
@@ -5815,6 +6126,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -5851,6 +6165,7 @@
           "Statistics"
         ],
         "summary": "Get Origin Shield Queue Statistics",
+        "description": "Scoped API key permission:\n\n- `PullZone.Statistics`",
         "operationId": "core_GetOriginShieldConcurrencyStatisticsEndpointGetOriginShieldConcurrencyStatistics",
         "parameters": [
           {
@@ -5917,6 +6232,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -5953,6 +6271,7 @@
           "Statistics"
         ],
         "summary": "Get SafeHop Statistics",
+        "description": "Scoped API key permission:\n\n- `PullZone.Statistics`",
         "operationId": "core_GetSafeHopStatisticsEndpointGetSafeHopStatistics",
         "parameters": [
           {
@@ -6019,6 +6338,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -6055,6 +6377,7 @@
           "Statistics"
         ],
         "summary": "Get Statistics",
+        "description": "Scoped API key permission:\n\n- `PullZone.Statistics`",
         "operationId": "core_StatisticsPublicGetStatistics",
         "parameters": [
           {
@@ -6222,6 +6545,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -6337,12 +6663,508 @@
         ]
       }
     },
+    "/core/apikey/scoped/{id}/copy": {
+      "post": {
+        "tags": [
+          "Scoped API Keys"
+        ],
+        "summary": "Copy Scoped API Key",
+        "description": "Creates a new scoped API key from an existing one. The new key needs its own name; every other field you leave out is taken from the source key. The source key keeps working.\n\nThe response holds the key itself in `Key`. It's returned only once, so store it securely.\n\nCall this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.\n\nTeam members with permission to manage API keys only see and manage the scoped API keys they created.",
+        "operationId": "core_CopyScopedApiKeyEndpointCopyScopedApiKey",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "The ID of the scoped API key to copy",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "x-position": 1
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CopyScopedApiKeyRequest"
+              }
+            }
+          },
+          "required": true,
+          "x-name": "request",
+          "x-position": 2
+        },
+        "responses": {
+          "200": {
+            "description": "The newly created scoped API key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreateScopedApiKeyResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The request is invalid (`model.invalid` for a missing body or a field length, `scopedapikey.validation` otherwise), a key with this name already exists (`scopedapikey.duplicate_name`), or the account has reached its scoped API key limit (`scopedapikey.limit_reached`)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The credentials are missing, invalid or expired, a scoped API key without `GlobalAllow` was used, or a scoped API key was used from an IP address it doesn't allow"
+          },
+          "403": {
+            "description": "The caller can't manage scoped API keys, or a team member asked for a permission, resource type or `GlobalAllow` their own team permissions don't cover (`scopedapikey.role_forbidden`)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No scoped API key with this ID exists on the account, or a team member asked for a key they didn't create (`scopedapikey.not_found`)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "AccessKey": [
+              "User",
+              "UserApi",
+              "SubuserManageApiKeys",
+              "SubuserAPIManageApiKeys"
+            ]
+          },
+          {
+            "bearer": [
+              "User",
+              "UserApi",
+              "SubuserManageApiKeys",
+              "SubuserAPIManageApiKeys"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.bunny.net",
+            "description": "bunny.net API Server"
+          }
+        ]
+      }
+    },
+    "/core/apikey/scoped": {
+      "post": {
+        "tags": [
+          "Scoped API Keys"
+        ],
+        "summary": "Create Scoped API Key",
+        "description": "Creates a scoped API key limited to the permissions, resources, IP addresses and expiry you set. The valid permissions and resource types come from [Get Scoped API Key Permissions](/api-reference/core/scoped-api-keys/get-scoped-api-key-permissions).\n\nThe response holds the key itself in `Key`. It's returned only once, so store it securely.\n\nCall this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`. Team members can only grant permissions their own team permissions cover, and can't set `GlobalAllow`.",
+        "operationId": "core_CreateScopedApiKeyEndpointCreateScopedApiKey",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateScopedApiKeyRequest"
+              }
+            }
+          },
+          "required": true,
+          "x-name": "request",
+          "x-position": 1
+        },
+        "responses": {
+          "200": {
+            "description": "The created scoped API key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreateScopedApiKeyResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The request is invalid (`model.invalid` for a missing body or a field length, `scopedapikey.validation` otherwise), a key with this name already exists (`scopedapikey.duplicate_name`), or the account has reached its scoped API key limit (`scopedapikey.limit_reached`)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The credentials are missing, invalid or expired, a scoped API key without `GlobalAllow` was used, or a scoped API key was used from an IP address it doesn't allow"
+          },
+          "403": {
+            "description": "The caller can't manage scoped API keys, or a team member asked for a permission, resource type or `GlobalAllow` their own team permissions don't cover (`scopedapikey.role_forbidden`)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "AccessKey": [
+              "User",
+              "UserApi",
+              "SubuserManageApiKeys",
+              "SubuserAPIManageApiKeys"
+            ]
+          },
+          {
+            "bearer": [
+              "User",
+              "UserApi",
+              "SubuserManageApiKeys",
+              "SubuserAPIManageApiKeys"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.bunny.net",
+            "description": "bunny.net API Server"
+          }
+        ]
+      },
+      "get": {
+        "tags": [
+          "Scoped API Keys"
+        ],
+        "summary": "List Scoped API Keys",
+        "description": "Lists the scoped API keys on your account, ordered by ID. The response never includes the keys themselves.\n\nCall this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.\n\nTeam members with permission to manage API keys only see and manage the scoped API keys they created.",
+        "operationId": "core_ListScopedApiKeysEndpointListScopedApiKeys",
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "description": "The page number to return, starting at 1",
+            "schema": {
+              "maximum": 2147483647.0,
+              "minimum": 1.0,
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            },
+            "x-position": 1
+          },
+          {
+            "name": "perPage",
+            "in": "query",
+            "description": "The number of keys per page, between 5 and 1000",
+            "schema": {
+              "maximum": 1000.0,
+              "minimum": 5.0,
+              "type": "integer",
+              "format": "int32",
+              "default": 1000
+            },
+            "x-position": 2
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The list of scoped API keys on the account",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaginationListModelOfGetScopedApiKeyResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The page or perPage parameter is out of range",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The credentials are missing, invalid or expired, a scoped API key without `GlobalAllow` was used, or a scoped API key was used from an IP address it doesn't allow"
+          },
+          "403": {
+            "description": "The caller can't manage scoped API keys"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        },
+        "security": [
+          {
+            "AccessKey": [
+              "User",
+              "UserApi",
+              "SubuserManageApiKeys",
+              "SubuserAPIManageApiKeys"
+            ]
+          },
+          {
+            "bearer": [
+              "User",
+              "UserApi",
+              "SubuserManageApiKeys",
+              "SubuserAPIManageApiKeys"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.bunny.net",
+            "description": "bunny.net API Server"
+          }
+        ]
+      }
+    },
+    "/core/apikey/scoped/{id}": {
+      "delete": {
+        "tags": [
+          "Scoped API Keys"
+        ],
+        "summary": "Delete Scoped API Key",
+        "description": "Deletes a scoped API key. Requests made with the key stop working, though some services can keep accepting it for a few minutes.\n\nCall this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.\n\nTeam members with permission to manage API keys only see and manage the scoped API keys they created.",
+        "operationId": "core_DeleteScopedApiKeyEndpointDeleteScopedApiKey",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "The ID of the scoped API key that should be deleted",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "The scoped API key was successfully deleted"
+          },
+          "404": {
+            "description": "No scoped API key with this ID exists on the account, or a team member asked for a key they didn't create (`scopedapikey.not_found`)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The credentials are missing, invalid or expired, a scoped API key without `GlobalAllow` was used, or a scoped API key was used from an IP address it doesn't allow"
+          },
+          "403": {
+            "description": "The caller can't manage scoped API keys"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        },
+        "security": [
+          {
+            "AccessKey": [
+              "User",
+              "UserApi",
+              "SubuserManageApiKeys",
+              "SubuserAPIManageApiKeys"
+            ]
+          },
+          {
+            "bearer": [
+              "User",
+              "UserApi",
+              "SubuserManageApiKeys",
+              "SubuserAPIManageApiKeys"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.bunny.net",
+            "description": "bunny.net API Server"
+          }
+        ]
+      },
+      "get": {
+        "tags": [
+          "Scoped API Keys"
+        ],
+        "summary": "Get Scoped API Key",
+        "description": "Returns a scoped API key's name, permissions, resources, allowed IP addresses and expiry. The key itself is never returned.\n\nCall this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.\n\nTeam members with permission to manage API keys only see and manage the scoped API keys they created.",
+        "operationId": "core_GetScopedApiKeyEndpointGetScopedApiKey",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "The ID of the scoped API key that should be returned",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The scoped API key with the requested ID",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetScopedApiKeyResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No scoped API key with this ID exists on the account, or a team member asked for a key they didn't create (`scopedapikey.not_found`)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The credentials are missing, invalid or expired, a scoped API key without `GlobalAllow` was used, or a scoped API key was used from an IP address it doesn't allow"
+          },
+          "403": {
+            "description": "The caller can't manage scoped API keys"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        },
+        "security": [
+          {
+            "AccessKey": [
+              "User",
+              "UserApi",
+              "SubuserManageApiKeys",
+              "SubuserAPIManageApiKeys"
+            ]
+          },
+          {
+            "bearer": [
+              "User",
+              "UserApi",
+              "SubuserManageApiKeys",
+              "SubuserAPIManageApiKeys"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.bunny.net",
+            "description": "bunny.net API Server"
+          }
+        ]
+      }
+    },
+    "/core/apikey/scoped/permissions": {
+      "get": {
+        "tags": [
+          "Scoped API Keys"
+        ],
+        "summary": "Get Scoped API Key Permissions",
+        "description": "Lists the resource types and permissions you can grant to a scoped API key, keyed by resource type. Use the resource type keys in `Resources` and the permission names in `Permissions` when you create a key. For a team member, only the resource types their own team permissions cover are returned.\n\nCall this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.",
+        "operationId": "core_GetScopedApiKeyPermissionsEndpointGetScopedApiKeyPermissions",
+        "responses": {
+          "200": {
+            "description": "The resource types assignable to a scoped API key, with their display name, description and permissions",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GetScopedApiKeyPermissionsEndpointGetScopedApiKeyPermissions200ResponseSchema"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The credentials are missing, invalid or expired, a scoped API key without `GlobalAllow` was used, or a scoped API key was used from an IP address it doesn't allow"
+          },
+          "403": {
+            "description": "The caller can't manage scoped API keys"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        },
+        "security": [
+          {
+            "AccessKey": [
+              "User",
+              "UserApi",
+              "SubuserManageApiKeys",
+              "SubuserAPIManageApiKeys"
+            ]
+          },
+          {
+            "bearer": [
+              "User",
+              "UserApi",
+              "SubuserManageApiKeys",
+              "SubuserAPIManageApiKeys"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.bunny.net",
+            "description": "bunny.net API Server"
+          }
+        ]
+      }
+    },
     "/core/pullzone/{id}/tags": {
       "post": {
         "tags": [
           "Pull Zone"
         ],
         "summary": "Add Pull Zone Tags",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_AddPullZoneTagsEndpointAddTags",
         "parameters": [
           {
@@ -6420,6 +7242,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -6454,6 +7279,7 @@
           "Pull Zone"
         ],
         "summary": "List Pull Zone Tags",
+        "description": "Scoped API key permissions (any one of):\n\n- `PullZone.Read`\n- `PullZone.Update`",
         "operationId": "core_GetPullZoneTagsEndpointGetTags",
         "parameters": [
           {
@@ -6498,6 +7324,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -6532,6 +7361,7 @@
           "Pull Zone"
         ],
         "summary": "Remove Pull Zone Tags",
+        "description": "Scoped API key permission:\n\n- `PullZone.Update`",
         "operationId": "core_RemovePullZoneTagsEndpointRemoveTags",
         "parameters": [
           {
@@ -6599,6 +7429,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -6635,6 +7468,7 @@
           "Pull Zone"
         ],
         "summary": "List Tags Across Pull Zones",
+        "description": "Scoped API key permissions (any one of):\n\n- `PullZone.Read`\n- `PullZone.Update`",
         "operationId": "core_ListPullZoneTagsEndpointListTags",
         "parameters": [
           {
@@ -6702,6 +7536,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -6738,6 +7575,7 @@
           "Pricing"
         ],
         "summary": "Get active price for a resource and optionally cost estimate if usage amount provided",
+        "description": "Scoped API key permission:\n\n- `Billing.Read`",
         "operationId": "core_GetPriceEstimationEndpointGetPriceEstimation",
         "parameters": [
           {
@@ -6820,6 +7658,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -6853,6 +7694,7 @@
           "Load Balancer"
         ],
         "summary": "Add a new origin to an origin group",
+        "description": "Scoped API key permission:\n\n- `LoadBalancer.Update`",
         "operationId": "core_LoadBalancerOriginEndpointAddOrigin",
         "parameters": [
           {
@@ -6929,6 +7771,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -6965,6 +7810,7 @@
           "Load Balancer"
         ],
         "summary": "Delete an origin from an origin group",
+        "description": "Scoped API key permission:\n\n- `LoadBalancer.Update`",
         "operationId": "core_LoadBalancerOriginEndpointDeleteOrigin",
         "parameters": [
           {
@@ -7021,6 +7867,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -7055,6 +7904,7 @@
           "Load Balancer"
         ],
         "summary": "Update an existing origin",
+        "description": "Scoped API key permission:\n\n- `LoadBalancer.Update`",
         "operationId": "core_LoadBalancerOriginEndpointUpdateOrigin",
         "parameters": [
           {
@@ -7141,6 +7991,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -7177,6 +8030,7 @@
           "Load Balancer"
         ],
         "summary": "Add a new origin group to a Load Balancer profile",
+        "description": "Scoped API key permission:\n\n- `LoadBalancer.Update`",
         "operationId": "core_LoadBalancerOriginGroupEndpointAddOriginGroup",
         "parameters": [
           {
@@ -7243,6 +8097,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -7279,6 +8136,7 @@
           "Load Balancer"
         ],
         "summary": "Delete an origin group from a Load Balancer profile",
+        "description": "Scoped API key permission:\n\n- `LoadBalancer.Update`",
         "operationId": "core_LoadBalancerOriginGroupEndpointDeleteOriginGroup",
         "parameters": [
           {
@@ -7325,6 +8183,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -7359,6 +8220,7 @@
           "Load Balancer"
         ],
         "summary": "Update an origin group in a Load Balancer profile",
+        "description": "Scoped API key permission:\n\n- `LoadBalancer.Update`",
         "operationId": "core_LoadBalancerOriginGroupEndpointUpdateOriginGroup",
         "parameters": [
           {
@@ -7435,6 +8297,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -7471,6 +8336,7 @@
           "Load Balancer"
         ],
         "summary": "Create a new Load Balancer profile",
+        "description": "Scoped API key permission:\n\n- `LoadBalancer.Create`",
         "operationId": "core_LoadBalancerProfileEndpointCreateLoadBalancerProfile",
         "requestBody": {
           "description": "The model for the new Load Balancer profile",
@@ -7525,6 +8391,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -7559,6 +8428,7 @@
           "Load Balancer"
         ],
         "summary": "Get the list of Load Balancer profiles",
+        "description": "Scoped API key permissions (any one of):\n\n- `LoadBalancer.Read`\n- `LoadBalancer.Update`",
         "operationId": "core_LoadBalancerProfileEndpointGetLoadBalancers",
         "parameters": [
           {
@@ -7602,6 +8472,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -7638,6 +8511,7 @@
           "Load Balancer"
         ],
         "summary": "Get a Load Balancer profile",
+        "description": "Scoped API key permissions (any one of):\n\n- `LoadBalancer.Read`\n- `LoadBalancer.Update`",
         "operationId": "core_LoadBalancerProfileEndpointGetLoadBalancer",
         "parameters": [
           {
@@ -7681,6 +8555,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -7715,6 +8592,7 @@
           "Load Balancer"
         ],
         "summary": "Delete a Load Balancer profile",
+        "description": "Scoped API key permission:\n\n- `LoadBalancer.Delete`",
         "operationId": "core_LoadBalancerProfileEndpointDeleteLoadBalancerProfile",
         "parameters": [
           {
@@ -7761,6 +8639,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -7795,6 +8676,7 @@
           "Load Balancer"
         ],
         "summary": "Update a Load Balancer profile",
+        "description": "Scoped API key permission:\n\n- `LoadBalancer.Update`",
         "operationId": "core_LoadBalancerProfileEndpointUpdateLoadBalancerProfile",
         "parameters": [
           {
@@ -7861,6 +8743,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -7897,6 +8782,7 @@
           "Load Balancer"
         ],
         "summary": "Get Load Balancer statistics",
+        "description": "Scoped API key permission:\n\n- `LoadBalancer.Statistics`",
         "operationId": "core_LoadBalancerStatisticsEndpointGetLoadBalancerStatistics",
         "parameters": [
           {
@@ -8002,6 +8888,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -8038,6 +8927,7 @@
           "Load Balancer"
         ],
         "summary": "Get the pull zones attached to a Load Balancer",
+        "description": "Scoped API key permission:\n\n- `LoadBalancer.Statistics`",
         "operationId": "core_LoadBalancerStatisticsEndpointGetAttachedPullZones",
         "parameters": [
           {
@@ -8111,6 +9001,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -8147,6 +9040,7 @@
           "Load Balancer"
         ],
         "summary": "Get statistics roll-ups for all Load Balancers on the account",
+        "description": "Scoped API key permission:\n\n- `LoadBalancer.Statistics`",
         "operationId": "core_LoadBalancerStatisticsEndpointGetLoadBalancerAccountStatistics",
         "parameters": [
           {
@@ -8200,6 +9094,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -8236,6 +9133,7 @@
           "Load Balancer"
         ],
         "summary": "Get current-period request usage and pricing for a Load Balancer",
+        "description": "Scoped API key permission:\n\n- `LoadBalancer.Statistics`",
         "operationId": "core_LoadBalancerUsageEndpointGetLoadBalancerUsage",
         "parameters": [
           {
@@ -8311,6 +9209,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -8348,6 +9249,7 @@
           "Statistics"
         ],
         "summary": "Get DNS Query Statistics",
+        "description": "Scoped API key permission:\n\n- `DnsZone.Statistics`",
         "operationId": "core_GetDnsZoneStatisticsEndpointStatistics",
         "parameters": [
           {
@@ -8407,6 +9309,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -8444,6 +9349,7 @@
           "DNSSEC"
         ],
         "summary": "Enable DNSSEC on a DNS Zone",
+        "description": "Scoped API key permission:\n\n- `DnsZone.Update`",
         "operationId": "core_ManageDnsZoneDnsSecEndpointEnableDnsSecDnsZone",
         "parameters": [
           {
@@ -8481,6 +9387,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -8516,6 +9425,7 @@
           "DNSSEC"
         ],
         "summary": "Disable DNSSEC on a DNS Zone",
+        "description": "Scoped API key permission:\n\n- `DnsZone.Update`",
         "operationId": "core_ManageDnsZoneDnsSecEndpointDisableDnsSecDnsZone",
         "parameters": [
           {
@@ -8553,6 +9463,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -8589,6 +9502,7 @@
           "DNS Zone"
         ],
         "summary": "Trigger a background scan for pre-existing DNS records. Can use ZoneId for existing zones or Domain for pre-zone creation scenarios.",
+        "description": "Scoped API key permissions (any one of):\n\n- `DnsZone.Update`\n- `DnsZone.Create`",
         "operationId": "core_TriggerDnsZoneRecordScanEndpointTriggerScan",
         "requestBody": {
           "content": {
@@ -8624,6 +9538,9 @@
           }
         },
         "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
           {
             "AccessKey": [
               "User",
@@ -8661,6 +9578,7 @@
           "DNS Zone"
         ],
         "summary": "Get the latest DNS record scan result for a DNS Zone",
+        "description": "Scoped API key permissions (any one of):\n\n- `DnsZone.Read`\n- `DnsZone.Update`",
         "operationId": "core_TriggerDnsZoneRecordScanEndpointGetLatestScan",
         "parameters": [
           {
@@ -8694,6 +9612,9 @@
           }
         },
         "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
           {
             "AccessKey": [
               "User",
@@ -8731,7 +9652,7 @@
           "Billing"
         ],
         "summary": "Get Billing Details",
-        "description": "Get the billing status details",
+        "description": "Get the billing status details\n\nScoped API key permission:\n\n- `Billing.Read`",
         "operationId": "core_GetBillingDetailsEndpointGetBillingDetails",
         "responses": {
           "200": {
@@ -8752,6 +9673,9 @@
           }
         },
         "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
           {
             "AccessKey": [
               "User",
@@ -8785,6 +9709,7 @@
           "Billing"
         ],
         "summary": "Download Payment Request Invoice PDF",
+        "description": "Scoped API key permission:\n\n- `Billing.Read`",
         "operationId": "core_DownloadPaymentRequestInvoicePdfEndpointDownloadPaymentRequestInvoicePdf",
         "parameters": [
           {
@@ -8804,6 +9729,9 @@
           }
         },
         "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
           {
             "AccessKey": [
               "User",
@@ -8837,6 +9765,7 @@
           "Billing"
         ],
         "summary": "Get Pending Payment Requests",
+        "description": "Scoped API key permission:\n\n- `Billing.Read`",
         "operationId": "core_GetPaymentRequestsEndpointGetPaymentRequests",
         "responses": {
           "200": {
@@ -8880,6 +9809,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [
               "User",
               "UserApi",
@@ -8912,6 +9844,7 @@
           "Billing"
         ],
         "summary": "Get Billing Summary Document",
+        "description": "Scoped API key permission:\n\n- `Billing.Read`",
         "operationId": "core_BillingSummaryPublicGetBillingSummaryPdf",
         "parameters": [
           {
@@ -8941,6 +9874,9 @@
         },
         "security": [
           {
+            "ScopedApiKey": [ ]
+          },
+          {
             "AccessKey": [ ]
           },
           {
@@ -8961,6 +9897,7 @@
           "Billing"
         ],
         "summary": "Get Billing Summary",
+        "description": "Scoped API key permission:\n\n- `Billing.Read`",
         "operationId": "core_GetBillingSummaryEndpointGetSummaryEndpoint",
         "responses": {
           "200": {
@@ -8981,6 +9918,9 @@
           }
         },
         "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
           {
             "AccessKey": [
               "User",
@@ -9088,6 +10028,7 @@
           "Billing"
         ],
         "summary": "Get affiliate details",
+        "description": "Scoped API key permission:\n\n- `Billing.Read`",
         "operationId": "core_GetAffiliateDetailsEndpointAffiliateDetails",
         "responses": {
           "200": {
@@ -9108,6 +10049,9 @@
           }
         },
         "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
           {
             "AccessKey": [
               "User",
@@ -9850,7 +10794,7 @@
           "Manage Collections"
         ],
         "summary": "Get Collection",
-        "description": "Returns the details of a collection. Collections can group both videos and live streams, reflected separately in VideoCount and LiveStreamCount; PreviewImageUrls only reflects the videos in the collection.",
+        "description": "Returns the details of a collection. Collections can group both videos and live streams, reflected separately in VideoCount and LiveStreamCount; PreviewImageUrls only reflects the videos in the collection.\n\nScoped API key permissions (any one of):\n\n- `VideoLibrary.Read`\n- `VideoLibrary.Update`",
         "operationId": "stream_CollectionGetCollection",
         "parameters": [
           {
@@ -9915,6 +10859,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -9929,6 +10876,7 @@
           "Manage Collections"
         ],
         "summary": "Update Collection",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "stream_CollectionUpdateCollection",
         "parameters": [
           {
@@ -10029,6 +10977,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -10043,7 +10994,7 @@
           "Manage Collections"
         ],
         "summary": "Delete Collection",
-        "description": "Permanently deletes the collection together with every video and live stream it contains — nothing is moved out of the collection first, it is deleted along with it. Fails with 400 if the collection contains a currently running live stream, or one that a publisher is connected to (in preview too); stop it, or stop publishing to it, before deleting the collection. This cannot be undone.",
+        "description": "Permanently deletes the collection together with every video and live stream it contains — nothing is moved out of the collection first, it is deleted along with it. Fails with 400 if the collection contains a currently running live stream, or one that a publisher is connected to (in preview too); stop it, or stop publishing to it, before deleting the collection. This cannot be undone.\n\nScoped API key permission:\n\n- `VideoLibrary.Delete`",
         "operationId": "stream_CollectionDeleteCollection",
         "parameters": [
           {
@@ -10142,6 +11093,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -10158,7 +11112,7 @@
           "Manage Collections"
         ],
         "summary": "Get Collection List",
-        "description": "Returns a paginated list of collections for the library. Collections can group both videos and live streams, reflected separately in VideoCount and LiveStreamCount; preview thumbnails only reflect the videos in each collection. When includeThumbnails is true, preview thumbnails are only populated for the first 60 collections of the returned page — later items in a larger page are returned without thumbnails.",
+        "description": "Returns a paginated list of collections for the library. Collections can group both videos and live streams, reflected separately in VideoCount and LiveStreamCount; preview thumbnails only reflect the videos in each collection. When includeThumbnails is true, preview thumbnails are only populated for the first 60 collections of the returned page — later items in a larger page are returned without thumbnails.\n\nScoped API key permissions (any one of):\n\n- `VideoLibrary.Read`\n- `VideoLibrary.Update`",
         "operationId": "stream_CollectionList",
         "parameters": [
           {
@@ -10264,6 +11218,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -10278,6 +11235,7 @@
           "Manage Collections"
         ],
         "summary": "Create Collection",
+        "description": "Scoped API key permissions (any one of):\n\n- `VideoLibrary.Create`\n- `VideoLibrary.Update`",
         "operationId": "stream_CollectionCreateCollection",
         "parameters": [
           {
@@ -10361,6 +11319,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -10377,7 +11338,7 @@
           "Encoding Statistics"
         ],
         "summary": "Get Encoding Statistics",
-        "description": "Returns video encoding seconds for the library, split into premium and free tier. Each includes billable (normalized) and output seconds over time, plus totals by video codec, resolution, and JIT vs standard encoding. Data is available starting 2026-06-15.",
+        "description": "Returns video encoding seconds for the library, split into premium and free tier. Each includes billable (normalized) and output seconds over time, plus totals by video codec, resolution, and JIT vs standard encoding. Data is available starting 2026-06-15.\n\nScoped API key permission:\n\n- `VideoLibrary.Statistics`",
         "operationId": "stream_EncodingStatisticsGetEncodingStatistics",
         "parameters": [
           {
@@ -10510,6 +11471,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -10526,6 +11490,7 @@
           "Manage Videos"
         ],
         "summary": "Get Video",
+        "description": "Scoped API key permissions (any one of):\n\n- `VideoLibrary.Read`\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoGetVideo",
         "parameters": [
           {
@@ -10580,6 +11545,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -10594,6 +11562,7 @@
           "Manage Videos"
         ],
         "summary": "Update Video",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoUpdateVideo",
         "parameters": [
           {
@@ -10684,6 +11653,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -10698,7 +11670,7 @@
           "Manage Videos"
         ],
         "summary": "Delete Video",
-        "description": "Deletes the video. This cannot be undone. The video stops appearing in lookups right away, but playback may still be possible for some time afterward before access is fully revoked.",
+        "description": "Deletes the video. This cannot be undone. The video stops appearing in lookups right away, but playback may still be possible for some time afterward before access is fully revoked.\n\nScoped API key permission:\n\n- `VideoLibrary.Delete`",
         "operationId": "stream_VideoDeleteVideo",
         "parameters": [
           {
@@ -10777,6 +11749,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -10791,6 +11766,7 @@
           "Manage Videos"
         ],
         "summary": "Upload Video",
+        "description": "Scoped API key permissions (any one of):\n\n- `VideoLibrary.Create`\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoUploadVideo",
         "parameters": [
           {
@@ -10991,6 +11967,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -11007,7 +11986,7 @@
           "Manage Videos"
         ],
         "summary": "Get Video Heatmap",
-        "description": "Returns the attention heatmap for a specific video, showing relative viewer interest across the timeline. May be unavailable if the feature is disabled or there isn't enough viewing data.",
+        "description": "Returns the attention heatmap for a specific video, showing relative viewer interest across the timeline. May be unavailable if the feature is disabled or there isn't enough viewing data.\n\nScoped API key permissions (any one of):\n\n- `VideoLibrary.Read`\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoGetVideoHeatmap",
         "parameters": [
           {
@@ -11061,6 +12040,9 @@
           }
         },
         "security": [
+          {
+            "stream_ScopedApiKey": [ ]
+          },
           {
             "stream_AccessKey": [ ]
           }
@@ -11256,7 +12238,7 @@
           "Manage Videos"
         ],
         "summary": "Get Video Statistics",
-        "description": "Returns time-series views and watch time, plus country-level aggregates, at the library level or for a specific video. Control the time window with dateFrom/dateTo and the granularity with hourly. Statistics are available for the last 1 year. Basic safeguards prevent spam and bot inflation by de-duplicating sessions and ignoring obviously invalid events.",
+        "description": "Returns time-series views and watch time, plus country-level aggregates, at the library level or for a specific video. Control the time window with dateFrom/dateTo and the granularity with hourly. Statistics are available for the last 1 year. Basic safeguards prevent spam and bot inflation by de-duplicating sessions and ignoring obviously invalid events.\n\nScoped API key permission:\n\n- `VideoLibrary.Statistics`",
         "operationId": "stream_VideoGetVideoStatistics",
         "parameters": [
           {
@@ -11353,6 +12335,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -11369,7 +12354,7 @@
           "Manage Videos"
         ],
         "summary": "Reencode Video",
-        "description": "Re-encodes the video from its stored original file. Requires the original file to still be present in storage. If the library has transcribing enabled, this also re-queues (and re-bills) transcription.",
+        "description": "Re-encodes the video from its stored original file. Requires the original file to still be present in storage. If the library has transcribing enabled, this also re-queues (and re-bills) transcription.\n\nScoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoReencodeVideo",
         "parameters": [
           {
@@ -11444,6 +12429,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -11460,7 +12448,7 @@
           "Manage Videos"
         ],
         "summary": "Add output codec to video",
-        "description": "Encodes and adds an additional output codec to an already-encoded video. Requires Premium Encoding to be enabled for the library and the codec to already be enabled for the library, and fails if the original source file is missing or the codec was already processed.",
+        "description": "Encodes and adds an additional output codec to an already-encoded video. Requires Premium Encoding to be enabled for the library and the codec to already be enabled for the library, and fails if the original source file is missing or the codec was already processed.\n\nScoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoReencodeUsingCodec",
         "parameters": [
           {
@@ -11546,6 +12534,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -11562,7 +12553,7 @@
           "Manage Videos"
         ],
         "summary": "Repackage Video",
-        "description": "Repackages the video from its existing .ts/.m4s segments without re-transcoding, primarily used to apply Enterprise DRM.",
+        "description": "Repackages the video from its existing .ts/.m4s segments without re-transcoding, primarily used to apply Enterprise DRM.\n\nScoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoRepackage",
         "parameters": [
           {
@@ -11640,6 +12631,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -11656,6 +12650,7 @@
           "Manage Videos"
         ],
         "summary": "List Videos",
+        "description": "Scoped API key permissions (any one of):\n\n- `VideoLibrary.Read`\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoList",
         "parameters": [
           {
@@ -11782,6 +12777,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -11796,6 +12794,7 @@
           "Manage Videos"
         ],
         "summary": "Create Video",
+        "description": "Scoped API key permissions (any one of):\n\n- `VideoLibrary.Create`\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoCreateVideo",
         "parameters": [
           {
@@ -11879,6 +12878,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -11895,7 +12897,7 @@
           "Manage Videos"
         ],
         "summary": "Set Thumbnail",
-        "description": "Sets the video's thumbnail. If thumbnailUrl is omitted, the thumbnail is read from the request body as a raw image upload. If thumbnailUrl is one of thumbnail_1.jpg…thumbnail_5.jpg, an existing auto-generated thumbnail for the video is used instead. Any other value is fetched by the server as a URL, so it must point to a reachable, publicly accessible image.",
+        "description": "Sets the video's thumbnail. If thumbnailUrl is omitted, the thumbnail is read from the request body as a raw image upload. If thumbnailUrl is one of thumbnail_1.jpg…thumbnail_5.jpg, an existing auto-generated thumbnail for the video is used instead. Any other value is fetched by the server as a URL, so it must point to a reachable, publicly accessible image.\n\nScoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoSetThumbnail",
         "parameters": [
           {
@@ -12014,6 +13016,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -12030,6 +13035,7 @@
           "Manage Videos"
         ],
         "summary": "Fetch Video",
+        "description": "Scoped API key permissions (any one of):\n\n- `VideoLibrary.Create`\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoFetchNewVideo",
         "parameters": [
           {
@@ -12161,6 +13167,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -12177,6 +13186,7 @@
           "Manage Videos"
         ],
         "summary": "Add Caption",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoAddCaption",
         "parameters": [
           {
@@ -12287,6 +13297,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -12301,6 +13314,7 @@
           "Manage Videos"
         ],
         "summary": "Delete Caption",
+        "description": "Scoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoDeleteCaption",
         "parameters": [
           {
@@ -12399,6 +13413,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -12415,7 +13432,7 @@
           "Manage Videos"
         ],
         "summary": "Transcribe video",
-        "description": "Queues transcription for the video, generating captions. By default this is blocked if the video was already auto-transcribed; set force to true to re-queue (and re-bill) transcription anyway.",
+        "description": "Queues transcription for the video, generating captions. By default this is blocked if the video was already auto-transcribed; set force to true to re-queue (and re-bill) transcription anyway.\n\nScoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoTranscribeVideo",
         "parameters": [
           {
@@ -12526,6 +13543,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -12542,7 +13562,7 @@
           "Manage Videos"
         ],
         "summary": "Trigger Smart actions",
-        "description": "Queues Smart Actions (title, description, chapters and/or moments generation) for a video that already has captions. This endpoint does not check the video library's Smart Actions setting — requests are accepted, processed and billed for transcription usage even when Smart Actions is disabled for the library. Requires at least one of GenerateTitle, GenerateDescription, GenerateChapters or GenerateMoments, and returns 429 once the library's Smart Actions usage threshold for the video is exceeded.",
+        "description": "Queues Smart Actions (title, description, chapters and/or moments generation) for a video that already has captions. This endpoint does not check the video library's Smart Actions setting — requests are accepted, processed and billed for transcription usage even when Smart Actions is disabled for the library. Requires at least one of GenerateTitle, GenerateDescription, GenerateChapters or GenerateMoments, and returns 429 once the library's Smart Actions usage threshold for the video is exceeded.\n\nScoped API key permission:\n\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoSmartGenerate",
         "parameters": [
           {
@@ -12674,6 +13694,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -12690,6 +13713,7 @@
           "Manage Videos"
         ],
         "summary": "Video resolutions info",
+        "description": "Scoped API key permissions (any one of):\n\n- `VideoLibrary.Read`\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoGetVideoResolutions",
         "parameters": [
           {
@@ -12744,6 +13768,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -12760,6 +13787,7 @@
           "Manage Videos"
         ],
         "summary": "Get video storage size info",
+        "description": "Scoped API key permissions (any one of):\n\n- `VideoLibrary.Read`\n- `VideoLibrary.Update`",
         "operationId": "stream_VideoGetVideoStorageSize",
         "parameters": [
           {
@@ -12820,6 +13848,9 @@
         },
         "security": [
           {
+            "stream_ScopedApiKey": [ ]
+          },
+          {
             "stream_AccessKey": [ ]
           }
         ],
@@ -12836,7 +13867,7 @@
           "Manage Videos"
         ],
         "summary": "Cleanup unconfigured resolutions",
-        "description": "Deletes stored resolution files that are no longer configured for the library, or the specific resolutions passed in resolutionsToDelete/allResolutions. This cannot be undone. If the library has 'keep original files' turned off, the original source file is also deleted as part of this cleanup even when deleteOriginal is not set.",
+        "description": "Deletes stored resolution files that are no longer configured for the library, or the specific resolutions passed in resolutionsToDelete/allResolutions. This cannot be undone. If the library has 'keep original files' turned off, the original source file is also deleted as part of this cleanup even when deleteOriginal is not set.\n\nScoped API key permission:\n\n- `VideoLibrary.Delete`",
         "operationId": "stream_VideoDeleteResolutions",
         "parameters": [
           {
@@ -12980,6 +14011,9 @@
           }
         },
         "security": [
+          {
+            "stream_ScopedApiKey": [ ]
+          },
           {
             "stream_AccessKey": [ ]
           }
@@ -19611,6 +20645,7 @@
           "Code"
         ],
         "summary": "Get Code",
+        "description": "Scoped API key permissions (any one of):\n\n- `EdgeScript.Read`\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_GetEdgeScriptCodeEndpointGetCode",
         "parameters": [
           {
@@ -19648,6 +20683,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -19684,6 +20722,7 @@
           "Code"
         ],
         "summary": "Set Code",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_UploadEdgeScriptCodeEndpointSetCode",
         "parameters": [
           {
@@ -19726,6 +20765,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -19764,6 +20806,7 @@
           "Edge Script"
         ],
         "summary": "Delete Edge Script",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Delete`",
         "operationId": "edge_scripting_DeleteEdgeScriptEndpointDelete",
         "parameters": [
           {
@@ -19814,6 +20857,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -19850,6 +20896,7 @@
           "Edge Script"
         ],
         "summary": "Get Edge Script",
+        "description": "Scoped API key permissions (any one of):\n\n- `EdgeScript.Read`\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_GetEdgeScriptByIdEndpointGetEdgeScriptById",
         "parameters": [
           {
@@ -19887,6 +20934,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -19923,6 +20973,7 @@
           "Edge Script"
         ],
         "summary": "Update Edge Script",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_UpdateEdgeScriptEndpointUpdate",
         "parameters": [
           {
@@ -19973,6 +21024,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -20011,6 +21065,7 @@
           "Edge Script"
         ],
         "summary": "Get Edge Script Statistics",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Statistics`",
         "operationId": "edge_scripting_EdgeScriptStatisticsEndpointGetEdgeScriptStatisticsEndpoint",
         "parameters": [
           {
@@ -20090,6 +21145,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -20128,6 +21186,7 @@
           "Edge Script"
         ],
         "summary": "List Edge Scripts",
+        "description": "Scoped API key permissions (any one of):\n\n- `EdgeScript.Read`\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_ListEdgeScriptsEndpointListEdgeScriptsByAccount",
         "parameters": [
           {
@@ -20219,6 +21278,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -20255,6 +21317,7 @@
           "Edge Script"
         ],
         "summary": "Add Edge Script",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Create`",
         "operationId": "edge_scripting_CreateEdgeScriptEndpointAddScript",
         "requestBody": {
           "content": {
@@ -20309,6 +21372,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -20347,6 +21413,7 @@
           "Edge Script"
         ],
         "summary": "Rotate Deployment Key",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_RotateEdgeScriptDeploymentKeyEndpointRotateEdgeScriptDeploymentKey",
         "parameters": [
           {
@@ -20376,6 +21443,9 @@
           }
         },
         "security": [
+          {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
           {
             "edge_scripting_AccessKey": [
               "User",
@@ -20415,6 +21485,7 @@
           "Variable"
         ],
         "summary": "Add Variable",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_AddEdgeScriptVariableEndpointAddEdgeScriptVariable",
         "parameters": [
           {
@@ -20465,6 +21536,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -20503,6 +21577,7 @@
           "Variable"
         ],
         "summary": "Delete Variable",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_DeleteEdgeScriptVariableEndpointDeleteVariable",
         "parameters": [
           {
@@ -20554,6 +21629,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -20590,6 +21668,7 @@
           "Variable"
         ],
         "summary": "Get Variable",
+        "description": "Scoped API key permissions (any one of):\n\n- `EdgeScript.Read`\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_GetEdgeScriptVariableEndpointGetVariable",
         "parameters": [
           {
@@ -20638,6 +21717,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -20674,6 +21756,7 @@
           "Variable"
         ],
         "summary": "Update Variable",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_UpdateEdgeScriptVariableEndpointUpdateVariable",
         "parameters": [
           {
@@ -20735,6 +21818,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -20773,6 +21859,7 @@
           "Variable"
         ],
         "summary": "Upsert Variable",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_UpsertEdgeScriptVariableEndpointUpsertEdgeScriptVariable",
         "parameters": [
           {
@@ -20833,6 +21920,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -20871,6 +21961,7 @@
           "Secret"
         ],
         "summary": "Add Secret",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_AddEdgeScriptSecretEndpointAddEdgeScriptSecret",
         "parameters": [
           {
@@ -20931,6 +22022,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -20967,6 +22061,7 @@
           "Secret"
         ],
         "summary": "List Secrets",
+        "description": "Scoped API key permissions (any one of):\n\n- `EdgeScript.Read`\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_ListEdgeScriptSecretsEndpointListEdgeScriptSecrets",
         "parameters": [
           {
@@ -21000,6 +22095,9 @@
           }
         },
         "security": [
+          {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
           {
             "edge_scripting_AccessKey": [
               "User",
@@ -21037,6 +22135,7 @@
           "Secret"
         ],
         "summary": "Upsert Secret",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_UpsertEdgeScriptSecretEndpointUpsertEdgeScriptSecret",
         "parameters": [
           {
@@ -21100,6 +22199,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -21138,6 +22240,7 @@
           "Secret"
         ],
         "summary": "Delete Secret",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_DeleteEdgeScriptSecretEndpointDeleteSecret",
         "parameters": [
           {
@@ -21189,6 +22292,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -21225,6 +22331,7 @@
           "Secret"
         ],
         "summary": "Update Secret",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_UpdateEdgeScriptSecretEndpointUpdateEdgeScriptSecret",
         "parameters": [
           {
@@ -21296,6 +22403,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -21334,6 +22444,7 @@
           "Release"
         ],
         "summary": "Get Active Release",
+        "description": "Scoped API key permissions (any one of):\n\n- `EdgeScript.Read`\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_GetEdgeScriptActiveReleaseEndpointGetCurrentlyActiveReleaseEndpoint",
         "parameters": [
           {
@@ -21370,6 +22481,9 @@
           }
         },
         "security": [
+          {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
           {
             "edge_scripting_AccessKey": [
               "User",
@@ -21409,6 +22523,7 @@
           "Release"
         ],
         "summary": "Get Releases",
+        "description": "Scoped API key permissions (any one of):\n\n- `EdgeScript.Read`\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_GetEdgeScriptReleaseEndpointGetReleases",
         "parameters": [
           {
@@ -21470,6 +22585,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -21508,6 +22626,7 @@
           "Release"
         ],
         "summary": "Publish Release",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_PublishEdgeScriptReleaseEndpointPublish",
         "parameters": [
           {
@@ -21553,6 +22672,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -21591,6 +22713,7 @@
           "Release"
         ],
         "summary": "Publish Release",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_PublishEdgeScriptReleaseEndpointPublish2",
         "parameters": [
           {
@@ -21647,6 +22770,9 @@
         },
         "security": [
           {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
             "edge_scripting_AccessKey": [
               "User",
               "UserApi",
@@ -21679,13 +22805,247 @@
         ]
       }
     },
+    "/edge-scripting/{scriptId}": {
+      "get": {
+        "tags": [
+          "Logs"
+        ],
+        "summary": "List Edge Script logs",
+        "description": "Returns the logs of an Edge Script for the current UTC date.\n\nAccepts an account API key or a scoped API key in the `AccessKey` header. Scoped API key permission:\n\n- `EdgeScript.Logs`",
+        "operationId": "edge_scripting_EdgeScriptLogsList",
+        "parameters": [
+          {
+            "name": "scriptId",
+            "in": "path",
+            "description": "The ID of the Edge Script.",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          },
+          {
+            "name": "Level",
+            "in": "query",
+            "description": "Only return log entries whose Level label matches one of these comma-separated values.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "ServerZone",
+            "in": "query",
+            "description": "Only return log entries whose ServerZone label matches one of these comma-separated values.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Type",
+            "in": "query",
+            "description": "Only return log entries whose Type label matches one of these comma-separated values.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "filterByDate",
+            "in": "query",
+            "description": "When false, entries outside the requested date are also returned. Defaults to true.",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "name": "logsToReturn",
+            "in": "query",
+            "description": "Maximum number of log entries to return. Defaults to 200, capped at 10000.",
+            "schema": {
+              "minimum": 1.0,
+              "type": "integer"
+            }
+          },
+          {
+            "name": "order",
+            "in": "query",
+            "description": "Sort order by timestamp. Defaults to desc.",
+            "schema": {
+              "$ref": "#/components/schemas/EdgeScriptLogsListOrderParameter"
+            }
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "description": "Response format. Defaults to json. raw returns the whole day as plain text, oldest first, and ignores logsToReturn, order and filterByDate.",
+            "schema": {
+              "$ref": "#/components/schemas/EdgeScriptLogsListTypeParameter"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The matching log entries.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EdgeScriptLogsResponse"
+                }
+              }
+            },
+            "x-client-original-non-json-content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/EdgeScriptLogsList200PlainResponseSchema"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The API key is missing, invalid, or not allowed to read this Edge Script's logs."
+          }
+        },
+        "security": [
+          {
+            "edge_scripting_AccessKey": [ ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://scripting-logging.bunny.net",
+            "description": "bunny.net Edge Scripting logging server"
+          }
+        ]
+      }
+    },
+    "/edge-scripting/{scriptId}/{date}": {
+      "get": {
+        "tags": [
+          "Logs"
+        ],
+        "summary": "List Edge Script logs for a date",
+        "description": "Returns the logs of an Edge Script for the given UTC date. A date that can't be parsed falls back to the current UTC date.\n\nAccepts an account API key or a scoped API key in the `AccessKey` header. Scoped API key permission:\n\n- `EdgeScript.Logs`",
+        "operationId": "edge_scripting_EdgeScriptLogsListByDate",
+        "parameters": [
+          {
+            "name": "date",
+            "in": "path",
+            "description": "UTC date to read logs for, e.g. 2026-11-17.",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date"
+            }
+          },
+          {
+            "name": "scriptId",
+            "in": "path",
+            "description": "The ID of the Edge Script.",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          },
+          {
+            "name": "Level",
+            "in": "query",
+            "description": "Only return log entries whose Level label matches one of these comma-separated values.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "ServerZone",
+            "in": "query",
+            "description": "Only return log entries whose ServerZone label matches one of these comma-separated values.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "Type",
+            "in": "query",
+            "description": "Only return log entries whose Type label matches one of these comma-separated values.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "filterByDate",
+            "in": "query",
+            "description": "When false, entries outside the requested date are also returned. Defaults to true.",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "name": "logsToReturn",
+            "in": "query",
+            "description": "Maximum number of log entries to return. Defaults to 200, capped at 10000.",
+            "schema": {
+              "minimum": 1.0,
+              "type": "integer"
+            }
+          },
+          {
+            "name": "order",
+            "in": "query",
+            "description": "Sort order by timestamp. Defaults to desc.",
+            "schema": {
+              "$ref": "#/components/schemas/EdgeScriptLogsListByDateOrderParameter"
+            }
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "description": "Response format. Defaults to json. raw returns the whole day as plain text, oldest first, and ignores logsToReturn, order and filterByDate.",
+            "schema": {
+              "$ref": "#/components/schemas/EdgeScriptLogsListByDateTypeParameter"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The matching log entries.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EdgeScriptLogsResponse"
+                }
+              }
+            },
+            "x-client-original-non-json-content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/EdgeScriptLogsListByDate200PlainResponseSchema"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The API key is missing, invalid, or not allowed to read this Edge Script's logs."
+          }
+        },
+        "security": [
+          {
+            "edge_scripting_AccessKey": [ ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://scripting-logging.bunny.net",
+            "description": "bunny.net Edge Scripting logging server"
+          }
+        ]
+      }
+    },
     "/magic-containers/apps/{appId}/deploy": {
       "post": {
         "tags": [
           "Applications"
         ],
         "summary": "Deploy Application",
-        "description": "Deploys an application, making it active and running.",
+        "description": "Deploys an application, making it active and running.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_DeployApplication",
         "parameters": [
           {
@@ -21744,6 +23104,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -21760,7 +23123,7 @@
           "Applications"
         ],
         "summary": "Undeploy Application",
-        "description": "Undeploys an application, stopping all running instances.",
+        "description": "Undeploys an application, stopping all running instances.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_UndeployApplication",
         "parameters": [
           {
@@ -21819,6 +23182,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -21835,7 +23201,7 @@
           "Applications"
         ],
         "summary": "Get Application Statistics",
-        "description": "Retrieves historical statistics for an application including CPU, RAM, traffic, latency, and volume usage over a specified time period.",
+        "description": "Retrieves historical statistics for an application including CPU, RAM, traffic, latency, and volume usage over a specified time period.\n\nScoped API key permission:\n\n- `MagicContainers.Statistics`",
         "operationId": "magic_containers_GetApplicationStatistics",
         "parameters": [
           {
@@ -21930,6 +23296,9 @@
         "deprecated": true,
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -21946,7 +23315,7 @@
           "Applications"
         ],
         "summary": "Get Application Statistics Charts",
-        "description": "Retrieves historical charts for an application over a specified time period: CPU, RAM, traffic and ephemeral storage usage and limit per pod with the pod's region, instances in total and per region, active regions, usage and capacity per volume with the volume's region and pods, and the rolling updates of the period per region.",
+        "description": "Retrieves historical charts for an application over a specified time period: CPU, RAM, traffic and ephemeral storage usage and limit per pod with the pod's region, instances in total and per region, active regions, usage and capacity per volume with the volume's region and pods, and the rolling updates of the period per region.\n\nScoped API key permission:\n\n- `MagicContainers.Statistics`",
         "operationId": "magic_containers_GetApplicationStatisticsCharts",
         "parameters": [
           {
@@ -22040,6 +23409,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -22056,7 +23428,7 @@
           "Applications"
         ],
         "summary": "Get Application Usage Summary",
-        "description": "Retrieves usage summary for an application including latency, volume size, monthly cost, and status information.",
+        "description": "Retrieves usage summary for an application including latency, volume size, monthly cost, and status information.\n\nScoped API key permission:\n\n- `MagicContainers.Statistics`",
         "operationId": "magic_containers_GetApplicationUsageSummary",
         "parameters": [
           {
@@ -22105,6 +23477,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -22121,7 +23496,7 @@
           "Applications"
         ],
         "summary": "Get Application Overview",
-        "description": "Retrieves comprehensive status overview for an application including latency, CPU/RAM usage, active instances, regions, and cost information.",
+        "description": "Retrieves comprehensive status overview for an application including latency, CPU/RAM usage, active instances, regions, and cost information.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_GetApplicationOverview",
         "parameters": [
           {
@@ -22170,6 +23545,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -22186,7 +23564,7 @@
           "Applications"
         ],
         "summary": "Add Application",
-        "description": "Creates a new application with the specified configuration including containers, volumes, region settings, and autoscaling.",
+        "description": "Creates a new application with the specified configuration including containers, volumes, region settings, and autoscaling.\n\nScoped API key permission:\n\n- `MagicContainers.Create`",
         "operationId": "magic_containers_AddApplication",
         "requestBody": {
           "content": {
@@ -22292,6 +23670,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -22306,7 +23687,7 @@
           "Applications"
         ],
         "summary": "List Applications",
-        "description": "Lists all applications for the authenticated user with their current status.",
+        "description": "Lists all applications for the authenticated user with their current status.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_ListApplications",
         "parameters": [
           {
@@ -22372,6 +23753,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -22388,7 +23772,7 @@
           "Applications"
         ],
         "summary": "Patch Application",
-        "description": "Partially updates an existing application using JSON Merge Patch semantics. Only provided fields will be updated; existing fields not included in the request will remain unchanged. For arrays (containers, volumes, endpoints), items with matching IDs will be updated, items without IDs will be added as new, and items not included will be deleted.",
+        "description": "Partially updates an existing application using JSON Merge Patch semantics. Only provided fields will be updated; existing fields not included in the request will remain unchanged. For arrays (containers, volumes, endpoints), items with matching IDs will be updated, items without IDs will be added as new, and items not included will be deleted.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_PatchApplication",
         "parameters": [
           {
@@ -22495,6 +23879,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -22509,7 +23896,7 @@
           "Applications"
         ],
         "summary": "Update Application",
-        "description": "Updates an existing application with full replacement of all configuration fields.",
+        "description": "Updates an existing application with full replacement of all configuration fields.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_UpdateApplication",
         "parameters": [
           {
@@ -22616,6 +24003,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -22630,6 +24020,7 @@
           "Applications"
         ],
         "summary": "Get application",
+        "description": "Scoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_GetApplication",
         "parameters": [
           {
@@ -22685,6 +24076,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -22699,7 +24093,7 @@
           "Applications"
         ],
         "summary": "Delete Application",
-        "description": "Marks the application for deletion and enqueues cleanup of all associated resources. Returns immediately; deletion is processed asynchronously.",
+        "description": "Marks the application for deletion and enqueues cleanup of all associated resources. Returns immediately; deletion is processed asynchronously.\n\nScoped API key permission:\n\n- `MagicContainers.Delete`",
         "operationId": "magic_containers_DeleteApplication",
         "parameters": [
           {
@@ -22758,6 +24152,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -22774,7 +24171,7 @@
           "Applications"
         ],
         "summary": "Restart Application",
-        "description": "Triggers a restart of all pods for the specified application.",
+        "description": "Triggers a restart of all pods for the specified application.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_RestartApplication",
         "parameters": [
           {
@@ -22843,6 +24240,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -22859,6 +24259,7 @@
           "Applications"
         ],
         "summary": "Get application log label values",
+        "description": "Scoped API key permission:\n\n- `MagicContainers.Logs`",
         "operationId": "magic_containers_GetApplicationLogLabelValues",
         "parameters": [
           {
@@ -22961,6 +24362,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -22977,6 +24381,7 @@
           "Applications"
         ],
         "summary": "Get application logs",
+        "description": "Scoped API key permission:\n\n- `MagicContainers.Logs`",
         "operationId": "magic_containers_GetApplicationLogs",
         "parameters": [
           {
@@ -23166,6 +24571,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -23182,6 +24590,7 @@
           "Applications"
         ],
         "summary": "List application log labels",
+        "description": "Scoped API key permission:\n\n- `MagicContainers.Logs`",
         "operationId": "magic_containers_ListApplicationLogLabels",
         "parameters": [
           {
@@ -23248,6 +24657,188 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
+            "magic_containers_AccessKey": [ ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.bunny.net/mc"
+          }
+        ]
+      }
+    },
+    "/magic-containers/apps/by-slug/{slug}": {
+      "get": {
+        "tags": [
+          "Applications"
+        ],
+        "summary": "Get Application By Slug",
+        "description": "Retrieves an application by its URL-safe slug identifier.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
+        "operationId": "magic_containers_GetApplicationBySlug",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Application retrieved successfully.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Application"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "User is unauthorized.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/magic_containers_ProblemDetails"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No application with this slug exists.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Unexpected server error.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorDetails"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
+            "magic_containers_AccessKey": [ ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.bunny.net/mc"
+          }
+        ]
+      }
+    },
+    "/magic-containers/apps/{appId}/exec": {
+      "post": {
+        "tags": [
+          "Applications"
+        ],
+        "summary": "Request Container Exec Session",
+        "description": "Returns a WebSocket URL to open an interactive exec session in a running container.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
+        "operationId": "magic_containers_PostAppsByAppIdExec",
+        "parameters": [
+          {
+            "name": "appId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExecSessionRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExecSessionRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExecSessionRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExecSessionResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Bad Request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorDetails"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/magic_containers_ProblemDetails"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorDetails"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Conflict",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorDetails"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -23264,7 +24855,7 @@
           "AutoscalingSettings"
         ],
         "summary": "Get Application Autoscaling",
-        "description": "Retrieves the current autoscaling settings for an application, including minimum and maximum replica counts.",
+        "description": "Retrieves the current autoscaling settings for an application, including minimum and maximum replica counts.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_GetApplicationAutoscaling",
         "parameters": [
           {
@@ -23321,6 +24912,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -23335,7 +24929,7 @@
           "AutoscalingSettings"
         ],
         "summary": "Update Application Autoscaling",
-        "description": "Updates the autoscaling settings for an application, including minimum and maximum replica counts.",
+        "description": "Updates the autoscaling settings for an application, including minimum and maximum replica counts.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_UpdateApplicationAutoscaling",
         "parameters": [
           {
@@ -23435,6 +25029,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -23451,7 +25048,7 @@
           "ContainerRegistries"
         ],
         "summary": "List Container Registries",
-        "description": "Lists all container registries configured for the authenticated user.",
+        "description": "Lists all container registries configured for the authenticated user.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_ListContainerRegistries",
         "responses": {
           "200": {
@@ -23487,6 +25084,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -23501,7 +25101,7 @@
           "ContainerRegistries"
         ],
         "summary": "Add container registry",
-        "description": "Add a container registry for user.",
+        "description": "Add a container registry for user.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_AddContainerRegistry",
         "requestBody": {
           "content": {
@@ -23566,6 +25166,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -23582,7 +25185,7 @@
           "ContainerRegistries"
         ],
         "summary": "Search Public Container Images",
-        "description": "Searches for public container images in a registry by prefix.",
+        "description": "Searches for public container images in a registry by prefix.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_SearchForPublicContainerImages",
         "requestBody": {
           "content": {
@@ -23647,6 +25250,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -23663,7 +25269,7 @@
           "ContainerRegistries"
         ],
         "summary": "List Container Images",
-        "description": "Lists all container images available in a private registry.",
+        "description": "Lists all container images available in a private registry.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_ListContainerImages",
         "requestBody": {
           "content": {
@@ -23728,6 +25334,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -23744,7 +25353,7 @@
           "ContainerRegistries"
         ],
         "summary": "Update Container Registry",
-        "description": "Updates an existing container registry configuration including credentials.",
+        "description": "Updates an existing container registry configuration including credentials.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_UpdateContainerRegistry",
         "parameters": [
           {
@@ -23830,6 +25439,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -23844,7 +25456,7 @@
           "ContainerRegistries"
         ],
         "summary": "Get Container Registry",
-        "description": "Retrieves a specific container registry by its ID.",
+        "description": "Retrieves a specific container registry by its ID.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_GetContainerRegistry",
         "parameters": [
           {
@@ -23901,6 +25513,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -23915,7 +25530,7 @@
           "ContainerRegistries"
         ],
         "summary": "Delete Container Registry",
-        "description": "Deletes a container registry. Returns an error if the registry is currently in use by any applications.",
+        "description": "Deletes a container registry. Returns an error if the registry is currently in use by any applications.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_DeleteContainerRegistry",
         "parameters": [
           {
@@ -23972,6 +25587,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -23988,7 +25606,7 @@
           "ContainerRegistries"
         ],
         "summary": "List Container Image Tags",
-        "description": "Lists all available tags for a specific container image.",
+        "description": "Lists all available tags for a specific container image.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_ListContainerImageTags",
         "requestBody": {
           "content": {
@@ -24053,6 +25671,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -24069,7 +25690,7 @@
           "ContainerRegistries"
         ],
         "summary": "List Container Image Tags Page",
-        "description": "Lists one page of the tags of a container image, in the order the registry returns them (newest first for Docker Hub images whose tags the registry can't list in time). The response cursor is the cursor of the next page; it is empty on the last page.",
+        "description": "Lists one page of the tags of a container image, in the order the registry returns them (newest first for Docker Hub images whose tags the registry can't list in time). The response cursor is the cursor of the next page; it is empty on the last page.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_ListContainerImageTagsPage",
         "requestBody": {
           "content": {
@@ -24144,6 +25765,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -24160,7 +25784,7 @@
           "ContainerRegistries"
         ],
         "summary": "Get Image Config",
-        "description": "Retrieves endpoint and volume suggestions for a container image from a registry.",
+        "description": "Retrieves endpoint and volume suggestions for a container image from a registry.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_GetImageConfig",
         "requestBody": {
           "content": {
@@ -24215,6 +25839,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -24231,7 +25858,7 @@
           "ContainerRegistries"
         ],
         "summary": "Get Container Image Digest",
-        "description": "Retrieves the digest information for a specific container image tag.",
+        "description": "Retrieves the digest information for a specific container image tag.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_GetContainerImageTagDigest",
         "requestBody": {
           "content": {
@@ -24296,6 +25923,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -24312,7 +25942,7 @@
           "ContainerRegistries"
         ],
         "summary": "Get Container Config Suggestions",
-        "description": "Gets recommended configuration for a container image including endpoint configurations and environment variables.",
+        "description": "Gets recommended configuration for a container image including endpoint configurations and environment variables.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_GetContainerConfigSuggestions",
         "requestBody": {
           "content": {
@@ -24377,6 +26007,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -24393,7 +26026,7 @@
           "ContainerRegistries"
         ],
         "summary": "Find Container Image",
-        "description": "Parses an image reference like \"ghcr.io/owner/app:v1\" or \"owner/app\" and checks whether the image tag exists in the selected registries of the user (only those of the reference's host when it has one). A reference without a tag finds nothing, not even \"latest\": the image's tags are suggested instead. Returns every registry that has the image tag with its id, hostname, the image namespace, name, tag and digest, and how each searched registry answered: found, not found, unauthorized (its credentials are refused) or unavailable. When none has it, suggests the image's tags from the registries that have the image, and images with a similar name.",
+        "description": "Parses an image reference like \"ghcr.io/owner/app:v1\" or \"owner/app\" and checks whether the image tag exists in the selected registries of the user (only those of the reference's host when it has one). A reference without a tag finds nothing, not even \"latest\": the image's tags are suggested instead. Returns every registry that has the image tag with its id, hostname, the image namespace, name, tag and digest, and how each searched registry answered: found, not found, unauthorized (its credentials are refused) or unavailable. When none has it, suggests the image's tags from the registries that have the image, and images with a similar name.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_FindContainerImage",
         "requestBody": {
           "content": {
@@ -24478,6 +26111,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -24494,7 +26130,7 @@
           "Containers"
         ],
         "summary": "Set Container Environment Variables",
-        "description": "Replaces all environment variables for a container template. All existing environment variables will be removed and replaced with the provided set.",
+        "description": "Replaces all environment variables for a container template. All existing environment variables will be removed and replaced with the provided set.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_SetContainerEnvironmentVariables",
         "parameters": [
           {
@@ -24600,6 +26236,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -24616,7 +26255,7 @@
           "Containers"
         ],
         "summary": "Patch Container Template",
-        "description": "Partially updates a container template within an application. Only provided fields will be updated; existing fields not included in the request will remain unchanged.",
+        "description": "Partially updates a container template within an application. Only provided fields will be updated; existing fields not included in the request will remain unchanged.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_PatchApplicationContainerTemplate",
         "parameters": [
           {
@@ -24722,6 +26361,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -24736,7 +26378,7 @@
           "Containers"
         ],
         "summary": "Get Container Template",
-        "description": "Gets a container template within an application.",
+        "description": "Gets a container template within an application.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_GetApplicationContainerTemplate",
         "parameters": [
           {
@@ -24802,6 +26444,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -24816,7 +26461,7 @@
           "Containers"
         ],
         "summary": "Delete Container Template",
-        "description": "Deletes a container template from an application.",
+        "description": "Deletes a container template from an application.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_DeleteApplicationContainerTemplate",
         "parameters": [
           {
@@ -24895,6 +26540,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -24911,7 +26559,7 @@
           "Containers"
         ],
         "summary": "Add Container Template",
-        "description": "Adds a new container template to an application.",
+        "description": "Adds a new container template to an application.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_AddApplicationContainerTemplate",
         "parameters": [
           {
@@ -25019,6 +26667,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -25035,7 +26686,7 @@
           "Endpoints"
         ],
         "summary": "Update Application Endpoint",
-        "description": "Update an existing endpoint for given application",
+        "description": "Update an existing endpoint for given application\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_UpdateApplicationEndpoint",
         "parameters": [
           {
@@ -25145,6 +26796,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -25159,7 +26813,7 @@
           "Endpoints"
         ],
         "summary": "Delete application endpoint",
-        "description": "Delete endpoint of a container for given application.",
+        "description": "Delete endpoint of a container for given application.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_DeleteApplicationEndpoint",
         "parameters": [
           {
@@ -25229,6 +26883,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -25245,7 +26902,7 @@
           "Endpoints"
         ],
         "summary": "List application endpoints",
-        "description": "List endpoints from all containers for given application",
+        "description": "List endpoints from all containers for given application\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_ListApplicationEndpoints",
         "parameters": [
           {
@@ -25302,6 +26959,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -25318,7 +26978,7 @@
           "Endpoints"
         ],
         "summary": "Add application endpoint",
-        "description": "Add CDN or Anycast endpoint to a container of given application.",
+        "description": "Add CDN or Anycast endpoint to a container of given application.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_AddApplicationEndpoint",
         "parameters": [
           {
@@ -25445,6 +27105,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -25461,7 +27124,7 @@
           "Limits"
         ],
         "summary": "Get User Limits",
-        "description": "Retrieves the current resource limits and usage for the authenticated user, including application counts and instance limits.",
+        "description": "Retrieves the current resource limits and usage for the authenticated user, including application counts and instance limits.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_GetLimits",
         "responses": {
           "200": {
@@ -25506,6 +27169,9 @@
           }
         },
         "security": [
+          {
+            "magic_containers_ScopedApiKey": [ ]
+          },
           {
             "magic_containers_AccessKey": [ ]
           }
@@ -25580,9 +27246,7 @@
           }
         },
         "security": [
-          {
-            "magic_containers_AccessKey": [ ]
-          }
+          { }
         ],
         "servers": [
           {
@@ -25634,9 +27298,7 @@
           }
         },
         "security": [
-          {
-            "magic_containers_AccessKey": [ ]
-          }
+          { }
         ],
         "servers": [
           {
@@ -25651,7 +27313,7 @@
           "Pods"
         ],
         "summary": "Recreate Pod",
-        "description": "Recreate a pod, deleting previous one.",
+        "description": "Recreate a pod, deleting previous one.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_RecreatePod",
         "parameters": [
           {
@@ -25729,6 +27391,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -25745,7 +27410,7 @@
           "Regions"
         ],
         "summary": "List Regions",
-        "description": "Lists all available regions where applications can be deployed, including their anycast support and capacity status. Optionally filter by GPU type and required GPU count.",
+        "description": "Lists all available regions where applications can be deployed, including their anycast support and capacity status. Optionally filter by GPU type and required GPU count.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_ListRegions",
         "parameters": [
           {
@@ -25826,6 +27491,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -25842,7 +27510,7 @@
           "Regions"
         ],
         "summary": "Get Optimal Base Region",
-        "description": "Returns the optimal base region for deployment based on the user's CDN server token location. Optionally filter by GPU type and required GPU count.",
+        "description": "Returns the optimal base region for deployment based on the user's CDN server token location. Optionally filter by GPU type and required GPU count.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_GetOptimalBaseRegion",
         "parameters": [
           {
@@ -25903,6 +27571,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -25919,7 +27590,7 @@
           "RegionSettings"
         ],
         "summary": "Get Application Region Settings",
-        "description": "Retrieves the current region settings for an application, including allowed regions, required regions, and maximum allowed regions.",
+        "description": "Retrieves the current region settings for an application, including allowed regions, required regions, and maximum allowed regions.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_GetApplicationRegionSettings",
         "parameters": [
           {
@@ -25976,6 +27647,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -25990,7 +27664,7 @@
           "RegionSettings"
         ],
         "summary": "Update Application Region Settings",
-        "description": "Updates the region settings for an application, including allowed regions, required regions, and maximum allowed regions.",
+        "description": "Updates the region settings for an application, including allowed regions, required regions, and maximum allowed regions.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_UpdateApplicationRegionSettings",
         "parameters": [
           {
@@ -26090,6 +27764,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -26106,7 +27783,7 @@
           "Volumes"
         ],
         "summary": "Update Volume",
-        "description": "Partially updates a volume template's configuration including name and size. Only provided fields will be updated.",
+        "description": "Partially updates a volume template's configuration including name and size. Only provided fields will be updated.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_UpdateVolume",
         "parameters": [
           {
@@ -26200,6 +27877,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -26214,7 +27894,7 @@
           "Volumes"
         ],
         "summary": "Delete All Volume Instances",
-        "description": "Deletes a volume template and all its instances. The volume must be detached from the application and all instances must be detached before deletion.",
+        "description": "Deletes a volume template and all its instances. The volume must be detached from the application and all instances must be detached before deletion.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_DeleteAllVolumeInstances",
         "parameters": [
           {
@@ -26289,6 +27969,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -26305,7 +27988,7 @@
           "Volumes"
         ],
         "summary": "Set Volume Mounts",
-        "description": "Sets every application container that mounts the volume and the path it is mounted at, in a single application update. Containers left out of the list stop mounting the volume; an empty list detaches it from the application.",
+        "description": "Sets every application container that mounts the volume and the path it is mounted at, in a single application update. Containers left out of the list stop mounting the volume; an empty list detaches it from the application.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_SetVolumeMounts",
         "parameters": [
           {
@@ -26400,6 +28083,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -26416,7 +28102,7 @@
           "Volumes"
         ],
         "summary": "List Volumes",
-        "description": "Lists all volume templates and their instances for an application, including usage statistics.",
+        "description": "Lists all volume templates and their instances for an application, including usage statistics.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Update`\n- `MagicContainers.Read`",
         "operationId": "magic_containers_ListVolumes",
         "parameters": [
           {
@@ -26462,6 +28148,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -26478,7 +28167,7 @@
           "Volumes"
         ],
         "summary": "Detach Volume",
-        "description": "Detaches a volume template from all application containers.",
+        "description": "Detaches a volume template from all application containers.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_DetachVolume",
         "parameters": [
           {
@@ -26543,6 +28232,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -26559,7 +28251,7 @@
           "Volumes"
         ],
         "summary": "Delete Volume Instance",
-        "description": "Deletes a specific volume instance. The volume must be detached before deletion.",
+        "description": "Deletes a specific volume instance. The volume must be detached before deletion.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_DeleteVolumeInstance",
         "parameters": [
           {
@@ -26635,6 +28327,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -26651,7 +28346,7 @@
           "Log Forwarding"
         ],
         "summary": "List log-forwarding configurations",
-        "description": "Get a list of all log-forwarding configurations for the authenticated user.",
+        "description": "Get a list of all log-forwarding configurations for the authenticated user.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Read`\n- `MagicContainers.Update`",
         "operationId": "magic_containers_ListLogForwardingConfigurations",
         "responses": {
           "200": {
@@ -26673,6 +28368,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -26687,7 +28385,7 @@
           "Log Forwarding"
         ],
         "summary": "Create log forwarding configuration",
-        "description": "Create a new log forwarding configuration.",
+        "description": "Create a new log forwarding configuration.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_CreateLogForwardingConfiguration",
         "requestBody": {
           "content": {
@@ -26733,6 +28431,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -26749,7 +28450,7 @@
           "Log Forwarding"
         ],
         "summary": "Get log-forwarding configuration",
-        "description": "Get a specific log-forwarding configuration by ID.",
+        "description": "Get a specific log-forwarding configuration by ID.\n\nScoped API key permissions (any one of):\n\n- `MagicContainers.Read`\n- `MagicContainers.Update`",
         "operationId": "magic_containers_GetLogForwardingConfiguration",
         "parameters": [
           {
@@ -26785,6 +28486,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -26799,7 +28503,7 @@
           "Log Forwarding"
         ],
         "summary": "Update log-forwarding configuration",
-        "description": "Update an existing log-forwarding configuration.",
+        "description": "Update an existing log-forwarding configuration.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_UpdateLogForwardingConfiguration",
         "parameters": [
           {
@@ -26848,6 +28552,9 @@
         },
         "security": [
           {
+            "magic_containers_ScopedApiKey": [ ]
+          },
+          {
             "magic_containers_AccessKey": [ ]
           }
         ],
@@ -26862,7 +28569,7 @@
           "Log Forwarding"
         ],
         "summary": "Delete log-forwarding configuration",
-        "description": "Delete a log-forwarding configuration.",
+        "description": "Delete a log-forwarding configuration.\n\nScoped API key permission:\n\n- `MagicContainers.Update`",
         "operationId": "magic_containers_DeleteLogForwardingConfiguration",
         "parameters": [
           {
@@ -26890,6 +28597,9 @@
           }
         },
         "security": [
+          {
+            "magic_containers_ScopedApiKey": [ ]
+          },
           {
             "magic_containers_AccessKey": [ ]
           }
@@ -30580,6 +32290,14 @@
       "StorageZoneModel": {
         "type": "object",
         "properties": {
+          "FtpEnabled": {
+            "type": "boolean",
+            "description": "Whether FTP access is enabled."
+          },
+          "SftpEnabled": {
+            "type": "boolean",
+            "description": "Whether SFTP access is enabled."
+          },
           "Id": {
             "type": "integer",
             "description": "The ID of the storage zone",
@@ -30698,6 +32416,16 @@
         ],
         "type": "object",
         "properties": {
+          "FtpEnabled": {
+            "type": "boolean",
+            "description": "Whether FTP access is enabled. Omitted or null defaults to false.",
+            "nullable": true
+          },
+          "SftpEnabled": {
+            "type": "boolean",
+            "description": "Whether SFTP access is enabled. Omitted or null defaults to false.",
+            "nullable": true
+          },
           "Name": {
             "maxLength": 63,
             "minLength": 4,
@@ -30731,6 +32459,16 @@
       "StorageZoneSettingsModel": {
         "type": "object",
         "properties": {
+          "FtpEnabled": {
+            "type": "boolean",
+            "description": "Whether FTP access is enabled. Omitted or null leaves the current setting unchanged.",
+            "nullable": true
+          },
+          "SftpEnabled": {
+            "type": "boolean",
+            "description": "Whether SFTP access is enabled. Omitted or null leaves the current setting unchanged.",
+            "nullable": true
+          },
           "ReplicationZones": {
             "type": "array",
             "items": {
@@ -32220,6 +33958,286 @@
             "type": "string",
             "description": "The name of the object found",
             "nullable": true
+          }
+        },
+        "additionalProperties": {
+          "not": { }
+        }
+      },
+      "CreateScopedApiKeyResponse": {
+        "type": "object",
+        "properties": {
+          "Id": {
+            "type": "string",
+            "description": "The ID of the new scoped API key, used to get, copy or delete it.",
+            "nullable": true
+          },
+          "Key": {
+            "type": "string",
+            "description": "The scoped API key itself, starting with \"bnyscpd_\". Send it in the AccessKey header. It's returned only once and can't be retrieved later.",
+            "nullable": true
+          }
+        },
+        "additionalProperties": {
+          "not": { }
+        }
+      },
+      "CopyScopedApiKeyRequest": {
+        "required": [
+          "Name"
+        ],
+        "type": "object",
+        "properties": {
+          "Name": {
+            "maxLength": 100,
+            "minLength": 1,
+            "type": "string",
+            "description": "A name for the new key, unique on the account. Compared trimmed and case-insensitively."
+          },
+          "Description": {
+            "maxLength": 500,
+            "minLength": 0,
+            "type": "string",
+            "description": "An optional description for the key. Leave null or omit to fall back to the source key's description; send an empty string to clear it.",
+            "nullable": true
+          },
+          "ValidIps": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "A list of IP addresses or CIDR blocks (e.g. \"203.0.113.0/24\") that are allowed to use this key. Leave null or omit to fall back to the source key's IP restrictions; send an empty array to allow any IP address.",
+            "nullable": true
+          },
+          "Expiry": {
+            "type": "string",
+            "description": "The UTC date and time after which the key can no longer be used. Must be in the future. Leave null or omit to fall back to the source key's expiry.",
+            "format": "date-time",
+            "nullable": true
+          },
+          "Permissions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "The list of permission scopes granted to this key, e.g. \"EdgeScript.Read\". Leave null or omit to fall back to the source key's permissions; send an empty array to grant none.",
+            "nullable": true
+          },
+          "Resources": {
+            "$ref": "#/components/schemas/CopyScopedApiKeyRequestResourcesProperty"
+          },
+          "GlobalAllow": {
+            "type": "boolean",
+            "description": "Grants full admin on every resource, letting this key stand in for a legacy API key. Leave null or omit to fall back to the source key's GlobalAllow setting.",
+            "nullable": true
+          }
+        },
+        "additionalProperties": {
+          "not": { }
+        }
+      },
+      "CreateScopedApiKeyRequest": {
+        "required": [
+          "Name"
+        ],
+        "type": "object",
+        "properties": {
+          "Name": {
+            "maxLength": 100,
+            "minLength": 1,
+            "type": "string",
+            "description": "A name for the key, unique on the account. Compared trimmed and case-insensitively."
+          },
+          "Description": {
+            "maxLength": 500,
+            "minLength": 0,
+            "type": "string",
+            "description": "An optional description for the key.",
+            "nullable": true
+          },
+          "ValidIps": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "A list of IP addresses or CIDR blocks (e.g. \"203.0.113.0/24\") that are allowed to use this key. Both IPv4 and IPv6 addresses/blocks are supported. Leave empty or null to allow any IP address.",
+            "nullable": true
+          },
+          "Expiry": {
+            "type": "string",
+            "description": "The UTC date and time after which the key can no longer be used. Must be in the future. Leave null or omit for a key that never expires.",
+            "format": "date-time",
+            "nullable": true
+          },
+          "Permissions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "The list of permission scopes granted to this key, e.g. \"EdgeScript.Read\". The full list of valid permission strings can be retrieved from the [Get Scoped API Key Permissions](/api-reference/core/scoped-api-keys/get-scoped-api-key-permissions) endpoint.",
+            "nullable": true
+          },
+          "Resources": {
+            "$ref": "#/components/schemas/CreateScopedApiKeyRequestResourcesProperty"
+          },
+          "GlobalAllow": {
+            "type": "boolean",
+            "description": "Grants full admin on every resource, letting this key stand in for a legacy API key. When true, Permissions and Resources must be empty or omitted."
+          }
+        },
+        "additionalProperties": {
+          "not": { }
+        },
+        "example": {
+          "Name": "My scoped key",
+          "Description": "Used by the CI pipeline",
+          "ValidIps": [
+            "203.0.113.0/24"
+          ],
+          "Expiry": "2020-01-01T00:00:00Z",
+          "Permissions": [
+            "EdgeScript.Read",
+            "EdgeScript.Update",
+            "VideoLibrary.Read"
+          ],
+          "Resources": {
+            "edgescript": [
+              "12345"
+            ],
+            "videolibrary": [
+              "*"
+            ]
+          }
+        }
+      },
+      "GetScopedApiKeyResponse": {
+        "type": "object",
+        "properties": {
+          "Id": {
+            "type": "string",
+            "description": "The ID of the scoped API key.",
+            "nullable": true
+          },
+          "Name": {
+            "type": "string",
+            "description": "The name of the key.",
+            "nullable": true
+          },
+          "Description": {
+            "type": "string",
+            "description": "The description of the key, or null if it has none.",
+            "nullable": true
+          },
+          "ValidIps": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "The IP addresses or CIDR blocks allowed to use the key. Empty or null means any IP address.",
+            "nullable": true
+          },
+          "Expiry": {
+            "type": "string",
+            "description": "The UTC date and time after which the key stops working, or null if it never expires.",
+            "format": "date-time",
+            "nullable": true
+          },
+          "Permissions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "The permission scopes granted to the key, lowercased, such as \"pullzone.read\".",
+            "nullable": true
+          },
+          "Resources": {
+            "$ref": "#/components/schemas/GetScopedApiKeyResponseResourcesProperty"
+          },
+          "OwnerId": {
+            "type": "string",
+            "description": "The ID of the user who created the key: the account owner or a team member.",
+            "nullable": true
+          },
+          "GlobalAllow": {
+            "type": "boolean",
+            "description": "Whether the key skips permission and resource checks, standing in for the account API key."
+          }
+        },
+        "additionalProperties": {
+          "not": { }
+        }
+      },
+      "ScopedResourceNameResponse": {
+        "type": "object",
+        "properties": {
+          "Id": {
+            "type": "string",
+            "description": "The resource ID, or \"*\" for all resources of the type.",
+            "nullable": true
+          },
+          "Name": {
+            "type": "string",
+            "description": "The resource's name when the key was created, or null for \"*\" and for keys created before names were recorded.",
+            "nullable": true
+          }
+        },
+        "additionalProperties": {
+          "not": { }
+        }
+      },
+      "ScopedResourceTypeInfo": {
+        "type": "object",
+        "properties": {
+          "DisplayName": {
+            "type": "string",
+            "description": "The product name shown in the dashboard.",
+            "nullable": true
+          },
+          "Description": {
+            "type": "string",
+            "description": "A short description of the product.",
+            "nullable": true
+          },
+          "Permissions": {
+            "$ref": "#/components/schemas/ScopedResourceTypeInfoPermissionsProperty"
+          }
+        },
+        "additionalProperties": {
+          "not": { }
+        }
+      },
+      "ScopedPermissionInfo": {
+        "type": "object",
+        "properties": {
+          "WildcardOnly": {
+            "type": "boolean",
+            "description": "Whether the permission only works when the key allows all resources of this type (\"*\" in Resources), for example because it creates resources. Specific resource IDs don't grant it."
+          }
+        },
+        "additionalProperties": {
+          "not": { }
+        }
+      },
+      "PaginationListModelOfGetScopedApiKeyResponse": {
+        "type": "object",
+        "properties": {
+          "Items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GetScopedApiKeyResponse"
+            },
+            "nullable": true
+          },
+          "CurrentPage": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "TotalItems": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "HasMoreItems": {
+            "type": "boolean"
           }
         },
         "additionalProperties": {
@@ -35614,6 +37632,12 @@
           "$ref": "#/components/schemas/VideoLibraryLanguage"
         }
       },
+      "GetScopedApiKeyPermissionsEndpointGetScopedApiKeyPermissions200ResponseSchema": {
+        "type": "object",
+        "additionalProperties": {
+          "$ref": "#/components/schemas/ScopedResourceTypeInfo"
+        }
+      },
       "AddPullZoneTagsEndpointAddTags200ResponseSchema": {
         "type": "array",
         "items": {
@@ -35968,6 +37992,47 @@
           "format": "double"
         },
         "description": "The constructed 5XX error responses chart data",
+        "nullable": true
+      },
+      "CopyScopedApiKeyRequestResourcesProperty": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "description": "Limits the key's permissions to specific resources, keyed by resource type. Merged with the source key's resources per resource-type key: a key included here overrides the source's entry for that key (an empty array denies that resource type outright); a key not included here is kept from the source unchanged. Leave null or omit entirely to inherit all of the source's resources.",
+        "nullable": true
+      },
+      "CreateScopedApiKeyRequestResourcesProperty": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "description": "The resources the key can access, keyed by resource type (e.g. \"edgescript\", \"videolibrary\"). Each value is a list of resource IDs the key may access, or \"*\" to allow all resources of that type. A permission only works on a resource type listed here: add an entry for each resource type in Permissions. The valid resource type keys are the same ones returned by the [Get Scoped API Key Permissions](/api-reference/core/scoped-api-keys/get-scoped-api-key-permissions) endpoint.",
+        "nullable": true
+      },
+      "GetScopedApiKeyResponseResourcesProperty": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "array",
+          "items": {
+            "$ref": "#/components/schemas/ScopedResourceNameResponse"
+          }
+        },
+        "description": "The resources the key can access, keyed by lowercased resource type. \"*\" allows all resources of that type. The key can't access a resource type with no entry, or with an empty list.",
+        "nullable": true
+      },
+      "ScopedResourceTypeInfoPermissionsProperty": {
+        "type": "object",
+        "additionalProperties": {
+          "$ref": "#/components/schemas/ScopedPermissionInfo"
+        },
+        "description": "The permissions you can grant for this resource type, keyed by permission name, such as \"PullZone.Read\".",
         "nullable": true
       },
       "LoadBalancerStatisticsSummaryModelRequestsByMethodProperty": {
@@ -38033,7 +40098,8 @@
           22,
           23,
           24,
-          25
+          25,
+          26
         ],
         "type": "integer",
         "description": "Issue code identifying the specific transcoding problem. See IssueCodes."
@@ -43627,6 +45693,50 @@
           "not": { }
         }
       },
+      "EdgeScriptLogEntry": {
+        "type": "object",
+        "properties": {
+          "logId": {
+            "type": "string",
+            "description": "Unique identifier of the log entry."
+          },
+          "timestamp": {
+            "type": "integer",
+            "description": "Time the log entry was written, as a Unix timestamp in milliseconds.",
+            "format": "int64"
+          },
+          "log": {
+            "type": "string",
+            "description": "The logged message."
+          },
+          "labels": {
+            "$ref": "#/components/schemas/EdgeScriptLogEntryLabelsProperty"
+          }
+        }
+      },
+      "EdgeScriptLogsResponse": {
+        "type": "object",
+        "properties": {
+          "logs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EdgeScriptLogEntry"
+            }
+          },
+          "hasMoreData": {
+            "type": "boolean",
+            "description": "Whether more log entries matched than were returned."
+          },
+          "continuationToken": {
+            "type": "string",
+            "description": "Token of the first log entry after this page. Empty when there is none."
+          },
+          "startToken": {
+            "type": "string",
+            "description": "Token of the first log entry in this page."
+          }
+        }
+      },
       "EdgeScriptModelScriptType": {
         "enum": [
           0,
@@ -43733,6 +45843,97 @@
         },
         "nullable": true
       },
+      "EdgeScriptLogEntryLabelsProperty": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string"
+        },
+        "description": "Labels attached to the log entry (ServerZone, Type, Level)."
+      },
+      "EdgeScriptLogsListOrderParameter": {
+        "enum": [
+          "asc",
+          "desc"
+        ],
+        "type": "string",
+        "x-ms-enum": {
+          "name": "EdgeScriptLogsListOrderParameter",
+          "modelAsString": false,
+          "values": [
+            {
+              "value": "asc",
+              "name": "Asc"
+            },
+            {
+              "value": "desc",
+              "name": "Desc"
+            }
+          ]
+        }
+      },
+      "EdgeScriptLogsListTypeParameter": {
+        "enum": [
+          "json",
+          "raw"
+        ],
+        "type": "string",
+        "x-ms-enum": {
+          "name": "EdgeScriptLogsListTypeParameter",
+          "modelAsString": false,
+          "values": [
+            {
+              "value": "json",
+              "name": "Json"
+            },
+            {
+              "value": "raw",
+              "name": "Raw"
+            }
+          ]
+        }
+      },
+      "EdgeScriptLogsListByDateOrderParameter": {
+        "enum": [
+          "asc",
+          "desc"
+        ],
+        "type": "string",
+        "x-ms-enum": {
+          "name": "EdgeScriptLogsListByDateOrderParameter",
+          "modelAsString": false,
+          "values": [
+            {
+              "value": "asc",
+              "name": "Asc"
+            },
+            {
+              "value": "desc",
+              "name": "Desc"
+            }
+          ]
+        }
+      },
+      "EdgeScriptLogsListByDateTypeParameter": {
+        "enum": [
+          "json",
+          "raw"
+        ],
+        "type": "string",
+        "x-ms-enum": {
+          "name": "EdgeScriptLogsListByDateTypeParameter",
+          "modelAsString": false,
+          "values": [
+            {
+              "value": "json",
+              "name": "Json"
+            },
+            {
+              "value": "raw",
+              "name": "Raw"
+            }
+          ]
+        }
+      },
       "AddApplicationRequest": {
         "required": [
           "autoScaling",
@@ -43747,6 +45948,13 @@
             "minLength": 1,
             "pattern": "[A-Za-z0-9-\\s]+",
             "type": "string"
+          },
+          "slug": {
+            "maxLength": 64,
+            "pattern": "^[a-z0-9]([a-z0-9]*(-[a-z0-9]+)*)?$",
+            "type": "string",
+            "description": "Optional URL-safe slug for this application, used as a per-account alias for the by-slug endpoint.\nIf omitted, a slug is auto-generated from the name. Must be lowercase alphanumeric with\nhyphens, 1-64 characters, unique per account. Only applied on create; ignored on update.",
+            "nullable": true
           },
           "runtimeType": {
             "$ref": "#/components/schemas/ApplicationRuntimeType"
@@ -43800,6 +46008,10 @@
         "properties": {
           "id": {
             "type": "string"
+          },
+          "slug": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": {
@@ -43928,6 +46140,10 @@
           "name": {
             "type": "string"
           },
+          "slug": {
+            "type": "string",
+            "nullable": true
+          },
           "description": {
             "type": "string"
           },
@@ -43964,6 +46180,10 @@
           "name": {
             "minLength": 1,
             "type": "string"
+          },
+          "slug": {
+            "type": "string",
+            "nullable": true
           },
           "displayEndpoint": {
             "$ref": "#/components/schemas/DisplayEndpoint"
@@ -44128,7 +46348,13 @@
         "type": "object",
         "properties": {
           "isSslEnabled": {
-            "type": "boolean"
+            "type": "boolean",
+            "description": "Forces HTTPS for visitors on the endpoint's CDN hostname; it does not change how the edge reaches the container."
+          },
+          "containerUsesHttps": {
+            "type": "boolean",
+            "description": "The container serves HTTPS on its port, so the edge connects to it over TLS; omit on update to keep the current value.",
+            "nullable": true
           },
           "stickySessions": {
             "$ref": "#/components/schemas/StickySessionSettings"
@@ -44271,6 +46497,10 @@
             "items": {
               "$ref": "#/components/schemas/EndpointInternalIp"
             },
+            "nullable": true
+          },
+          "containerUsesHttps": {
+            "type": "boolean",
             "nullable": true
           }
         },
@@ -45043,6 +47273,10 @@
               "$ref": "#/components/schemas/EndpointInternalIp"
             },
             "nullable": true
+          },
+          "containerUsesHttps": {
+            "type": "boolean",
+            "nullable": true
           }
         },
         "additionalProperties": {
@@ -45261,6 +47495,42 @@
           "not": { }
         },
         "description": "RFC 7807 Problem Details response model."
+      },
+      "ExecSessionRequest": {
+        "required": [
+          "containerName",
+          "podName"
+        ],
+        "type": "object",
+        "properties": {
+          "podName": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "containerName": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": {
+          "not": { }
+        }
+      },
+      "ExecSessionResponse": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "The WebSocket URL to connect to."
+          },
+          "token": {
+            "type": "string",
+            "description": "Send this as the first text message after the WebSocket is opened."
+          }
+        },
+        "additionalProperties": {
+          "not": { }
+        }
       },
       "FindContainerImageRegistryResult": {
         "required": [
@@ -48452,6 +50722,12 @@
         "name": "Authorization",
         "in": "header"
       },
+      "ScopedApiKey": {
+        "type": "apiKey",
+        "description": "A scoped API key with one of the permissions listed in the endpoint description.",
+        "name": "AccessKey",
+        "in": "header"
+      },
       "AccessKeyAuth": {
         "type": "apiKey",
         "description": "Send your Access Key in the AccessKey header.",
@@ -48473,6 +50749,12 @@
       "AccessKeyAuthentication": {
         "type": "apiKey",
         "description": "The storage zone password also doubles as your API key. You can find it in your storage zone details page in the bunny.net dashboard.",
+        "name": "AccessKey",
+        "in": "header"
+      },
+      "stream_ScopedApiKey": {
+        "type": "apiKey",
+        "description": "A scoped API key with one of the permissions listed in the endpoint description.",
         "name": "AccessKey",
         "in": "header"
       },
@@ -48500,9 +50782,21 @@
         "name": "Authorization",
         "in": "header"
       },
+      "edge_scripting_ScopedApiKey": {
+        "type": "apiKey",
+        "description": "A scoped API key with one of the permissions listed in the endpoint description.",
+        "name": "AccessKey",
+        "in": "header"
+      },
       "magic_containers_AccessKey": {
         "type": "apiKey",
         "description": "Please enter a valid personal API key.",
+        "name": "AccessKey",
+        "in": "header"
+      },
+      "magic_containers_ScopedApiKey": {
+        "type": "apiKey",
+        "description": "A scoped API key with one of the permissions listed in the endpoint description.",
         "name": "AccessKey",
         "in": "header"
       }
@@ -48526,6 +50820,9 @@
     },
     {
       "name": "Search"
+    },
+    {
+      "name": "Scoped API Keys"
     },
     {
       "name": "Pull Zone"
@@ -49662,6 +51959,47 @@
             "description": "The constructed 5XX error responses chart data",
             "nullable": true
           },
+          "CopyScopedApiKeyRequestResources": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "description": "Limits the key's permissions to specific resources, keyed by resource type. Merged with the source key's resources per resource-type key: a key included here overrides the source's entry for that key (an empty array denies that resource type outright); a key not included here is kept from the source unchanged. Leave null or omit entirely to inherit all of the source's resources.",
+            "nullable": true
+          },
+          "CreateScopedApiKeyRequestResources": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "description": "The resources the key can access, keyed by resource type (e.g. \"edgescript\", \"videolibrary\"). Each value is a list of resource IDs the key may access, or \"*\" to allow all resources of that type. A permission only works on a resource type listed here: add an entry for each resource type in Permissions. The valid resource type keys are the same ones returned by the [Get Scoped API Key Permissions](/api-reference/core/scoped-api-keys/get-scoped-api-key-permissions) endpoint.",
+            "nullable": true
+          },
+          "GetScopedApiKeyResponseResources": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/ScopedResourceNameResponse"
+              }
+            },
+            "description": "The resources the key can access, keyed by lowercased resource type. \"*\" allows all resources of that type. The key can't access a resource type with no entry, or with an empty list.",
+            "nullable": true
+          },
+          "ScopedResourceTypeInfoPermissions": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/ScopedPermissionInfo"
+            },
+            "description": "The permissions you can grant for this resource type, keyed by permission name, such as \"PullZone.Read\".",
+            "nullable": true
+          },
           "LoadBalancerStatisticsSummaryModelRequestsByMethod": {
             "type": "object",
             "additionalProperties": {
@@ -49810,6 +52148,12 @@
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/VideoLibraryLanguage"
+            }
+          },
+          "GetScopedApiKeyPermissionsEndpointGetScopedApiKeyPermissions200Response": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/ScopedResourceTypeInfo"
             }
           },
           "AddPullZoneTagsEndpointAddTags200Response": {
@@ -50129,7 +52473,8 @@
               22,
               23,
               24,
-              25
+              25,
+              26
             ]
           },
           "SmartGenerateStatus": {
@@ -50586,6 +52931,14 @@
             ],
             "type": "integer",
             "description": "Marks that the live stream was stopped because the publisher did not reconnect in time"
+          },
+          "IssueCodesOneOf27": {
+            "title": "LiveConcurrentStreamLimitReached",
+            "enum": [
+              26
+            ],
+            "type": "integer",
+            "description": "Publishing was refused because the user reached the concurrent publishing limit"
           },
           "SmartGenerateStatusOneOf1": {
             "title": "None",
@@ -51139,9 +53492,28 @@
             },
             "nullable": true
           },
+          "EdgeScriptLogEntryLabels": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            },
+            "description": "Labels attached to the log entry (ServerZone, Type, Level)."
+          },
+          "EdgeScriptLogsList200PlainResponse": {
+            "type": "string"
+          },
+          "EdgeScriptLogsListByDate200PlainResponse": {
+            "type": "string"
+          },
           "ExamplePayload": {
             "type": "object",
             "description": "Placeholder schema for path example refs"
+          },
+          "EdgeScriptLogsList200PlainResponseSchema": {
+            "type": "string"
+          },
+          "EdgeScriptLogsListByDate200PlainResponseSchema": {
+            "type": "string"
           }
         }
       }

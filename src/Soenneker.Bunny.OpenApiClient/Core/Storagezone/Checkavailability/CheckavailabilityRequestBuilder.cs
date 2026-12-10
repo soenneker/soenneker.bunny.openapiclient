@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone.Checkavailability
         {
         }
         /// <summary>
-        /// Check the storage zone availability
+        /// Scoped API key permissions (any one of):- `StorageZone.Read`- `StorageZone.Update`- `StorageZone.Create`
         /// </summary>
         /// <returns>A <see cref="Stream"/></returns>
         /// <param name="body">The request body</param>
@@ -61,7 +61,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone.Checkavailability
             return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Check the storage zone availability
+        /// Scoped API key permissions (any one of):- `StorageZone.Read`- `StorageZone.Update`- `StorageZone.Create`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

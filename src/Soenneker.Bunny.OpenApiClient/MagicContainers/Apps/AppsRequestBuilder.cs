@@ -3,6 +3,7 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
+using Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.BySlug;
 using Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item;
 using Soenneker.Bunny.OpenApiClient.Models;
 using System.Collections.Generic;
@@ -18,6 +19,11 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class AppsRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The bySlug property</summary>
+        public global::Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.BySlug.BySlugRequestBuilder BySlug
+        {
+            get => new global::Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.BySlug.BySlugRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>Gets an item from the Soenneker.Bunny.OpenApiClient.magicContainers.apps.item collection</summary>
         /// <param name="position">The ID of the application to update</param>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.WithAppItemRequestBuilder"/></returns>
@@ -47,7 +53,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps
         {
         }
         /// <summary>
-        /// Lists all applications for the authenticated user with their current status.
+        /// Lists all applications for the authenticated user with their current status.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.ListApplicationsResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -76,7 +82,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.ListApplicationsResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.ListApplicationsResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Creates a new application with the specified configuration including containers, volumes, region settings, and autoscaling.
+        /// Creates a new application with the specified configuration including containers, volumes, region settings, and autoscaling.Scoped API key permission:- `MagicContainers.Create`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.AddApplicationResponse"/></returns>
         /// <param name="body">The request body</param>
@@ -113,7 +119,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.AddApplicationResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.AddApplicationResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Lists all applications for the authenticated user with their current status.
+        /// Lists all applications for the authenticated user with their current status.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -132,7 +138,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps
             return requestInfo;
         }
         /// <summary>
-        /// Creates a new application with the specified configuration including containers, volumes, region settings, and autoscaling.
+        /// Creates a new application with the specified configuration including containers, volumes, region settings, and autoscaling.Scoped API key permission:- `MagicContainers.Create`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -163,7 +169,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps
             return new global::Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.AppsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Lists all applications for the authenticated user with their current status.
+        /// Lists all applications for the authenticated user with their current status.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class AppsRequestBuilderGetQueryParameters 

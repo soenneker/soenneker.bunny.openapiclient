@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Statistics
         {
         }
         /// <summary>
-        /// Get statistics roll-ups for all Load Balancers on the account
+        /// Scoped API key permission:- `LoadBalancer.Statistics`
         /// </summary>
         /// <returns>A List&lt;global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerAccountSummaryModel&gt;</returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -60,7 +60,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Statistics
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Get statistics roll-ups for all Load Balancers on the account
+        /// Scoped API key permission:- `LoadBalancer.Statistics`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -88,7 +88,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Statistics
             return new global::Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Statistics.StatisticsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get statistics roll-ups for all Load Balancers on the account
+        /// Scoped API key permission:- `LoadBalancer.Statistics`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class StatisticsRequestBuilderGetQueryParameters 

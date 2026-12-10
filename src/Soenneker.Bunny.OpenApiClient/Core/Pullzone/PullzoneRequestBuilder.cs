@@ -95,11 +95,12 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone
         {
         }
         /// <summary>
-        /// List Pull Zones
+        /// Scoped API key permissions (any one of):- `PullZone.Read`- `PullZone.Update`
         /// </summary>
         /// <returns>A List&lt;global::Soenneker.Bunny.OpenApiClient.Models.PullZoneModel&gt;</returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        /// <exception cref="global::Soenneker.Bunny.OpenApiClient.Models.ApiErrorData">When receiving a 429 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<List<global::Soenneker.Bunny.OpenApiClient.Models.PullZoneModel>?> GetAsync(Action<RequestConfiguration<global::Soenneker.Bunny.OpenApiClient.Core.Pullzone.PullzoneRequestBuilder.PullzoneRequestBuilderGetQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -110,11 +111,17 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone
         {
 #endif
             var requestInfo = ToGetRequestInformation(requestConfiguration);
-            var collectionResult = await RequestAdapter.SendCollectionAsync<global::Soenneker.Bunny.OpenApiClient.Models.PullZoneModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.PullZoneModel.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
+            var errorMapping = new Dictionary<string, ParsableFactory<IParsable>>
+            {
+                { "429", global::Soenneker.Bunny.OpenApiClient.Models.ApiErrorData.CreateFromDiscriminatorValue },
+                { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
+                { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
+            };
+            var collectionResult = await RequestAdapter.SendCollectionAsync<global::Soenneker.Bunny.OpenApiClient.Models.PullZoneModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.PullZoneModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Add Pull Zone
+        /// Scoped API key permission:- `PullZone.Create`
         /// </summary>
         /// <param name="body">The request body</param>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -140,7 +147,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List Pull Zones
+        /// Scoped API key permissions (any one of):- `PullZone.Read`- `PullZone.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -159,7 +166,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone
             return requestInfo;
         }
         /// <summary>
-        /// Add Pull Zone
+        /// Scoped API key permission:- `PullZone.Create`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -190,7 +197,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone
             return new global::Soenneker.Bunny.OpenApiClient.Core.Pullzone.PullzoneRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List Pull Zones
+        /// Scoped API key permissions (any one of):- `PullZone.Read`- `PullZone.Update`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class PullzoneRequestBuilderGetQueryParameters 

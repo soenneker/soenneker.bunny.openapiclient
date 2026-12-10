@@ -19,12 +19,16 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         {
             if (parseNode.GetChildNode("Custom404FilePath") is null) { _explicitNullValueCustom404FilePath = default!; _explicitNullProperties?.Remove("Custom404FilePath"); }
             else if (parseNode.GetChildNode("Custom404FilePath") is { } nullNodeCustom404FilePath && nullNodeCustom404FilePath.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Custom404FilePath = null;
+            if (parseNode.GetChildNode("FtpEnabled") is null) { _explicitNullValueFtpEnabled = default!; _explicitNullProperties?.Remove("FtpEnabled"); }
+            else if (parseNode.GetChildNode("FtpEnabled") is { } nullNodeFtpEnabled && nullNodeFtpEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) FtpEnabled = null;
             if (parseNode.GetChildNode("OriginUrl") is null) { _explicitNullValueOriginUrl = default!; _explicitNullProperties?.Remove("OriginUrl"); }
             else if (parseNode.GetChildNode("OriginUrl") is { } nullNodeOriginUrl && nullNodeOriginUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OriginUrl = null;
             if (parseNode.GetChildNode("ReplicationZones") is null) { _explicitNullValueReplicationZones = default!; _explicitNullProperties?.Remove("ReplicationZones"); }
             else if (parseNode.GetChildNode("ReplicationZones") is { } nullNodeReplicationZones && nullNodeReplicationZones.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ReplicationZones = null;
             if (parseNode.GetChildNode("Rewrite404To200") is null) { _explicitNullValueRewrite404To200 = default!; _explicitNullProperties?.Remove("Rewrite404To200"); }
             else if (parseNode.GetChildNode("Rewrite404To200") is { } nullNodeRewrite404To200 && nullNodeRewrite404To200.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Rewrite404To200 = null;
+            if (parseNode.GetChildNode("SftpEnabled") is null) { _explicitNullValueSftpEnabled = default!; _explicitNullProperties?.Remove("SftpEnabled"); }
+            else if (parseNode.GetChildNode("SftpEnabled") is { } nullNodeSftpEnabled && nullNodeSftpEnabled.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SftpEnabled = null;
         }
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
@@ -39,6 +43,9 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         public string Custom404FilePath { get => _explicitNullValueCustom404FilePath; set { _explicitNullValueCustom404FilePath = value; AdditionalData?.Remove("Custom404FilePath"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("Custom404FilePath"); else _explicitNullProperties?.Remove("Custom404FilePath"); } }
         private string _explicitNullValueCustom404FilePath = default!;
 #endif
+        /// <summary>Whether FTP access is enabled. Omitted or null leaves the current setting unchanged.</summary>
+        public bool? FtpEnabled { get => _explicitNullValueFtpEnabled; set { _explicitNullValueFtpEnabled = value; AdditionalData?.Remove("FtpEnabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("FtpEnabled"); else _explicitNullProperties?.Remove("FtpEnabled"); } }
+        private bool? _explicitNullValueFtpEnabled = default!;
         /// <summary>The origin URL of the storage zone</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -62,6 +69,9 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         /// <summary>Rewrite 404 status code to 200 for URLs without extension</summary>
         public bool? Rewrite404To200 { get => _explicitNullValueRewrite404To200; set { _explicitNullValueRewrite404To200 = value; AdditionalData?.Remove("Rewrite404To200"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("Rewrite404To200"); else _explicitNullProperties?.Remove("Rewrite404To200"); } }
         private bool? _explicitNullValueRewrite404To200 = default!;
+        /// <summary>Whether SFTP access is enabled. Omitted or null leaves the current setting unchanged.</summary>
+        public bool? SftpEnabled { get => _explicitNullValueSftpEnabled; set { _explicitNullValueSftpEnabled = value; AdditionalData?.Remove("SftpEnabled"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("SftpEnabled"); else _explicitNullProperties?.Remove("SftpEnabled"); } }
+        private bool? _explicitNullValueSftpEnabled = default!;
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Bunny.OpenApiClient.Models.StorageZoneSettingsModel"/> and sets the default values.
         /// </summary>
@@ -85,12 +95,14 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(4)
+            return new Dictionary<string, Action<IParseNode>>(6)
             {
                 { "Custom404FilePath", n => { Custom404FilePath = n.GetStringValue(); } },
+                { "FtpEnabled", n => { FtpEnabled = n.GetBoolValue(); } },
                 { "OriginUrl", n => { OriginUrl = n.GetStringValue(); } },
                 { "ReplicationZones", n => { ReplicationZones = n.GetCollectionOfPrimitiveValues<string>()?.AsList(); } },
                 { "Rewrite404To200", n => { Rewrite404To200 = n.GetBoolValue(); } },
+                { "SftpEnabled", n => { SftpEnabled = n.GetBoolValue(); } },
             };
         }
         /// <summary>
@@ -101,9 +113,11 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("Custom404FilePath", Custom404FilePath);
+            writer.WriteBoolValue("FtpEnabled", FtpEnabled);
             writer.WriteStringValue("OriginUrl", OriginUrl);
             writer.WriteCollectionOfPrimitiveValues<string>("ReplicationZones", ReplicationZones);
             writer.WriteBoolValue("Rewrite404To200", Rewrite404To200);
+            writer.WriteBoolValue("SftpEnabled", SftpEnabled);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             writer.WriteAdditionalData(AdditionalData);
         }

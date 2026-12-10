@@ -65,7 +65,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone
         {
         }
         /// <summary>
-        /// List Storage Zones
+        /// Scoped API key permissions (any one of):- `StorageZone.Read`- `StorageZone.Update`
         /// </summary>
         /// <returns>A List&lt;global::Soenneker.Bunny.OpenApiClient.Models.StorageZoneModel&gt;</returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -84,7 +84,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Add Storage Zone
+        /// Scoped API key permission:- `StorageZone.Create`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.StorageZoneModel"/></returns>
         /// <param name="body">The request body</param>
@@ -111,7 +111,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.StorageZoneModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.StorageZoneModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// List Storage Zones
+        /// Scoped API key permissions (any one of):- `StorageZone.Read`- `StorageZone.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -130,7 +130,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone
             return requestInfo;
         }
         /// <summary>
-        /// Add Storage Zone
+        /// Scoped API key permission:- `StorageZone.Create`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -161,7 +161,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Storagezone
             return new global::Soenneker.Bunny.OpenApiClient.Core.Storagezone.StoragezoneRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// List Storage Zones
+        /// Scoped API key permissions (any one of):- `StorageZone.Read`- `StorageZone.Update`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class StoragezoneRequestBuilderGetQueryParameters 

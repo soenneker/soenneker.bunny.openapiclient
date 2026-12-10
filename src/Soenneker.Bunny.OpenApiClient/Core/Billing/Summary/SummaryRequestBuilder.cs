@@ -47,7 +47,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Billing.Summary
         {
         }
         /// <summary>
-        /// Get Billing Summary
+        /// Scoped API key permission:- `Billing.Read`
         /// </summary>
         /// <returns>A List&lt;global::Soenneker.Bunny.OpenApiClient.Models.BillingSummaryItem&gt;</returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -66,7 +66,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Billing.Summary
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Get Billing Summary
+        /// Scoped API key permission:- `Billing.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

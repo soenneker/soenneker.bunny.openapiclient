@@ -47,7 +47,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Volumes
         {
         }
         /// <summary>
-        /// Lists all volume templates and their instances for an application, including usage statistics.
+        /// Lists all volume templates and their instances for an application, including usage statistics.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.ListVolumesResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -74,7 +74,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Volumes
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.ListVolumesResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.ListVolumesResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Lists all volume templates and their instances for an application, including usage statistics.
+        /// Lists all volume templates and their instances for an application, including usage statistics.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

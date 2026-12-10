@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item.Pullzones
         {
         }
         /// <summary>
-        /// Get the pull zones attached to a Load Balancer
+        /// Scoped API key permission:- `LoadBalancer.Statistics`
         /// </summary>
         /// <returns>A List&lt;global::Soenneker.Bunny.OpenApiClient.Models.LoadBalancerAttachedZoneModel&gt;</returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -62,7 +62,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item.Pullzones
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Get the pull zones attached to a Load Balancer
+        /// Scoped API key permission:- `LoadBalancer.Statistics`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -90,7 +90,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item.Pullzones
             return new global::Soenneker.Bunny.OpenApiClient.Core.Loadbalancer.Item.Pullzones.PullzonesRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Get the pull zones attached to a Load Balancer
+        /// Scoped API key permission:- `LoadBalancer.Statistics`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class PullzonesRequestBuilderGetQueryParameters 

@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Summary
         {
         }
         /// <summary>
-        /// Retrieves usage summary for an application including latency, volume size, monthly cost, and status information.
+        /// Retrieves usage summary for an application including latency, volume size, monthly cost, and status information.Scoped API key permission:- `MagicContainers.Statistics`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.UsageSummary"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -61,7 +61,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Summary
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.UsageSummary>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.UsageSummary.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Retrieves usage summary for an application including latency, volume size, monthly cost, and status information.
+        /// Retrieves usage summary for an application including latency, volume size, monthly cost, and status information.Scoped API key permission:- `MagicContainers.Statistics`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

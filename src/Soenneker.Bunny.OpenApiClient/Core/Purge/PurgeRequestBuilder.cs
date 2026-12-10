@@ -33,7 +33,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Purge
         {
         }
         /// <summary>
-        /// Purge URL
+        /// Scoped API key permissions (any one of):- `PullZone.Update`- `PullZone.Purge`
         /// </summary>
         /// <returns>A <see cref="Stream"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -51,7 +51,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Purge
             return await RequestAdapter.SendPrimitiveAsync<Stream>(requestInfo, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Purge URL
+        /// Scoped API key permissions (any one of):- `PullZone.Update`- `PullZone.Purge`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -78,7 +78,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Purge
             return new global::Soenneker.Bunny.OpenApiClient.Core.Purge.PurgeRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Purge URL
+        /// Scoped API key permissions (any one of):- `PullZone.Update`- `PullZone.Purge`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class PurgeRequestBuilderPostQueryParameters 

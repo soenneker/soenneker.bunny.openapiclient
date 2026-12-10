@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Volumes.Item.D
         {
         }
         /// <summary>
-        /// Detaches a volume template from all application containers.
+        /// Detaches a volume template from all application containers.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.DetachVolumeResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -63,7 +63,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Volumes.Item.D
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.DetachVolumeResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.DetachVolumeResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Detaches a volume template from all application containers.
+        /// Detaches a volume template from all application containers.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

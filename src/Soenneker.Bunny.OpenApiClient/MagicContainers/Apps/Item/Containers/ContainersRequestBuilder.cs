@@ -47,7 +47,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Containers
         {
         }
         /// <summary>
-        /// Adds a new container template to an application.
+        /// Adds a new container template to an application.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.ContainerTemplate"/></returns>
         /// <param name="body">The request body</param>
@@ -82,7 +82,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Containers
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.ContainerTemplate>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.ContainerTemplate.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Adds a new container template to an application.
+        /// Adds a new container template to an application.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

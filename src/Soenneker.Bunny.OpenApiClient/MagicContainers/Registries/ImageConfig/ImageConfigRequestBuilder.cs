@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.ImageConfig
         {
         }
         /// <summary>
-        /// Retrieves endpoint and volume suggestions for a container image from a registry.
+        /// Retrieves endpoint and volume suggestions for a container image from a registry.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.ImageConfig"/></returns>
         /// <param name="body">The request body</param>
@@ -63,7 +63,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.ImageConfig
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.ImageConfig>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.ImageConfig.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Retrieves endpoint and volume suggestions for a container image from a registry.
+        /// Retrieves endpoint and volume suggestions for a container image from a registry.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

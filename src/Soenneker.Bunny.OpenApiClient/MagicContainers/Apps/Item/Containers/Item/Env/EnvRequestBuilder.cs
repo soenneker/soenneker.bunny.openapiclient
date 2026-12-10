@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Containers.Ite
         {
         }
         /// <summary>
-        /// Replaces all environment variables for a container template. All existing environment variables will be removed and replaced with the provided set.
+        /// Replaces all environment variables for a container template. All existing environment variables will be removed and replaced with the provided set.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.ContainerTemplate"/></returns>
         /// <param name="body">The request body</param>
@@ -69,7 +69,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Containers.Ite
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.ContainerTemplate>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.ContainerTemplate.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Replaces all environment variables for a container template. All existing environment variables will be removed and replaced with the provided set.
+        /// Replaces all environment variables for a container template. All existing environment variables will be removed and replaced with the provided set.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

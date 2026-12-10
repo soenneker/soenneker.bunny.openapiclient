@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item.Import
         {
         }
         /// <summary>
-        /// Import DNS Records
+        /// Scoped API key permission:- `DnsZone.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.DnsZoneImportResultModel"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -59,7 +59,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item.Import
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.DnsZoneImportResultModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.DnsZoneImportResultModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Import DNS Records
+        /// Scoped API key permission:- `DnsZone.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.PublicImages.
         {
         }
         /// <summary>
-        /// Searches for public container images in a registry by prefix.
+        /// Searches for public container images in a registry by prefix.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A List&lt;global::Soenneker.Bunny.OpenApiClient.Models.ContainerImage&gt;</returns>
         /// <param name="body">The request body</param>
@@ -66,7 +66,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.PublicImages.
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Searches for public container images in a registry by prefix.
+        /// Searches for public container images in a registry by prefix.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

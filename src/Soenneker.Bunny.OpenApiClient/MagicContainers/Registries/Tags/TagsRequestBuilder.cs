@@ -40,7 +40,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.Tags
         {
         }
         /// <summary>
-        /// Lists all available tags for a specific container image.
+        /// Lists all available tags for a specific container image.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A List&lt;global::Soenneker.Bunny.OpenApiClient.Models.ContainerImageTag&gt;</returns>
         /// <param name="body">The request body</param>
@@ -72,7 +72,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Registries.Tags
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Lists all available tags for a specific container image.
+        /// Lists all available tags for a specific container image.Scoped API key permissions (any one of):- `MagicContainers.Update`- `MagicContainers.Read`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

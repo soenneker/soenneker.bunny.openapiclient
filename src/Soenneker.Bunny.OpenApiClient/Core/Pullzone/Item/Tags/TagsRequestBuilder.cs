@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.Tags
         {
         }
         /// <summary>
-        /// Remove Pull Zone Tags
+        /// Scoped API key permission:- `PullZone.Update`
         /// </summary>
         /// <returns>A List&lt;global::Soenneker.Bunny.OpenApiClient.Models.PullZoneTagModel&gt;</returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -62,7 +62,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.Tags
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// List Pull Zone Tags
+        /// Scoped API key permissions (any one of):- `PullZone.Read`- `PullZone.Update`
         /// </summary>
         /// <returns>A List&lt;global::Soenneker.Bunny.OpenApiClient.Models.PullZoneTagModel&gt;</returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -88,7 +88,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.Tags
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Add Pull Zone Tags
+        /// Scoped API key permission:- `PullZone.Update`
         /// </summary>
         /// <returns>A List&lt;global::Soenneker.Bunny.OpenApiClient.Models.PullZoneTagModel&gt;</returns>
         /// <param name="body">The request body</param>
@@ -120,7 +120,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.Tags
             return collectionResult?.AsList();
         }
         /// <summary>
-        /// Remove Pull Zone Tags
+        /// Scoped API key permission:- `PullZone.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -139,7 +139,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.Tags
             return requestInfo;
         }
         /// <summary>
-        /// List Pull Zone Tags
+        /// Scoped API key permissions (any one of):- `PullZone.Read`- `PullZone.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -158,7 +158,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.Tags
             return requestInfo;
         }
         /// <summary>
-        /// Add Pull Zone Tags
+        /// Scoped API key permission:- `PullZone.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>
@@ -189,7 +189,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.Tags
             return new global::Soenneker.Bunny.OpenApiClient.Core.Pullzone.Item.Tags.TagsRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Remove Pull Zone Tags
+        /// Scoped API key permission:- `PullZone.Update`
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class TagsRequestBuilderDeleteQueryParameters 

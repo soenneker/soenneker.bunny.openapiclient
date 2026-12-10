@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Containers.Ite
         {
         }
         /// <summary>
-        /// Add CDN or Anycast endpoint to a container of given application.
+        /// Add CDN or Anycast endpoint to a container of given application.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.SaveEndpointResponse"/></returns>
         /// <param name="body">The request body</param>
@@ -71,7 +71,7 @@ namespace Soenneker.Bunny.OpenApiClient.MagicContainers.Apps.Item.Containers.Ite
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.SaveEndpointResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.SaveEndpointResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Add CDN or Anycast endpoint to a container of given application.
+        /// Add CDN or Anycast endpoint to a container of given application.Scoped API key permission:- `MagicContainers.Update`
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

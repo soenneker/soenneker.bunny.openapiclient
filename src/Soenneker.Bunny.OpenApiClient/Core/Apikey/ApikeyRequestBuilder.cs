@@ -3,6 +3,7 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
+using Soenneker.Bunny.OpenApiClient.Core.Apikey.Scoped;
 using Soenneker.Bunny.OpenApiClient.Models;
 using System.Collections.Generic;
 using System.IO;
@@ -17,6 +18,11 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Apikey
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ApikeyRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The scoped property</summary>
+        public global::Soenneker.Bunny.OpenApiClient.Core.Apikey.Scoped.ScopedRequestBuilder Scoped
+        {
+            get => new global::Soenneker.Bunny.OpenApiClient.Core.Apikey.Scoped.ScopedRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Bunny.OpenApiClient.Core.Apikey.ApikeyRequestBuilder"/> and sets the default values.
         /// </summary>
