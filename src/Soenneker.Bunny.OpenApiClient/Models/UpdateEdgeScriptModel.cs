@@ -17,6 +17,8 @@ namespace Soenneker.Bunny.OpenApiClient.Models
 
         public virtual void CaptureExplicitNulls(global::Microsoft.Kiota.Abstractions.Serialization.IParseNode parseNode)
         {
+            if (parseNode.GetChildNode("Integration") is null) { _explicitNullValueIntegration = default!; _explicitNullProperties?.Remove("Integration"); }
+            else if (parseNode.GetChildNode("Integration") is { } nullNodeIntegration && nullNodeIntegration.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Integration = null;
             if (parseNode.GetChildNode("Name") is null) { _explicitNullValueName = default!; _explicitNullProperties?.Remove("Name"); }
             else if (parseNode.GetChildNode("Name") is { } nullNodeName && nullNodeName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Name = null;
             if (parseNode.GetChildNode("ScriptType") is null) { _explicitNullValueScriptType = default!; _explicitNullProperties?.Remove("ScriptType"); }
@@ -25,6 +27,16 @@ namespace Soenneker.Bunny.OpenApiClient.Models
 
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
+        /// <summary>The Integration property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public global::Soenneker.Bunny.OpenApiClient.Models.UpdateEdgeScriptModelIntegration? Integration { get => _explicitNullValueIntegration; set { _explicitNullValueIntegration = value; AdditionalData?.Remove("Integration"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("Integration"); else _explicitNullProperties?.Remove("Integration"); } }
+        private global::Soenneker.Bunny.OpenApiClient.Models.UpdateEdgeScriptModelIntegration? _explicitNullValueIntegration = default!;
+#nullable restore
+#else
+        public global::Soenneker.Bunny.OpenApiClient.Models.UpdateEdgeScriptModelIntegration Integration { get => _explicitNullValueIntegration; set { _explicitNullValueIntegration = value; AdditionalData?.Remove("Integration"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("Integration"); else _explicitNullProperties?.Remove("Integration"); } }
+        private global::Soenneker.Bunny.OpenApiClient.Models.UpdateEdgeScriptModelIntegration _explicitNullValueIntegration = default!;
+#endif
         /// <summary>The Name property</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -63,6 +75,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         {
             return new Dictionary<string, Action<IParseNode>>
             {
+                { "Integration", n => { Integration = n.GetObjectValue<global::Soenneker.Bunny.OpenApiClient.Models.UpdateEdgeScriptModelIntegration>(global::Soenneker.Bunny.OpenApiClient.Models.UpdateEdgeScriptModelIntegration.CreateFromDiscriminatorValue); } },
                 { "Name", n => { Name = n.GetStringValue(); } },
                 { "ScriptType", n => { ScriptType = n.GetIntValue(); } },
             };
@@ -74,6 +87,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         public virtual void Serialize(ISerializationWriter writer)
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
+            writer.WriteObjectValue<global::Soenneker.Bunny.OpenApiClient.Models.UpdateEdgeScriptModelIntegration>("Integration", Integration);
             writer.WriteStringValue("Name", Name);
             writer.WriteIntValue("ScriptType", ScriptType);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);

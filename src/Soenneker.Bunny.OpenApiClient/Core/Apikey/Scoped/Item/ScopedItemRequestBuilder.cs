@@ -40,7 +40,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Apikey.Scoped.Item
         {
         }
         /// <summary>
-        /// Deletes a scoped API key. Requests made with the key stop working, though some services can keep accepting it for a few minutes.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members with permission to manage API keys only see and manage the scoped API keys they created.
+        /// Deletes a scoped API key. Requests made with the key stop working, though some services can keep accepting it for a few minutes.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members only see and manage the scoped API keys they created.
         /// </summary>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -64,7 +64,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Apikey.Scoped.Item
             await RequestAdapter.SendNoContentAsync(requestInfo, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Returns a scoped API key&apos;s name, permissions, resources, allowed IP addresses and expiry. The key itself is never returned.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members with permission to manage API keys only see and manage the scoped API keys they created.
+        /// Returns a scoped API key&apos;s name, permissions, resources, allowed IP addresses and expiry. The key itself is never returned.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members only see and manage the scoped API keys they created.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.GetScopedApiKeyResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -89,7 +89,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Apikey.Scoped.Item
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.GetScopedApiKeyResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.GetScopedApiKeyResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Deletes a scoped API key. Requests made with the key stop working, though some services can keep accepting it for a few minutes.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members with permission to manage API keys only see and manage the scoped API keys they created.
+        /// Deletes a scoped API key. Requests made with the key stop working, though some services can keep accepting it for a few minutes.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members only see and manage the scoped API keys they created.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -108,7 +108,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Apikey.Scoped.Item
             return requestInfo;
         }
         /// <summary>
-        /// Returns a scoped API key&apos;s name, permissions, resources, allowed IP addresses and expiry. The key itself is never returned.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members with permission to manage API keys only see and manage the scoped API keys they created.
+        /// Returns a scoped API key&apos;s name, permissions, resources, allowed IP addresses and expiry. The key itself is never returned.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members only see and manage the scoped API keys they created.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>

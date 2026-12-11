@@ -410,6 +410,77 @@
         ]
       }
     },
+    "/core/dnszone/resolve": {
+      "get": {
+        "tags": [
+          "DNS Zone"
+        ],
+        "summary": "Resolve DNS Zone ID by domain",
+        "description": "Scoped API key permissions (any one of):\n\n- `DnsZone.Read`\n- `DnsZone.Update`",
+        "operationId": "core_DnsZonePublicResolve",
+        "parameters": [
+          {
+            "name": "domain",
+            "in": "query",
+            "description": "The domain of the DNS Zone, e.g. example.com. Must match the zone's domain as it was added, ignoring case; subdomains are not resolved to their parent zone.",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "nullable": true
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The ID of the DNS Zone with the requested domain",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ResolvedDnsZoneModel"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "The domain is missing or empty",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiErrorData"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No DNS Zone with the requested domain exists on the account"
+          },
+          "401": {
+            "description": "The request authorization failed"
+          },
+          "403": {
+            "description": "The API key is not granted a DNS Zone with the requested domain"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        },
+        "security": [
+          {
+            "ScopedApiKey": [ ]
+          },
+          {
+            "AccessKey": [ ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.bunny.net",
+            "description": "bunny.net API Server"
+          }
+        ]
+      }
+    },
     "/core/dnszone/{id}/export": {
       "get": {
         "tags": [
@@ -6669,7 +6740,7 @@
           "Scoped API Keys"
         ],
         "summary": "Copy Scoped API Key",
-        "description": "Creates a new scoped API key from an existing one. The new key needs its own name; every other field you leave out is taken from the source key. The source key keeps working.\n\nThe response holds the key itself in `Key`. It's returned only once, so store it securely.\n\nCall this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.\n\nTeam members with permission to manage API keys only see and manage the scoped API keys they created.",
+        "description": "Creates a new scoped API key from an existing one. The new key needs its own name; every other field you leave out is taken from the source key. The source key keeps working.\n\nThe response holds the key itself in `Key`. It's returned only once, so store it securely.\n\nCall this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.\n\nTeam members only see and manage the scoped API keys they created.",
         "operationId": "core_CopyScopedApiKeyEndpointCopyScopedApiKey",
         "parameters": [
           {
@@ -6755,16 +6826,14 @@
             "AccessKey": [
               "User",
               "UserApi",
-              "SubuserManageApiKeys",
-              "SubuserAPIManageApiKeys"
+              "Subuser"
             ]
           },
           {
             "bearer": [
               "User",
               "UserApi",
-              "SubuserManageApiKeys",
-              "SubuserAPIManageApiKeys"
+              "Subuser"
             ]
           }
         ],
@@ -6846,16 +6915,14 @@
             "AccessKey": [
               "User",
               "UserApi",
-              "SubuserManageApiKeys",
-              "SubuserAPIManageApiKeys"
+              "Subuser"
             ]
           },
           {
             "bearer": [
               "User",
               "UserApi",
-              "SubuserManageApiKeys",
-              "SubuserAPIManageApiKeys"
+              "Subuser"
             ]
           }
         ],
@@ -6871,7 +6938,7 @@
           "Scoped API Keys"
         ],
         "summary": "List Scoped API Keys",
-        "description": "Lists the scoped API keys on your account, ordered by ID. The response never includes the keys themselves.\n\nCall this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.\n\nTeam members with permission to manage API keys only see and manage the scoped API keys they created.",
+        "description": "Lists the scoped API keys on your account, ordered by ID. The response never includes the keys themselves.\n\nCall this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.\n\nTeam members only see and manage the scoped API keys they created.",
         "operationId": "core_ListScopedApiKeysEndpointListScopedApiKeys",
         "parameters": [
           {
@@ -6937,16 +7004,14 @@
             "AccessKey": [
               "User",
               "UserApi",
-              "SubuserManageApiKeys",
-              "SubuserAPIManageApiKeys"
+              "Subuser"
             ]
           },
           {
             "bearer": [
               "User",
               "UserApi",
-              "SubuserManageApiKeys",
-              "SubuserAPIManageApiKeys"
+              "Subuser"
             ]
           }
         ],
@@ -6964,7 +7029,7 @@
           "Scoped API Keys"
         ],
         "summary": "Delete Scoped API Key",
-        "description": "Deletes a scoped API key. Requests made with the key stop working, though some services can keep accepting it for a few minutes.\n\nCall this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.\n\nTeam members with permission to manage API keys only see and manage the scoped API keys they created.",
+        "description": "Deletes a scoped API key. Requests made with the key stop working, though some services can keep accepting it for a few minutes.\n\nCall this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.\n\nTeam members only see and manage the scoped API keys they created.",
         "operationId": "core_DeleteScopedApiKeyEndpointDeleteScopedApiKey",
         "parameters": [
           {
@@ -7007,16 +7072,14 @@
             "AccessKey": [
               "User",
               "UserApi",
-              "SubuserManageApiKeys",
-              "SubuserAPIManageApiKeys"
+              "Subuser"
             ]
           },
           {
             "bearer": [
               "User",
               "UserApi",
-              "SubuserManageApiKeys",
-              "SubuserAPIManageApiKeys"
+              "Subuser"
             ]
           }
         ],
@@ -7032,7 +7095,7 @@
           "Scoped API Keys"
         ],
         "summary": "Get Scoped API Key",
-        "description": "Returns a scoped API key's name, permissions, resources, allowed IP addresses and expiry. The key itself is never returned.\n\nCall this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.\n\nTeam members with permission to manage API keys only see and manage the scoped API keys they created.",
+        "description": "Returns a scoped API key's name, permissions, resources, allowed IP addresses and expiry. The key itself is never returned.\n\nCall this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.\n\nTeam members only see and manage the scoped API keys they created.",
         "operationId": "core_GetScopedApiKeyEndpointGetScopedApiKey",
         "parameters": [
           {
@@ -7082,16 +7145,14 @@
             "AccessKey": [
               "User",
               "UserApi",
-              "SubuserManageApiKeys",
-              "SubuserAPIManageApiKeys"
+              "Subuser"
             ]
           },
           {
             "bearer": [
               "User",
               "UserApi",
-              "SubuserManageApiKeys",
-              "SubuserAPIManageApiKeys"
+              "Subuser"
             ]
           }
         ],
@@ -7137,16 +7198,14 @@
             "AccessKey": [
               "User",
               "UserApi",
-              "SubuserManageApiKeys",
-              "SubuserAPIManageApiKeys"
+              "Subuser"
             ]
           },
           {
             "bearer": [
               "User",
               "UserApi",
-              "SubuserManageApiKeys",
-              "SubuserAPIManageApiKeys"
+              "Subuser"
             ]
           }
         ],
@@ -20972,7 +21031,7 @@
         "tags": [
           "Edge Script"
         ],
-        "summary": "Update Edge Script",
+        "summary": "Update Edge Script, or connect it to a GitHub repository by sending an Integration",
         "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_UpdateEdgeScriptEndpointUpdate",
         "parameters": [
@@ -21012,8 +21071,130 @@
               }
             }
           },
+          "400": {
+            "description": "Model validation failed, the script is already connected to a GitHub repository, or GitHub rejected the connection",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/edge_scripting_ApiErrorData"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "A key limited to specific scripts asked to create the GitHub workflow file",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/edge_scripting_ApiErrorData"
+                }
+              }
+            }
+          },
           "404": {
             "description": "The script with the requested ID does not exist."
+          },
+          "409": {
+            "description": "Another connect or disconnect for this script is still running",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/edge_scripting_ApiErrorData"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "The request authorization failed"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        },
+        "security": [
+          {
+            "edge_scripting_ScopedApiKey": [ ]
+          },
+          {
+            "edge_scripting_AccessKey": [
+              "User",
+              "UserApi",
+              "SubuserAPICompute",
+              "SubuserAPIDns",
+              "SubuserCompute",
+              "SubuserManage",
+              "SubuserAPIManage",
+              "ScopedApiKey"
+            ]
+          },
+          {
+            "edge_scripting_bearer": [
+              "User",
+              "UserApi",
+              "SubuserAPICompute",
+              "SubuserAPIDns",
+              "SubuserCompute",
+              "SubuserManage",
+              "SubuserAPIManage",
+              "ScopedApiKey"
+            ]
+          }
+        ],
+        "servers": [
+          {
+            "url": "https://api.bunny.net",
+            "description": "bunny.net API Server"
+          }
+        ]
+      }
+    },
+    "/edge-scripting/compute/script/{id}/integration": {
+      "delete": {
+        "tags": [
+          "Edge Script"
+        ],
+        "summary": "Disconnect Edge Script from GitHub",
+        "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
+        "operationId": "edge_scripting_DisconnectEdgeScriptIntegrationEndpointDisconnect",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "The ID of the script that will be disconnected",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            },
+            "x-position": 1
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "The script is no longer connected to a GitHub repository"
+          },
+          "400": {
+            "description": "The script is not connected to a GitHub repository",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/edge_scripting_ApiErrorData"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The script with the requested ID does not exist."
+          },
+          "409": {
+            "description": "Another connect or disconnect for this script is still running",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/edge_scripting_ApiErrorData"
+                }
+              }
+            }
           },
           "401": {
             "description": "The request authorization failed"
@@ -28927,6 +29108,44 @@
           "not": { }
         }
       },
+      "ResolvedDnsZoneModel": {
+        "type": "object",
+        "properties": {
+          "Id": {
+            "type": "integer",
+            "description": "The ID of the DNS Zone",
+            "format": "int64"
+          },
+          "Domain": {
+            "type": "string",
+            "description": "The domain of the DNS Zone",
+            "nullable": true
+          }
+        },
+        "additionalProperties": {
+          "not": { }
+        }
+      },
+      "ApiErrorData": {
+        "type": "object",
+        "properties": {
+          "ErrorKey": {
+            "type": "string",
+            "nullable": true
+          },
+          "Field": {
+            "type": "string",
+            "nullable": true
+          },
+          "Message": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": {
+          "not": { }
+        }
+      },
       "UpdateDnsZoneModel": {
         "type": "object",
         "properties": {
@@ -28959,26 +29178,6 @@
           "LoggingIPAnonymizationEnabled": {
             "type": "boolean",
             "description": "Determines if the log anonoymization should be enabled",
-            "nullable": true
-          }
-        },
-        "additionalProperties": {
-          "not": { }
-        }
-      },
-      "ApiErrorData": {
-        "type": "object",
-        "properties": {
-          "ErrorKey": {
-            "type": "string",
-            "nullable": true
-          },
-          "Field": {
-            "type": "string",
-            "nullable": true
-          },
-          "Message": {
-            "type": "string",
             "nullable": true
           }
         },
@@ -45402,6 +45601,9 @@
           },
           "ScriptType": {
             "$ref": "#/components/schemas/UpdateEdgeScriptModelScriptType"
+          },
+          "Integration": {
+            "$ref": "#/components/schemas/UpdateEdgeScriptModelIntegration"
           }
         },
         "additionalProperties": {
@@ -45597,6 +45799,10 @@
             "type": "string",
             "nullable": true
           },
+          "Source": {
+            "type": "string",
+            "nullable": true
+          },
           "Status": {
             "$ref": "#/components/schemas/EdgeScriptReleaseModelStatus"
           },
@@ -45784,6 +45990,13 @@
           "DNS",
           "CDN",
           "Middleware"
+        ]
+      },
+      "UpdateEdgeScriptModelIntegration": {
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/SourceCodeIntegrationModel"
+          }
         ]
       },
       "EdgeScriptReleaseModelStatus": {

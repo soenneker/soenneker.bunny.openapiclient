@@ -5,6 +5,7 @@ using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
 using Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item.Code;
 using Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item.DeploymentKey;
+using Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item.Integration;
 using Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item.Publish;
 using Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item.Releases;
 using Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item.Secrets;
@@ -33,6 +34,11 @@ namespace Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item
         public global::Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item.DeploymentKey.DeploymentKeyRequestBuilder DeploymentKey
         {
             get => new global::Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item.DeploymentKey.DeploymentKeyRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The integration property</summary>
+        public global::Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item.Integration.IntegrationRequestBuilder Integration
+        {
+            get => new global::Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item.Integration.IntegrationRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>The publish property</summary>
         public global::Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item.Publish.PublishRequestBuilder Publish
@@ -124,6 +130,9 @@ namespace Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item
         /// <param name="body">The request body</param>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
+        /// <exception cref="global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptingApiErrorData">When receiving a 400 status code</exception>
+        /// <exception cref="global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptingApiErrorData">When receiving a 403 status code</exception>
+        /// <exception cref="global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptingApiErrorData">When receiving a 409 status code</exception>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public async Task<global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptModel?> PostAsync(global::Soenneker.Bunny.OpenApiClient.Models.UpdateEdgeScriptModel body, Action<RequestConfiguration<DefaultQueryParameters>>? requestConfiguration = default, CancellationToken cancellationToken = default)
@@ -135,7 +144,15 @@ namespace Soenneker.Bunny.OpenApiClient.EdgeScripting.Compute.Script.Item
 #endif
             if(ReferenceEquals(body, null)) throw new ArgumentNullException(nameof(body));
             var requestInfo = ToPostRequestInformation(body, requestConfiguration);
-            return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptModel.CreateFromDiscriminatorValue, new global::System.Collections.Generic.Dictionary<string, global::Microsoft.Kiota.Abstractions.Serialization.ParsableFactory<global::Microsoft.Kiota.Abstractions.Serialization.IParsable>> { { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue }, { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue } }, cancellationToken).ConfigureAwait(false);
+            var errorMapping = new Dictionary<string, ParsableFactory<IParsable>>
+            {
+                { "400", global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptingApiErrorData.CreateFromDiscriminatorValue },
+                { "403", global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptingApiErrorData.CreateFromDiscriminatorValue },
+                { "409", global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptingApiErrorData.CreateFromDiscriminatorValue },
+                { "4XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
+                { "5XX", global::Soenneker.OpenApi.Generated.OpenApiRawError.CreateFromDiscriminatorValue },
+            };
+            return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptModel>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.EdgeScriptModel.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
         /// Scoped API key permission:- `EdgeScript.Delete`

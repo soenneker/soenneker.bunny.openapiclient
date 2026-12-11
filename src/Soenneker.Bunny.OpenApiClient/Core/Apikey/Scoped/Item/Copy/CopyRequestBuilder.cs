@@ -34,7 +34,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Apikey.Scoped.Item.Copy
         {
         }
         /// <summary>
-        /// Creates a new scoped API key from an existing one. The new key needs its own name; every other field you leave out is taken from the source key. The source key keeps working.The response holds the key itself in `Key`. It&apos;s returned only once, so store it securely.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members with permission to manage API keys only see and manage the scoped API keys they created.
+        /// Creates a new scoped API key from an existing one. The new key needs its own name; every other field you leave out is taken from the source key. The source key keeps working.The response holds the key itself in `Key`. It&apos;s returned only once, so store it securely.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members only see and manage the scoped API keys they created.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.CreateScopedApiKeyResponse"/></returns>
         /// <param name="body">The request body</param>
@@ -67,7 +67,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Apikey.Scoped.Item.Copy
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.CreateScopedApiKeyResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.CreateScopedApiKeyResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Creates a new scoped API key from an existing one. The new key needs its own name; every other field you leave out is taken from the source key. The source key keeps working.The response holds the key itself in `Key`. It&apos;s returned only once, so store it securely.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members with permission to manage API keys only see and manage the scoped API keys they created.
+        /// Creates a new scoped API key from an existing one. The new key needs its own name; every other field you leave out is taken from the source key. The source key keeps working.The response holds the key itself in `Key`. It&apos;s returned only once, so store it securely.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members only see and manage the scoped API keys they created.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="body">The request body</param>

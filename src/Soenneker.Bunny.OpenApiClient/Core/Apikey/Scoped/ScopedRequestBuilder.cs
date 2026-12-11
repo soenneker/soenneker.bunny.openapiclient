@@ -53,7 +53,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Apikey.Scoped
         {
         }
         /// <summary>
-        /// Lists the scoped API keys on your account, ordered by ID. The response never includes the keys themselves.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members with permission to manage API keys only see and manage the scoped API keys they created.
+        /// Lists the scoped API keys on your account, ordered by ID. The response never includes the keys themselves.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members only see and manage the scoped API keys they created.
         /// </summary>
         /// <returns>A <see cref="global::Soenneker.Bunny.OpenApiClient.Models.PaginationListModelOfGetScopedApiKeyResponse"/></returns>
         /// <param name="cancellationToken">Cancellation token to use when cancelling requests</param>
@@ -109,7 +109,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Apikey.Scoped
             return await RequestAdapter.SendAsync<global::Soenneker.Bunny.OpenApiClient.Models.CreateScopedApiKeyResponse>(requestInfo, global::Soenneker.Bunny.OpenApiClient.Models.CreateScopedApiKeyResponse.CreateFromDiscriminatorValue, errorMapping, cancellationToken).ConfigureAwait(false);
         }
         /// <summary>
-        /// Lists the scoped API keys on your account, ordered by ID. The response never includes the keys themselves.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members with permission to manage API keys only see and manage the scoped API keys they created.
+        /// Lists the scoped API keys on your account, ordered by ID. The response never includes the keys themselves.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members only see and manage the scoped API keys they created.
         /// </summary>
         /// <returns>A <see cref="RequestInformation"/></returns>
         /// <param name="requestConfiguration">Configuration for the request such as headers, query parameters, and middleware options.</param>
@@ -159,7 +159,7 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Apikey.Scoped
             return new global::Soenneker.Bunny.OpenApiClient.Core.Apikey.Scoped.ScopedRequestBuilder(rawUrl, RequestAdapter);
         }
         /// <summary>
-        /// Lists the scoped API keys on your account, ordered by ID. The response never includes the keys themselves.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members with permission to manage API keys only see and manage the scoped API keys they created.
+        /// Lists the scoped API keys on your account, ordered by ID. The response never includes the keys themselves.Call this endpoint with your account API key. A scoped API key can call it only if it was created with `GlobalAllow`; any other scoped API key gets `401 Unauthorized`.Team members only see and manage the scoped API keys they created.
         /// </summary>
         [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
         public partial class ScopedRequestBuilderGetQueryParameters 

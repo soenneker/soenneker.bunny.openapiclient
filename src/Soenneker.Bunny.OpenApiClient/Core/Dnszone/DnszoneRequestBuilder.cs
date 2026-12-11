@@ -6,6 +6,7 @@ using Microsoft.Kiota.Abstractions;
 using Soenneker.Bunny.OpenApiClient.Core.Dnszone.Checkavailability;
 using Soenneker.Bunny.OpenApiClient.Core.Dnszone.Item;
 using Soenneker.Bunny.OpenApiClient.Core.Dnszone.Records;
+using Soenneker.Bunny.OpenApiClient.Core.Dnszone.Resolve;
 using Soenneker.Bunny.OpenApiClient.Models;
 using System.Collections.Generic;
 using System.IO;
@@ -29,6 +30,11 @@ namespace Soenneker.Bunny.OpenApiClient.Core.Dnszone
         public global::Soenneker.Bunny.OpenApiClient.Core.Dnszone.Records.RecordsRequestBuilder Records
         {
             get => new global::Soenneker.Bunny.OpenApiClient.Core.Dnszone.Records.RecordsRequestBuilder(PathParameters, RequestAdapter);
+        }
+        /// <summary>The resolve property</summary>
+        public global::Soenneker.Bunny.OpenApiClient.Core.Dnszone.Resolve.ResolveRequestBuilder Resolve
+        {
+            get => new global::Soenneker.Bunny.OpenApiClient.Core.Dnszone.Resolve.ResolveRequestBuilder(PathParameters, RequestAdapter);
         }
         /// <summary>Gets an item from the Soenneker.Bunny.OpenApiClient.core.dnszone.item collection</summary>
         /// <param name="position">The ID of the DNS Zone that will be returned</param>
