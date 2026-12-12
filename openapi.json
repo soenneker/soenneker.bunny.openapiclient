@@ -21031,7 +21031,7 @@
         "tags": [
           "Edge Script"
         ],
-        "summary": "Update Edge Script, or connect it to a GitHub repository by sending an Integration",
+        "summary": "Update Edge Script",
         "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
         "operationId": "edge_scripting_UpdateEdgeScriptEndpointUpdate",
         "parameters": [
@@ -21071,130 +21071,8 @@
               }
             }
           },
-          "400": {
-            "description": "Model validation failed, the script is already connected to a GitHub repository, or GitHub rejected the connection",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/edge_scripting_ApiErrorData"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "A key limited to specific scripts asked to create the GitHub workflow file",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/edge_scripting_ApiErrorData"
-                }
-              }
-            }
-          },
           "404": {
             "description": "The script with the requested ID does not exist."
-          },
-          "409": {
-            "description": "Another connect or disconnect for this script is still running",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/edge_scripting_ApiErrorData"
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "The request authorization failed"
-          },
-          "500": {
-            "description": "Internal Server Error"
-          }
-        },
-        "security": [
-          {
-            "edge_scripting_ScopedApiKey": [ ]
-          },
-          {
-            "edge_scripting_AccessKey": [
-              "User",
-              "UserApi",
-              "SubuserAPICompute",
-              "SubuserAPIDns",
-              "SubuserCompute",
-              "SubuserManage",
-              "SubuserAPIManage",
-              "ScopedApiKey"
-            ]
-          },
-          {
-            "edge_scripting_bearer": [
-              "User",
-              "UserApi",
-              "SubuserAPICompute",
-              "SubuserAPIDns",
-              "SubuserCompute",
-              "SubuserManage",
-              "SubuserAPIManage",
-              "ScopedApiKey"
-            ]
-          }
-        ],
-        "servers": [
-          {
-            "url": "https://api.bunny.net",
-            "description": "bunny.net API Server"
-          }
-        ]
-      }
-    },
-    "/edge-scripting/compute/script/{id}/integration": {
-      "delete": {
-        "tags": [
-          "Edge Script"
-        ],
-        "summary": "Disconnect Edge Script from GitHub",
-        "description": "Scoped API key permission:\n\n- `EdgeScript.Update`",
-        "operationId": "edge_scripting_DisconnectEdgeScriptIntegrationEndpointDisconnect",
-        "parameters": [
-          {
-            "name": "id",
-            "in": "path",
-            "description": "The ID of the script that will be disconnected",
-            "required": true,
-            "schema": {
-              "type": "integer",
-              "format": "int64"
-            },
-            "x-position": 1
-          }
-        ],
-        "responses": {
-          "204": {
-            "description": "The script is no longer connected to a GitHub repository"
-          },
-          "400": {
-            "description": "The script is not connected to a GitHub repository",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/edge_scripting_ApiErrorData"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "The script with the requested ID does not exist."
-          },
-          "409": {
-            "description": "Another connect or disconnect for this script is still running",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/edge_scripting_ApiErrorData"
-                }
-              }
-            }
           },
           "401": {
             "description": "The request authorization failed"
@@ -45796,10 +45674,6 @@
             "nullable": true
           },
           "CommitSha": {
-            "type": "string",
-            "nullable": true
-          },
-          "Source": {
             "type": "string",
             "nullable": true
           },
