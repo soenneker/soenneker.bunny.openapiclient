@@ -35,6 +35,8 @@ namespace Soenneker.Bunny.OpenApiClient.Models
             else if (parseNode.GetChildNode("Id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("Note") is null) { _explicitNullValueNote = default!; _explicitNullProperties?.Remove("Note"); }
             else if (parseNode.GetChildNode("Note") is { } nullNodeNote && nullNodeNote.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Note = null;
+            if (parseNode.GetChildNode("Source") is null) { _explicitNullValueSource = default!; _explicitNullProperties?.Remove("Source"); }
+            else if (parseNode.GetChildNode("Source") is { } nullNodeSource && nullNodeSource.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Source = null;
             if (parseNode.GetChildNode("Status") is null) { _explicitNullValueStatus = default!; _explicitNullProperties?.Remove("Status"); }
             else if (parseNode.GetChildNode("Status") is { } nullNodeStatus && nullNodeStatus.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Status = null;
             if (parseNode.GetChildNode("Uuid") is null) { _explicitNullValueUuid = default!; _explicitNullProperties?.Remove("Uuid"); }
@@ -105,6 +107,16 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         public string Note { get => _explicitNullValueNote; set { _explicitNullValueNote = value; AdditionalData?.Remove("Note"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("Note"); else _explicitNullProperties?.Remove("Note"); } }
         private string _explicitNullValueNote = default!;
 #endif
+        /// <summary>The Source property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? Source { get => _explicitNullValueSource; set { _explicitNullValueSource = value; AdditionalData?.Remove("Source"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("Source"); else _explicitNullProperties?.Remove("Source"); } }
+        private string? _explicitNullValueSource = default!;
+#nullable restore
+#else
+        public string Source { get => _explicitNullValueSource; set { _explicitNullValueSource = value; AdditionalData?.Remove("Source"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("Source"); else _explicitNullProperties?.Remove("Source"); } }
+        private string _explicitNullValueSource = default!;
+#endif
         /// <summary>0 = Archived1 = Live</summary>
         public int? Status { get => _explicitNullValueStatus; set { _explicitNullValueStatus = value; AdditionalData?.Remove("Status"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("Status"); else _explicitNullProperties?.Remove("Status"); } }
         private int? _explicitNullValueStatus = default!;
@@ -141,7 +153,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(11)
+            return new Dictionary<string, Action<IParseNode>>(12)
             {
                 { "Author", n => { Author = n.GetStringValue(); } },
                 { "AuthorEmail", n => { AuthorEmail = n.GetStringValue(); } },
@@ -152,6 +164,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
                 { "Deleted", n => { Deleted = n.GetBoolValue(); } },
                 { "Id", n => { Id = n.GetLongValue(); } },
                 { "Note", n => { Note = n.GetStringValue(); } },
+                { "Source", n => { Source = n.GetStringValue(); } },
                 { "Status", n => { Status = n.GetIntValue(); } },
                 { "Uuid", n => { Uuid = n.GetStringValue(); } },
             };
@@ -172,6 +185,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
             writer.WriteBoolValue("Deleted", Deleted);
             writer.WriteLongValue("Id", Id);
             writer.WriteStringValue("Note", Note);
+            writer.WriteStringValue("Source", Source);
             writer.WriteIntValue("Status", Status);
             writer.WriteStringValue("Uuid", Uuid);
             if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
