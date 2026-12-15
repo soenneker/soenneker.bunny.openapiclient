@@ -33,6 +33,8 @@ namespace Soenneker.Bunny.OpenApiClient.Models
             else if (parseNode.GetChildNode("customCss") is { } nullNodeCustomCss && nullNodeCustomCss.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) CustomCss = null;
             if (parseNode.GetChildNode("drmVersion") is null) { _explicitNullValueDrmVersion = default!; _explicitNullProperties?.Remove("drmVersion"); }
             else if (parseNode.GetChildNode("drmVersion") is { } nullNodeDrmVersion && nullNodeDrmVersion.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) DrmVersion = null;
+            if (parseNode.GetChildNode("embedUrl") is null) { _explicitNullValueEmbedUrl = default!; _explicitNullProperties?.Remove("embedUrl"); }
+            else if (parseNode.GetChildNode("embedUrl") is { } nullNodeEmbedUrl && nullNodeEmbedUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EmbedUrl = null;
             if (parseNode.GetChildNode("enableCompactControls") is null) { _explicitNullValueEnableCompactControls = default!; _explicitNullProperties?.Remove("enableCompactControls"); }
             else if (parseNode.GetChildNode("enableCompactControls") is { } nullNodeEnableCompactControls && nullNodeEnableCompactControls.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) EnableCompactControls = null;
             if (parseNode.GetChildNode("enableDRM") is null) { _explicitNullValueEnableDRM = default!; _explicitNullProperties?.Remove("enableDRM"); }
@@ -53,6 +55,8 @@ namespace Soenneker.Bunny.OpenApiClient.Models
             else if (parseNode.GetChildNode("libraryName") is { } nullNodeLibraryName && nullNodeLibraryName.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) LibraryName = null;
             if (parseNode.GetChildNode("maxSoftwareWidevineResolution") is null) { _explicitNullValueMaxSoftwareWidevineResolution = default!; _explicitNullProperties?.Remove("maxSoftwareWidevineResolution"); }
             else if (parseNode.GetChildNode("maxSoftwareWidevineResolution") is { } nullNodeMaxSoftwareWidevineResolution && nullNodeMaxSoftwareWidevineResolution.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) MaxSoftwareWidevineResolution = null;
+            if (parseNode.GetChildNode("mp4FallbackUrls") is null) { _explicitNullValueMp4FallbackUrls = default!; _explicitNullProperties?.Remove("mp4FallbackUrls"); }
+            else if (parseNode.GetChildNode("mp4FallbackUrls") is { } nullNodeMp4FallbackUrls && nullNodeMp4FallbackUrls.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Mp4FallbackUrls = null;
             if (parseNode.GetChildNode("originalUrl") is null) { _explicitNullValueOriginalUrl = default!; _explicitNullProperties?.Remove("originalUrl"); }
             else if (parseNode.GetChildNode("originalUrl") is { } nullNodeOriginalUrl && nullNodeOriginalUrl.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) OriginalUrl = null;
             if (parseNode.GetChildNode("playbackSpeeds") is null) { _explicitNullValuePlaybackSpeeds = default!; _explicitNullProperties?.Remove("playbackSpeeds"); }
@@ -156,6 +160,16 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         /// <summary>DRM protection tier applied to this video, as an integer cast of the Basic/Enterprise tier enum. Only relevant when EnableDRM is true.</summary>
         public int? DrmVersion { get => _explicitNullValueDrmVersion; set { _explicitNullValueDrmVersion = value; AdditionalData?.Remove("drmVersion"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("drmVersion"); else _explicitNullProperties?.Remove("drmVersion"); } }
         private int? _explicitNullValueDrmVersion = default!;
+        /// <summary>Embeddable player URL for the video on the player the library uses. Carries the request&apos;s token and expires when the library has token authentication enabled.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? EmbedUrl { get => _explicitNullValueEmbedUrl; set { _explicitNullValueEmbedUrl = value; AdditionalData?.Remove("embedUrl"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("embedUrl"); else _explicitNullProperties?.Remove("embedUrl"); } }
+        private string? _explicitNullValueEmbedUrl = default!;
+#nullable restore
+#else
+        public string EmbedUrl { get => _explicitNullValueEmbedUrl; set { _explicitNullValueEmbedUrl = value; AdditionalData?.Remove("embedUrl"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("embedUrl"); else _explicitNullProperties?.Remove("embedUrl"); } }
+        private string _explicitNullValueEmbedUrl = default!;
+#endif
         /// <summary>Whether the player uses a compact control bar layout.</summary>
         public bool? EnableCompactControls { get => _explicitNullValueEnableCompactControls; set { _explicitNullValueEnableCompactControls = value; AdditionalData?.Remove("enableCompactControls"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("enableCompactControls"); else _explicitNullProperties?.Remove("enableCompactControls"); } }
         private bool? _explicitNullValueEnableCompactControls = default!;
@@ -207,6 +221,16 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         /// <summary>Maximum vertical resolution allowed for software (L3) Widevine clients when WidevineSdOnlyForL3 is enabled; null otherwise.</summary>
         public int? MaxSoftwareWidevineResolution { get => _explicitNullValueMaxSoftwareWidevineResolution; set { _explicitNullValueMaxSoftwareWidevineResolution = value; AdditionalData?.Remove("maxSoftwareWidevineResolution"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("maxSoftwareWidevineResolution"); else _explicitNullProperties?.Remove("maxSoftwareWidevineResolution"); } }
         private int? _explicitNullValueMaxSoftwareWidevineResolution = default!;
+        /// <summary>CDN URLs of the video&apos;s MP4 fallback renditions, lowest resolution first. Signed the same way as fallbackUrl. Empty until the video has finished encoding, and empty when the library does not expose MP4 fallbacks, uses DRM or AES encryption, or the video is trimmed. Also empty when the video&apos;s MP4 files have not been recorded yet, which can be the case for older videos.</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Bunny.OpenApiClient.Models.Mp4FallbackUrlModel>? Mp4FallbackUrls { get => _explicitNullValueMp4FallbackUrls; set { _explicitNullValueMp4FallbackUrls = value; AdditionalData?.Remove("mp4FallbackUrls"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mp4FallbackUrls"); else _explicitNullProperties?.Remove("mp4FallbackUrls"); } }
+        private List<global::Soenneker.Bunny.OpenApiClient.Models.Mp4FallbackUrlModel>? _explicitNullValueMp4FallbackUrls = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.Bunny.OpenApiClient.Models.Mp4FallbackUrlModel> Mp4FallbackUrls { get => _explicitNullValueMp4FallbackUrls; set { _explicitNullValueMp4FallbackUrls = value; AdditionalData?.Remove("mp4FallbackUrls"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("mp4FallbackUrls"); else _explicitNullProperties?.Remove("mp4FallbackUrls"); } }
+        private List<global::Soenneker.Bunny.OpenApiClient.Models.Mp4FallbackUrlModel> _explicitNullValueMp4FallbackUrls = default!;
+#endif
         /// <summary>CDN URL of the original uploaded source file. Only populated when the library allows early/original playback.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -374,7 +398,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(38)
+            return new Dictionary<string, Action<IParseNode>>(40)
             {
                 { "allowEarlyPlay", n => { AllowEarlyPlay = n.GetBoolValue(); } },
                 { "captionsBackground", n => { CaptionsBackground = n.GetStringValue(); } },
@@ -384,6 +408,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
                 { "controls", n => { Controls = n.GetStringValue(); } },
                 { "customCss", n => { CustomCss = n.GetStringValue(); } },
                 { "drmVersion", n => { DrmVersion = n.GetIntValue(); } },
+                { "embedUrl", n => { EmbedUrl = n.GetStringValue(); } },
                 { "enableCompactControls", n => { EnableCompactControls = n.GetBoolValue(); } },
                 { "enableDRM", n => { EnableDRM = n.GetBoolValue(); } },
                 { "enableMP4Fallback", n => { EnableMP4Fallback = n.GetBoolValue(); } },
@@ -394,6 +419,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
                 { "isPlaylistPlayable", n => { IsPlaylistPlayable = n.GetBoolValue(); } },
                 { "libraryName", n => { LibraryName = n.GetStringValue(); } },
                 { "maxSoftwareWidevineResolution", n => { MaxSoftwareWidevineResolution = n.GetIntValue(); } },
+                { "mp4FallbackUrls", n => { Mp4FallbackUrls = n.GetCollectionOfObjectValues<global::Soenneker.Bunny.OpenApiClient.Models.Mp4FallbackUrlModel>(global::Soenneker.Bunny.OpenApiClient.Models.Mp4FallbackUrlModel.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "originalUrl", n => { OriginalUrl = n.GetStringValue(); } },
                 { "playbackSpeeds", n => { PlaybackSpeeds = n.GetStringValue(); } },
                 { "playerKeyColor", n => { PlayerKeyColor = n.GetStringValue(); } },
@@ -431,6 +457,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
             writer.WriteStringValue("controls", Controls);
             writer.WriteStringValue("customCss", CustomCss);
             writer.WriteIntValue("drmVersion", DrmVersion);
+            writer.WriteStringValue("embedUrl", EmbedUrl);
             writer.WriteBoolValue("enableCompactControls", EnableCompactControls);
             writer.WriteBoolValue("enableDRM", EnableDRM);
             writer.WriteBoolValue("enableMP4Fallback", EnableMP4Fallback);
@@ -441,6 +468,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
             writer.WriteBoolValue("isPlaylistPlayable", IsPlaylistPlayable);
             writer.WriteStringValue("libraryName", LibraryName);
             writer.WriteIntValue("maxSoftwareWidevineResolution", MaxSoftwareWidevineResolution);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Bunny.OpenApiClient.Models.Mp4FallbackUrlModel>("mp4FallbackUrls", Mp4FallbackUrls);
             writer.WriteStringValue("originalUrl", OriginalUrl);
             writer.WriteStringValue("playbackSpeeds", PlaybackSpeeds);
             writer.WriteStringValue("playerKeyColor", PlayerKeyColor);

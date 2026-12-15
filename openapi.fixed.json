@@ -14168,6 +14168,16 @@
           "404": {
             "description": "The requested video was not found"
           },
+          "409": {
+            "description": "Another cleanup or trim of this video is still running",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StatusModelOfResolutionsCleanupModel"
+                }
+              }
+            }
+          },
           "401": {
             "description": "The request authentication failed",
             "content": {
@@ -38984,6 +38994,19 @@
             "description": "CDN URL prefix for the video\u0027s MP4 fallback renditions.",
             "nullable": true
           },
+          "mp4FallbackUrls": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Mp4FallbackUrlModel"
+            },
+            "description": "CDN URLs of the video\u0027s MP4 fallback renditions, lowest resolution first. Signed the same way as fallbackUrl. Empty until the video has finished encoding, and empty when the library does not expose MP4 fallbacks, uses DRM or AES encryption, or the video is trimmed. Also empty when the video\u0027s MP4 files have not been recorded yet, which can be the case for older videos.",
+            "nullable": true
+          },
+          "embedUrl": {
+            "type": "string",
+            "description": "Embeddable player URL for the video on the player the library uses. Carries the request\u0027s token and expires when the library has token authentication enabled.",
+            "nullable": true
+          },
           "videoPlaylistUrl": {
             "type": "string",
             "description": "CDN URL of the video\u0027s HLS master playlist.",
@@ -39128,6 +39151,24 @@
           "enableCompactControls": {
             "type": "boolean",
             "description": "Whether the player uses a compact control bar layout."
+          }
+        },
+        "additionalProperties": {
+          "not": {}
+        }
+      },
+      "Mp4FallbackUrlModel": {
+        "type": "object",
+        "properties": {
+          "resolution": {
+            "type": "string",
+            "description": "Resolution of the MP4 rendition, e.g. \u0022720p\u0022.",
+            "nullable": true
+          },
+          "url": {
+            "type": "string",
+            "description": "CDN URL of the MP4 rendition. Signed the same way as fallbackUrl.",
+            "nullable": true
           }
         },
         "additionalProperties": {
