@@ -2,7 +2,7 @@
   "descriptionHash": "23125696A6E64EB8C9097A0F6A5A385B8B6AC0EEE6DDABF8A47B6ACEE391A639CBC8CC41FCEB05D517B17389C7C34A7FE7D6092C32D262622EF398D00FBB302D",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "BunnyOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Bunny.OpenApiClient",
