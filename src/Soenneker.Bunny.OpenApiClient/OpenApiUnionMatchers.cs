@@ -9,7 +9,7 @@ internal static bool? MatchSchema1246(global::Microsoft.Kiota.Abstractions.Seria
 internal static bool? MatchSchema1902(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node) { int remaining = 10000; return MatchSchema1902(node, 0, ref remaining); }
 internal static bool? MatchSchema2031(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node) { int remaining = 10000; return MatchSchema2031(node, 0, ref remaining); }
 internal static bool? MatchSchema3703(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node) { int remaining = 10000; return MatchSchema3703(node, 0, ref remaining); }
-internal static bool? MatchSchema4939(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node) { int remaining = 10000; return MatchSchema4939(node, 0, ref remaining); }
+internal static bool? MatchSchema4940(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node) { int remaining = 10000; return MatchSchema4940(node, 0, ref remaining); }
 private static bool IsNumber(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node) => node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedInteger or global::Microsoft.Kiota.Abstractions.Serialization.UntypedLong or global::Microsoft.Kiota.Abstractions.Serialization.UntypedFloat or global::Microsoft.Kiota.Abstractions.Serialization.UntypedDouble or global::Microsoft.Kiota.Abstractions.Serialization.UntypedDecimal;
 private static int StringLength(string text) { int count = 0; for (int i = 0; i < text.Length; i++, count++) if (char.IsHighSurrogate(text[i]) && i + 1 < text.Length && char.IsLowSurrogate(text[i + 1])) i++; return count; }
 private static bool? All(params bool?[] values) { bool? result = true; foreach (var item in values) result &= item; return result; }
@@ -171,10 +171,10 @@ if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
 { result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject); if (result == false) return false; }
 if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject obj) { var fields = obj.GetValue();
-{ result &= (!fields.ContainsKey("actionType") ? (bool?)true : MatchSchema5767(fields["actionType"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("actionType") ? (bool?)true : MatchSchema5768(fields["actionType"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("variableTypes") ? (bool?)true : MatchSchema1053(fields["variableTypes"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("operatorType") ? (bool?)true : MatchSchema5806(fields["operatorType"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("severityType") ? (bool?)true : MatchSchema5807(fields["severityType"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("operatorType") ? (bool?)true : MatchSchema5807(fields["operatorType"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("severityType") ? (bool?)true : MatchSchema5808(fields["severityType"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("transformationTypes") ? (bool?)true : MatchSchema1049(fields["transformationTypes"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("value") ? (bool?)true : MatchSchema1051(fields["value"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("isNegated") ? (bool?)true : MatchSchema1045(fields["isNegated"], depth + 1, ref remaining)); if (result == false) return false; }
@@ -207,7 +207,7 @@ bool? result = true;
 if (node == null || node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) return true;
 { result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedArray); if (result == false) return false; }
 if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedArray itemsArray) foreach (var item in itemsArray.GetValue()) {
-{ result &= (MatchSchema5668(item, depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (MatchSchema5669(item, depth + 1, ref remaining)); if (result == false) return false; }
 }
 return result;
 }
@@ -234,7 +234,7 @@ bool? result = true;
 if (node == null || node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) return true;
 { result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedArray); if (result == false) return false; }
 if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedArray itemsArray) foreach (var item in itemsArray.GetValue()) {
-{ result &= (MatchSchema5808(item, depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (MatchSchema5809(item, depth + 1, ref remaining)); if (result == false) return false; }
 }
 return result;
 }
@@ -498,8 +498,8 @@ if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject obj
 { result &= (fields.ContainsKey("pullZoneId")); if (result == false) return false; }
 { result &= (!fields.ContainsKey("accessLists") ? (bool?)true : MatchSchema1143(fields["accessLists"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("botDetectionExecutionMode") ? (bool?)true : MatchSchema680(fields["botDetectionExecutionMode"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("csamScanningMode") ? (bool?)true : MatchSchema5008(fields["csamScanningMode"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("antivirusScanningMode") ? (bool?)true : MatchSchema5008(fields["antivirusScanningMode"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("csamScanningMode") ? (bool?)true : MatchSchema5009(fields["csamScanningMode"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("antivirusScanningMode") ? (bool?)true : MatchSchema5009(fields["antivirusScanningMode"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("shieldZone") ? (bool?)true : MatchSchema4090(fields["shieldZone"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("pullZoneId") ? (bool?)true : MatchSchema1141(fields["pullZoneId"], depth + 1, ref remaining)); if (result == false) return false; }
 foreach (var field in fields) {
@@ -578,16 +578,16 @@ bool? result = true;
 if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject obj) { var fields = obj.GetValue();
 { result &= (!fields.ContainsKey("actionType") ? (bool?)true : MatchSchema3732(fields["actionType"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("variableTypes") ? (bool?)true : MatchSchema1191(fields["variableTypes"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("operatorType") ? (bool?)true : MatchSchema5806(fields["operatorType"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("severityType") ? (bool?)true : MatchSchema5807(fields["severityType"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("operatorType") ? (bool?)true : MatchSchema5807(fields["operatorType"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("severityType") ? (bool?)true : MatchSchema5808(fields["severityType"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("transformationTypes") ? (bool?)true : MatchSchema1187(fields["transformationTypes"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("value") ? (bool?)true : MatchSchema1189(fields["value"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("isNegated") ? (bool?)true : MatchSchema1181(fields["isNegated"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("isRegexVariable") ? (bool?)true : MatchSchema1182(fields["isRegexVariable"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("requestCount") ? (bool?)true : MatchSchema1184(fields["requestCount"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("counterKeyType") ? (bool?)true : MatchSchema5751(fields["counterKeyType"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("timeframe") ? (bool?)true : MatchSchema5749(fields["timeframe"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("blockTime") ? (bool?)true : MatchSchema5750(fields["blockTime"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("counterKeyType") ? (bool?)true : MatchSchema5752(fields["counterKeyType"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("timeframe") ? (bool?)true : MatchSchema5750(fields["timeframe"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("blockTime") ? (bool?)true : MatchSchema5751(fields["blockTime"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("chainedRuleConditions") ? (bool?)true : MatchSchema1178(fields["chainedRuleConditions"], depth + 1, ref remaining)); if (result == false) return false; }
 foreach (var field in fields) {
 if (field.Key == "actionType" || field.Key == "variableTypes" || field.Key == "operatorType" || field.Key == "severityType" || field.Key == "transformationTypes" || field.Key == "value" || field.Key == "isNegated" || field.Key == "isRegexVariable" || field.Key == "requestCount" || field.Key == "counterKeyType" || field.Key == "timeframe" || field.Key == "blockTime" || field.Key == "chainedRuleConditions") continue;
@@ -616,7 +616,7 @@ bool? result = true;
 if (node == null || node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) return true;
 { result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedArray); if (result == false) return false; }
 if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedArray itemsArray) foreach (var item in itemsArray.GetValue()) {
-{ result &= (MatchSchema5668(item, depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (MatchSchema5669(item, depth + 1, ref remaining)); if (result == false) return false; }
 }
 return result;
 }
@@ -650,7 +650,7 @@ bool? result = true;
 if (node == null || node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) return true;
 { result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedArray); if (result == false) return false; }
 if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedArray itemsArray) foreach (var item in itemsArray.GetValue()) {
-{ result &= (MatchSchema5808(item, depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (MatchSchema5809(item, depth + 1, ref remaining)); if (result == false) return false; }
 }
 return result;
 }
@@ -1324,7 +1324,7 @@ if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject obj
 { result &= (!fields.ContainsKey("learningMode") ? (bool?)true : MatchSchema4096(fields["learningMode"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("learningModeUntil") ? (bool?)true : MatchSchema4097(fields["learningModeUntil"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("wafEnabled") ? (bool?)true : MatchSchema4106(fields["wafEnabled"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("wafExecutionMode") ? (bool?)true : MatchSchema5708(fields["wafExecutionMode"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("wafExecutionMode") ? (bool?)true : MatchSchema5709(fields["wafExecutionMode"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("wafDisabledRules") ? (bool?)true : MatchSchema4104(fields["wafDisabledRules"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("wafLogOnlyRules") ? (bool?)true : MatchSchema4110(fields["wafLogOnlyRules"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("wafCustomRuleOrder") ? (bool?)true : MatchSchema4102(fields["wafCustomRuleOrder"], depth + 1, ref remaining)); if (result == false) return false; }
@@ -1334,8 +1334,8 @@ if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject obj
 { result &= (!fields.ContainsKey("wafRealtimeThreatIntelligenceEnabled") ? (bool?)true : MatchSchema4113(fields["wafRealtimeThreatIntelligenceEnabled"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("wafProfileId") ? (bool?)true : MatchSchema4112(fields["wafProfileId"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("wafEngineConfig") ? (bool?)true : MatchSchema4107(fields["wafEngineConfig"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("wafRequestBodyLimitAction") ? (bool?)true : MatchSchema5737(fields["wafRequestBodyLimitAction"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("wafResponseBodyLimitAction") ? (bool?)true : MatchSchema5737(fields["wafResponseBodyLimitAction"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("wafRequestBodyLimitAction") ? (bool?)true : MatchSchema5738(fields["wafRequestBodyLimitAction"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("wafResponseBodyLimitAction") ? (bool?)true : MatchSchema5738(fields["wafResponseBodyLimitAction"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("dDoSShieldSensitivity") ? (bool?)true : MatchSchema1267(fields["dDoSShieldSensitivity"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("dDoSChallengeWindow") ? (bool?)true : MatchSchema4094(fields["dDoSChallengeWindow"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("whitelabelResponsePages") ? (bool?)true : MatchSchema4119(fields["whitelabelResponsePages"], depth + 1, ref remaining)); if (result == false) return false; }
@@ -1543,7 +1543,7 @@ if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject obj
 { result &= (!fields.ContainsKey("learningMode") ? (bool?)true : MatchSchema4128(fields["learningMode"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("learningModeUntil") ? (bool?)true : MatchSchema4129(fields["learningModeUntil"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("wafEnabled") ? (bool?)true : MatchSchema4140(fields["wafEnabled"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("wafExecutionMode") ? (bool?)true : MatchSchema5708(fields["wafExecutionMode"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("wafExecutionMode") ? (bool?)true : MatchSchema5709(fields["wafExecutionMode"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("wafDisabledRules") ? (bool?)true : MatchSchema4138(fields["wafDisabledRules"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("wafLogOnlyRules") ? (bool?)true : MatchSchema4144(fields["wafLogOnlyRules"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("wafCustomRuleOrder") ? (bool?)true : MatchSchema4136(fields["wafCustomRuleOrder"], depth + 1, ref remaining)); if (result == false) return false; }
@@ -1553,8 +1553,8 @@ if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject obj
 { result &= (!fields.ContainsKey("wafRealtimeThreatIntelligenceEnabled") ? (bool?)true : MatchSchema4147(fields["wafRealtimeThreatIntelligenceEnabled"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("wafProfileId") ? (bool?)true : MatchSchema4146(fields["wafProfileId"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("wafEngineConfig") ? (bool?)true : MatchSchema4141(fields["wafEngineConfig"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("wafRequestBodyLimitAction") ? (bool?)true : MatchSchema5737(fields["wafRequestBodyLimitAction"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("wafResponseBodyLimitAction") ? (bool?)true : MatchSchema5737(fields["wafResponseBodyLimitAction"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("wafRequestBodyLimitAction") ? (bool?)true : MatchSchema5738(fields["wafRequestBodyLimitAction"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("wafResponseBodyLimitAction") ? (bool?)true : MatchSchema5738(fields["wafResponseBodyLimitAction"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("rateLimitRulesLimit") ? (bool?)true : MatchSchema4132(fields["rateLimitRulesLimit"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("customWafRulesLimit") ? (bool?)true : MatchSchema4124(fields["customWafRulesLimit"], depth + 1, ref remaining)); if (result == false) return false; }
 { result &= (!fields.ContainsKey("ruleConditionsLimit") ? (bool?)true : MatchSchema4134(fields["ruleConditionsLimit"], depth + 1, ref remaining)); if (result == false) return false; }
@@ -1776,71 +1776,71 @@ if (node == null || node is global::Microsoft.Kiota.Abstractions.Serialization.U
 return result;
 }
 
-private static bool? MatchSchema4933(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+private static bool? MatchSchema4934(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
 { result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject); if (result == false) return false; }
 if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject obj) { var fields = obj.GetValue();
 { result &= (fields.ContainsKey("shieldZoneId")); if (result == false) return false; }
 { result &= (!fields.ContainsKey("shieldZone") ? (bool?)true : MatchSchema4090(fields["shieldZone"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("shieldZoneId") ? (bool?)true : MatchSchema4938(fields["shieldZoneId"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("shieldZoneId") ? (bool?)true : MatchSchema4939(fields["shieldZoneId"], depth + 1, ref remaining)); if (result == false) return false; }
 foreach (var field in fields) {
 if (field.Key == "shieldZone" || field.Key == "shieldZoneId") continue;
-{ result &= (MatchSchema4934(field.Value, depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (MatchSchema4935(field.Value, depth + 1, ref remaining)); if (result == false) return false; }
 }
 }
-return result;
-}
-
-private static bool? MatchSchema4934(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
-if (depth > 64 || --remaining < 0) return null;
-bool? result = true;
-{ result &= (!(MatchSchema4935(node, depth + 1, ref remaining))); if (result == false) return false; }
 return result;
 }
 
 private static bool? MatchSchema4935(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
+{ result &= (!(MatchSchema4936(node, depth + 1, ref remaining))); if (result == false) return false; }
 return result;
 }
 
-private static bool? MatchSchema4938(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+private static bool? MatchSchema4936(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
-{ result &= (Number(node) is decimal integer ? integer % 1 == 0 : IsNumber(node) ? (bool?)null : false); if (result == false) return false; }
 return result;
 }
 
 private static bool? MatchSchema4939(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
-{ result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject); if (result == false) return false; }
-if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject obj) { var fields = obj.GetValue();
-{ result &= (!fields.ContainsKey("data") ? (bool?)true : MatchSchema4933(fields["data"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("error") ? (bool?)true : MatchSchema1902(fields["error"], depth + 1, ref remaining)); if (result == false) return false; }
-foreach (var field in fields) {
-if (field.Key == "data" || field.Key == "error") continue;
-{ result &= (MatchSchema4940(field.Value, depth + 1, ref remaining)); if (result == false) return false; }
-}
-}
+{ result &= (Number(node) is decimal integer ? integer % 1 == 0 : IsNumber(node) ? (bool?)null : false); if (result == false) return false; }
 return result;
 }
 
 private static bool? MatchSchema4940(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
-{ result &= (!(MatchSchema4941(node, depth + 1, ref remaining))); if (result == false) return false; }
+{ result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject); if (result == false) return false; }
+if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject obj) { var fields = obj.GetValue();
+{ result &= (!fields.ContainsKey("data") ? (bool?)true : MatchSchema4934(fields["data"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("error") ? (bool?)true : MatchSchema1902(fields["error"], depth + 1, ref remaining)); if (result == false) return false; }
+foreach (var field in fields) {
+if (field.Key == "data" || field.Key == "error") continue;
+{ result &= (MatchSchema4941(field.Value, depth + 1, ref remaining)); if (result == false) return false; }
+}
+}
 return result;
 }
 
 private static bool? MatchSchema4941(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
+{ result &= (!(MatchSchema4942(node, depth + 1, ref remaining))); if (result == false) return false; }
 return result;
 }
 
-private static bool? MatchSchema5008(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+private static bool? MatchSchema4942(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+if (depth > 64 || --remaining < 0) return null;
+bool? result = true;
+return result;
+}
+
+private static bool? MatchSchema5009(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
 { result &= (Number(node) is decimal integer ? integer % 1 == 0 : IsNumber(node) ? (bool?)null : false); if (result == false) return false; }
@@ -1852,42 +1852,34 @@ bool? enumMatch = false;
 return result;
 }
 
-private static bool? MatchSchema5668(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+private static bool? MatchSchema5669(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
 { result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject); if (result == false) return false; }
 if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject obj) { var fields = obj.GetValue();
-{ result &= (!fields.ContainsKey("variableTypes") ? (bool?)true : MatchSchema5677(fields["variableTypes"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("operatorType") ? (bool?)true : MatchSchema5806(fields["operatorType"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("value") ? (bool?)true : MatchSchema5675(fields["value"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("isNegated") ? (bool?)true : MatchSchema5672(fields["isNegated"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("isRegexVariable") ? (bool?)true : MatchSchema5673(fields["isRegexVariable"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("variableTypes") ? (bool?)true : MatchSchema5678(fields["variableTypes"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("operatorType") ? (bool?)true : MatchSchema5807(fields["operatorType"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("value") ? (bool?)true : MatchSchema5676(fields["value"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("isNegated") ? (bool?)true : MatchSchema5673(fields["isNegated"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("isRegexVariable") ? (bool?)true : MatchSchema5674(fields["isRegexVariable"], depth + 1, ref remaining)); if (result == false) return false; }
 foreach (var field in fields) {
 if (field.Key == "variableTypes" || field.Key == "operatorType" || field.Key == "value" || field.Key == "isNegated" || field.Key == "isRegexVariable") continue;
-{ result &= (MatchSchema5669(field.Value, depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (MatchSchema5670(field.Value, depth + 1, ref remaining)); if (result == false) return false; }
 }
 }
-return result;
-}
-
-private static bool? MatchSchema5669(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
-if (depth > 64 || --remaining < 0) return null;
-bool? result = true;
-{ result &= (!(MatchSchema5670(node, depth + 1, ref remaining))); if (result == false) return false; }
 return result;
 }
 
 private static bool? MatchSchema5670(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
+{ result &= (!(MatchSchema5671(node, depth + 1, ref remaining))); if (result == false) return false; }
 return result;
 }
 
-private static bool? MatchSchema5672(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+private static bool? MatchSchema5671(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
-if (node == null || node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) return true;
-{ result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedBoolean); if (result == false) return false; }
 return result;
 }
 
@@ -1899,72 +1891,73 @@ if (node == null || node is global::Microsoft.Kiota.Abstractions.Serialization.U
 return result;
 }
 
-private static bool? MatchSchema5675(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+private static bool? MatchSchema5674(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+if (depth > 64 || --remaining < 0) return null;
+bool? result = true;
+if (node == null || node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) return true;
+{ result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedBoolean); if (result == false) return false; }
+return result;
+}
+
+private static bool? MatchSchema5676(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
 if (node == null || node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) return true;
 { result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedString); if (result == false) return false; }
-return result;
-}
-
-private static bool? MatchSchema5677(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
-if (depth > 64 || --remaining < 0) return null;
-bool? result = true;
-if (node == null || node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) return true;
-{ result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject); if (result == false) return false; }
-if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject obj) { var fields = obj.GetValue();
-{ result &= (!fields.ContainsKey("REQUEST_URI") ? (bool?)true : MatchSchema5702(fields["REQUEST_URI"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("REQUEST_URI_RAW") ? (bool?)true : MatchSchema5703(fields["REQUEST_URI_RAW"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("ARGS") ? (bool?)true : MatchSchema5681(fields["ARGS"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("ARGS_COMBINED_SIZE") ? (bool?)true : MatchSchema5682(fields["ARGS_COMBINED_SIZE"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("ARGS_GET") ? (bool?)true : MatchSchema5683(fields["ARGS_GET"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("ARGS_GET_NAMES") ? (bool?)true : MatchSchema5684(fields["ARGS_GET_NAMES"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("ARGS_POST") ? (bool?)true : MatchSchema5685(fields["ARGS_POST"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("ARGS_POST_NAMES") ? (bool?)true : MatchSchema5686(fields["ARGS_POST_NAMES"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("FILES_NAMES") ? (bool?)true : MatchSchema5687(fields["FILES_NAMES"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("GEO") ? (bool?)true : MatchSchema5689(fields["GEO"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("REMOTE_ADDR") ? (bool?)true : MatchSchema5691(fields["REMOTE_ADDR"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("QUERY_STRING") ? (bool?)true : MatchSchema5690(fields["QUERY_STRING"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("REQUEST_BASENAME") ? (bool?)true : MatchSchema5692(fields["REQUEST_BASENAME"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("REQUEST_BODY") ? (bool?)true : MatchSchema5693(fields["REQUEST_BODY"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("REQUEST_COOKIES_NAMES") ? (bool?)true : MatchSchema5695(fields["REQUEST_COOKIES_NAMES"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("REQUEST_COOKIES") ? (bool?)true : MatchSchema5694(fields["REQUEST_COOKIES"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("REQUEST_FILENAME") ? (bool?)true : MatchSchema5696(fields["REQUEST_FILENAME"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("REQUEST_HEADERS_NAMES") ? (bool?)true : MatchSchema5698(fields["REQUEST_HEADERS_NAMES"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("REQUEST_HEADERS") ? (bool?)true : MatchSchema5697(fields["REQUEST_HEADERS"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("REQUEST_LINE") ? (bool?)true : MatchSchema5699(fields["REQUEST_LINE"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("REQUEST_METHOD") ? (bool?)true : MatchSchema5700(fields["REQUEST_METHOD"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("REQUEST_PROTOCOL") ? (bool?)true : MatchSchema5701(fields["REQUEST_PROTOCOL"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("RESPONSE_BODY") ? (bool?)true : MatchSchema5704(fields["RESPONSE_BODY"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("RESPONSE_HEADERS") ? (bool?)true : MatchSchema5705(fields["RESPONSE_HEADERS"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("RESPONSE_STATUS") ? (bool?)true : MatchSchema5706(fields["RESPONSE_STATUS"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("FINGERPRINT") ? (bool?)true : MatchSchema5688(fields["FINGERPRINT"], depth + 1, ref remaining)); if (result == false) return false; }
-{ result &= (!fields.ContainsKey("VERIFIED_BOT_CATEGORY") ? (bool?)true : MatchSchema5707(fields["VERIFIED_BOT_CATEGORY"], depth + 1, ref remaining)); if (result == false) return false; }
-foreach (var field in fields) {
-if (field.Key == "REQUEST_URI" || field.Key == "REQUEST_URI_RAW" || field.Key == "ARGS" || field.Key == "ARGS_COMBINED_SIZE" || field.Key == "ARGS_GET" || field.Key == "ARGS_GET_NAMES" || field.Key == "ARGS_POST" || field.Key == "ARGS_POST_NAMES" || field.Key == "FILES_NAMES" || field.Key == "GEO" || field.Key == "REMOTE_ADDR" || field.Key == "QUERY_STRING" || field.Key == "REQUEST_BASENAME" || field.Key == "REQUEST_BODY" || field.Key == "REQUEST_COOKIES_NAMES" || field.Key == "REQUEST_COOKIES" || field.Key == "REQUEST_FILENAME" || field.Key == "REQUEST_HEADERS_NAMES" || field.Key == "REQUEST_HEADERS" || field.Key == "REQUEST_LINE" || field.Key == "REQUEST_METHOD" || field.Key == "REQUEST_PROTOCOL" || field.Key == "RESPONSE_BODY" || field.Key == "RESPONSE_HEADERS" || field.Key == "RESPONSE_STATUS" || field.Key == "FINGERPRINT" || field.Key == "VERIFIED_BOT_CATEGORY") continue;
-{ result &= (MatchSchema5678(field.Value, depth + 1, ref remaining)); if (result == false) return false; }
-}
-}
 return result;
 }
 
 private static bool? MatchSchema5678(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
-{ result &= (!(MatchSchema5679(node, depth + 1, ref remaining))); if (result == false) return false; }
+if (node == null || node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) return true;
+{ result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject); if (result == false) return false; }
+if (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedObject obj) { var fields = obj.GetValue();
+{ result &= (!fields.ContainsKey("REQUEST_URI") ? (bool?)true : MatchSchema5703(fields["REQUEST_URI"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("REQUEST_URI_RAW") ? (bool?)true : MatchSchema5704(fields["REQUEST_URI_RAW"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("ARGS") ? (bool?)true : MatchSchema5682(fields["ARGS"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("ARGS_COMBINED_SIZE") ? (bool?)true : MatchSchema5683(fields["ARGS_COMBINED_SIZE"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("ARGS_GET") ? (bool?)true : MatchSchema5684(fields["ARGS_GET"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("ARGS_GET_NAMES") ? (bool?)true : MatchSchema5685(fields["ARGS_GET_NAMES"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("ARGS_POST") ? (bool?)true : MatchSchema5686(fields["ARGS_POST"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("ARGS_POST_NAMES") ? (bool?)true : MatchSchema5687(fields["ARGS_POST_NAMES"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("FILES_NAMES") ? (bool?)true : MatchSchema5688(fields["FILES_NAMES"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("GEO") ? (bool?)true : MatchSchema5690(fields["GEO"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("REMOTE_ADDR") ? (bool?)true : MatchSchema5692(fields["REMOTE_ADDR"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("QUERY_STRING") ? (bool?)true : MatchSchema5691(fields["QUERY_STRING"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("REQUEST_BASENAME") ? (bool?)true : MatchSchema5693(fields["REQUEST_BASENAME"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("REQUEST_BODY") ? (bool?)true : MatchSchema5694(fields["REQUEST_BODY"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("REQUEST_COOKIES_NAMES") ? (bool?)true : MatchSchema5696(fields["REQUEST_COOKIES_NAMES"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("REQUEST_COOKIES") ? (bool?)true : MatchSchema5695(fields["REQUEST_COOKIES"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("REQUEST_FILENAME") ? (bool?)true : MatchSchema5697(fields["REQUEST_FILENAME"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("REQUEST_HEADERS_NAMES") ? (bool?)true : MatchSchema5699(fields["REQUEST_HEADERS_NAMES"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("REQUEST_HEADERS") ? (bool?)true : MatchSchema5698(fields["REQUEST_HEADERS"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("REQUEST_LINE") ? (bool?)true : MatchSchema5700(fields["REQUEST_LINE"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("REQUEST_METHOD") ? (bool?)true : MatchSchema5701(fields["REQUEST_METHOD"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("REQUEST_PROTOCOL") ? (bool?)true : MatchSchema5702(fields["REQUEST_PROTOCOL"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("RESPONSE_BODY") ? (bool?)true : MatchSchema5705(fields["RESPONSE_BODY"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("RESPONSE_HEADERS") ? (bool?)true : MatchSchema5706(fields["RESPONSE_HEADERS"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("RESPONSE_STATUS") ? (bool?)true : MatchSchema5707(fields["RESPONSE_STATUS"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("FINGERPRINT") ? (bool?)true : MatchSchema5689(fields["FINGERPRINT"], depth + 1, ref remaining)); if (result == false) return false; }
+{ result &= (!fields.ContainsKey("VERIFIED_BOT_CATEGORY") ? (bool?)true : MatchSchema5708(fields["VERIFIED_BOT_CATEGORY"], depth + 1, ref remaining)); if (result == false) return false; }
+foreach (var field in fields) {
+if (field.Key == "REQUEST_URI" || field.Key == "REQUEST_URI_RAW" || field.Key == "ARGS" || field.Key == "ARGS_COMBINED_SIZE" || field.Key == "ARGS_GET" || field.Key == "ARGS_GET_NAMES" || field.Key == "ARGS_POST" || field.Key == "ARGS_POST_NAMES" || field.Key == "FILES_NAMES" || field.Key == "GEO" || field.Key == "REMOTE_ADDR" || field.Key == "QUERY_STRING" || field.Key == "REQUEST_BASENAME" || field.Key == "REQUEST_BODY" || field.Key == "REQUEST_COOKIES_NAMES" || field.Key == "REQUEST_COOKIES" || field.Key == "REQUEST_FILENAME" || field.Key == "REQUEST_HEADERS_NAMES" || field.Key == "REQUEST_HEADERS" || field.Key == "REQUEST_LINE" || field.Key == "REQUEST_METHOD" || field.Key == "REQUEST_PROTOCOL" || field.Key == "RESPONSE_BODY" || field.Key == "RESPONSE_HEADERS" || field.Key == "RESPONSE_STATUS" || field.Key == "FINGERPRINT" || field.Key == "VERIFIED_BOT_CATEGORY") continue;
+{ result &= (MatchSchema5679(field.Value, depth + 1, ref remaining)); if (result == false) return false; }
+}
+}
 return result;
 }
 
 private static bool? MatchSchema5679(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
+{ result &= (!(MatchSchema5680(node, depth + 1, ref remaining))); if (result == false) return false; }
 return result;
 }
 
-private static bool? MatchSchema5681(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+private static bool? MatchSchema5680(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
-{ result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedString); if (result == false) return false; }
 return result;
 }
 
@@ -2153,6 +2146,13 @@ return result;
 private static bool? MatchSchema5708(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
+{ result &= (node is global::Microsoft.Kiota.Abstractions.Serialization.UntypedString); if (result == false) return false; }
+return result;
+}
+
+private static bool? MatchSchema5709(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+if (depth > 64 || --remaining < 0) return null;
+bool? result = true;
 { result &= (Number(node) is decimal integer ? integer % 1 == 0 : IsNumber(node) ? (bool?)null : false); if (result == false) return false; }
 bool? enumMatch = false;
 { enumMatch |= ((Number(node) is decimal number ? number == 0m : IsNumber(node) ? (bool?)null : false)); }
@@ -2161,7 +2161,7 @@ bool? enumMatch = false;
 return result;
 }
 
-private static bool? MatchSchema5737(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+private static bool? MatchSchema5738(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
 { result &= (Number(node) is decimal integer ? integer % 1 == 0 : IsNumber(node) ? (bool?)null : false); if (result == false) return false; }
@@ -2173,7 +2173,7 @@ bool? enumMatch = false;
 return result;
 }
 
-private static bool? MatchSchema5749(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+private static bool? MatchSchema5750(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
 { result &= (Number(node) is decimal integer ? integer % 1 == 0 : IsNumber(node) ? (bool?)null : false); if (result == false) return false; }
@@ -2188,7 +2188,7 @@ bool? enumMatch = false;
 return result;
 }
 
-private static bool? MatchSchema5750(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+private static bool? MatchSchema5751(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
 { result &= (Number(node) is decimal integer ? integer % 1 == 0 : IsNumber(node) ? (bool?)null : false); if (result == false) return false; }
@@ -2203,7 +2203,7 @@ bool? enumMatch = false;
 return result;
 }
 
-private static bool? MatchSchema5751(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+private static bool? MatchSchema5752(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
 { result &= (Number(node) is decimal integer ? integer % 1 == 0 : IsNumber(node) ? (bool?)null : false); if (result == false) return false; }
@@ -2220,7 +2220,7 @@ bool? enumMatch = false;
 return result;
 }
 
-private static bool? MatchSchema5767(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+private static bool? MatchSchema5768(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
 { result &= (Number(node) is decimal integer ? integer % 1 == 0 : IsNumber(node) ? (bool?)null : false); if (result == false) return false; }
@@ -2234,7 +2234,7 @@ bool? enumMatch = false;
 return result;
 }
 
-private static bool? MatchSchema5806(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+private static bool? MatchSchema5807(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
 { result &= (Number(node) is decimal integer ? integer % 1 == 0 : IsNumber(node) ? (bool?)null : false); if (result == false) return false; }
@@ -2259,7 +2259,7 @@ bool? enumMatch = false;
 return result;
 }
 
-private static bool? MatchSchema5807(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+private static bool? MatchSchema5808(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
 { result &= (Number(node) is decimal integer ? integer % 1 == 0 : IsNumber(node) ? (bool?)null : false); if (result == false) return false; }
@@ -2271,7 +2271,7 @@ bool? enumMatch = false;
 return result;
 }
 
-private static bool? MatchSchema5808(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
+private static bool? MatchSchema5809(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode? node, int depth, ref int remaining) {
 if (depth > 64 || --remaining < 0) return null;
 bool? result = true;
 { result &= (Number(node) is decimal integer ? integer % 1 == 0 : IsNumber(node) ? (bool?)null : false); if (result == false) return false; }

@@ -39,6 +39,8 @@ namespace Soenneker.Bunny.OpenApiClient.Models
             else if (parseNode.GetChildNode("PriceOverride") is { } nullNodePriceOverride && nullNodePriceOverride.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PriceOverride = null;
             if (parseNode.GetChildNode("PullZones") is null) { _explicitNullValuePullZones = default!; _explicitNullProperties?.Remove("PullZones"); }
             else if (parseNode.GetChildNode("PullZones") is { } nullNodePullZones && nullNodePullZones.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) PullZones = null;
+            if (parseNode.GetChildNode("ReadOnly") is null) { _explicitNullValueReadOnly = default!; _explicitNullProperties?.Remove("ReadOnly"); }
+            else if (parseNode.GetChildNode("ReadOnly") is { } nullNodeReadOnly && nullNodeReadOnly.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ReadOnly = null;
             if (parseNode.GetChildNode("ReadOnlyPassword") is null) { _explicitNullValueReadOnlyPassword = default!; _explicitNullProperties?.Remove("ReadOnlyPassword"); }
             else if (parseNode.GetChildNode("ReadOnlyPassword") is { } nullNodeReadOnlyPassword && nullNodeReadOnlyPassword.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ReadOnlyPassword = null;
             if (parseNode.GetChildNode("Region") is null) { _explicitNullValueRegion = default!; _explicitNullProperties?.Remove("Region"); }
@@ -128,6 +130,9 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         public List<global::Soenneker.Bunny.OpenApiClient.Models.PullZoneModel> PullZones { get => _explicitNullValuePullZones; set { _explicitNullValuePullZones = value; AdditionalData?.Remove("PullZones"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("PullZones"); else _explicitNullProperties?.Remove("PullZones"); } }
         private List<global::Soenneker.Bunny.OpenApiClient.Models.PullZoneModel> _explicitNullValuePullZones = default!;
 #endif
+        /// <summary>Determines if the storage zone is temporarily read-only. While read-only, every write to the zone is rejected and reads continue.</summary>
+        public bool? ReadOnly { get => _explicitNullValueReadOnly; set { _explicitNullValueReadOnly = value; AdditionalData?.Remove("ReadOnly"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("ReadOnly"); else _explicitNullProperties?.Remove("ReadOnly"); } }
+        private bool? _explicitNullValueReadOnly = default!;
         /// <summary>The read-only API access key or FTP password</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
@@ -229,7 +234,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(23)
+            return new Dictionary<string, Action<IParseNode>>(24)
             {
                 { "Custom404FilePath", n => { Custom404FilePath = n.GetStringValue(); } },
                 { "DateModified", n => { DateModified = n.GetDateTimeOffsetValue(); } },
@@ -242,6 +247,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
                 { "Password", n => { Password = n.GetStringValue(); } },
                 { "PriceOverride", n => { PriceOverride = n.GetDecimalValue(); } },
                 { "PullZones", n => { PullZones = n.GetCollectionOfObjectValues<global::Soenneker.Bunny.OpenApiClient.Models.PullZoneModel>(global::Soenneker.Bunny.OpenApiClient.Models.PullZoneModel.CreateFromDiscriminatorValue)?.AsList(); } },
+                { "ReadOnly", n => { ReadOnly = n.GetBoolValue(); } },
                 { "ReadOnlyPassword", n => { ReadOnlyPassword = n.GetStringValue(); } },
                 { "Region", n => { Region = n.GetStringValue(); } },
                 { "ReplicationChangeInProgress", n => { ReplicationChangeInProgress = n.GetBoolValue(); } },
@@ -274,6 +280,7 @@ namespace Soenneker.Bunny.OpenApiClient.Models
             writer.WriteStringValue("Password", Password);
             writer.WriteDecimalValue("PriceOverride", PriceOverride);
             writer.WriteCollectionOfObjectValues<global::Soenneker.Bunny.OpenApiClient.Models.PullZoneModel>("PullZones", PullZones);
+            writer.WriteBoolValue("ReadOnly", ReadOnly);
             writer.WriteStringValue("ReadOnlyPassword", ReadOnlyPassword);
             writer.WriteStringValue("Region", Region);
             writer.WriteBoolValue("ReplicationChangeInProgress", ReplicationChangeInProgress);
